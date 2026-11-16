@@ -1,0 +1,2285 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<cockatrice_carddatabase version='4'>
+	<sets>
+		<set>
+			<name>EPS</name>
+			<longname>Epsil</longname>
+			<settype>Custom</settype>
+			<releasedate>2026-11-16</releasedate>
+		</set>
+	</sets>
+	<cards>
+		<card>
+			<name>Kerna&apos;s Surveyor</name>
+			<text>Flying, vigilance
+When Kerna&apos;s Surveyor enters or dies, if you control a legendary nonland permanent, draw a card.</text>
+			<set rarity="rare" picurl="https://nixolium.github.io/sets/EPS-files/img/0.png" num="14">EPS</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Artifact Creature — Drone</type>
+				<maintype>Creature</maintype>
+				<manacost>1W</manacost>
+				<cmc>2</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+				<pt>1/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Infected Writheguard</name>
+			<text>Encode (Whenever this creature attacks, you may activate one of its abilities without paying its costs.)
+{1}{W}, Discard Infected Writheguard: Noncreature spells cost {2} more to cast until your next turn.</text>
+			<set rarity="rare" picurl="https://nixolium.github.io/sets/EPS-files/img/1.png" num="13">EPS</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Artifact Creature — Zombie Construct</type>
+				<maintype>Creature</maintype>
+				<manacost>3W</manacost>
+				<cmc>4</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+				<pt>4/5</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Amyuki and Foil</name>
+			<text>Encode (Whenever this creature attacks, you may activate one of its abilities without paying its costs.)
+{3}{W}: Reveal the top six cards of your library. You may put a legendary card revealed this way into your hand. Put the rest on the bottom of your library in any order.</text>
+			<set rarity="rare" picurl="https://nixolium.github.io/sets/EPS-files/img/2.png" num="5">EPS</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Artifact Creature — Angel Construct</type>
+				<maintype>Creature</maintype>
+				<manacost>3W</manacost>
+				<cmc>4</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+				<pt>3/4</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>EnLight Devotee</name>
+			<text>Encode (Whenever this creature attacks, you may activate one of its abilities without paying its costs.)
+{2}{W}{W}, Discard EnLight Devotee: Create a 4/4 white Angel creature token with flying. Activate only if you control a nonland legendary permanent.</text>
+			<set rarity="rare" picurl="https://nixolium.github.io/sets/EPS-files/img/3.png" num="10">EPS</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Nephilim Cleric</type>
+				<maintype>Creature</maintype>
+				<manacost>2W</manacost>
+				<cmc>3</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+				<pt>1/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Wyri and Her Leviathan</name>
+			<text>When Wyri enters, create a 2/2 Drone artifact creature token.
+Whenever a nonlegendary creature token you control enters, put a flying counter and a +1/+1 counter on it. It becomes legendary.</text>
+			<set rarity="rare" picurl="https://nixolium.github.io/sets/EPS-files/img/4.png" num="21">EPS</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Artifact Creature — Construct</type>
+				<maintype>Creature</maintype>
+				<manacost>2WW</manacost>
+				<cmc>4</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+				<pt>1/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Prototype Doll</name>
+			<text>At the beginning of your end step, if you&apos;ve activated a nonmana abilities this turn, put a +1/+1 counter on Prototype Doll. You gain 1 life.</text>
+			<set rarity="rare" picurl="https://nixolium.github.io/sets/EPS-files/img/5.png" num="17">EPS</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Artifact Creature — Toy</type>
+				<maintype>Creature</maintype>
+				<manacost>W</manacost>
+				<cmc>1</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+				<pt>2/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Angelspawn Procedure</name>
+			<text>Enchant creature
+Enchanted creature gets +3/+3 and has flying and &quot;{3}{W}{W}: Create a 4/4 white Angel creature token with flying.&quot;</text>
+			<set rarity="rare" picurl="https://nixolium.github.io/sets/EPS-files/img/6.png" num="6">EPS</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Enchantment — Aura</type>
+				<maintype>Enchantment</maintype>
+				<manacost>2WW</manacost>
+				<cmc>4</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>Be Not Afraid</name>
+			<text>Exile target creature or planeswalker. Its controller creates a 4/4 white Angel creature token with flying.
+Coalesce {5}{W}{W} (You may cast this from your graveyard for {5}{W}{W}. If you do, it enters as a Horror creature after it resolves. Exile it if it would leave the battlefield or not resolve.)
+Flying</text>
+			<set rarity="rare" picurl="https://nixolium.github.io/sets/EPS-files/img/7.png" num="8">EPS</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Sorcery — Revelation</type>
+				<maintype>Sorcery</maintype>
+				<manacost>1W</manacost>
+				<cmc>2</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+				<pt>7/7</pt>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Entropic Extella</name>
+			<text>Once each turn, when you activate a creature you control, it gets +2/+2 until end of turn. Untap that creature.
+{3}{W}{W}, Sacrifice Entropic Extella: Return target artifact or creature card from your graveyard to the battlefield.</text>
+			<set rarity="rare" picurl="https://nixolium.github.io/sets/EPS-files/img/8.png" num="11">EPS</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Enchantment</type>
+				<maintype>Enchantment</maintype>
+				<manacost>1W</manacost>
+				<cmc>2</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>DEEP Anomaly</name>
+			<text>Encode (Whenever this creature attacks, you may activate one of its abilities without paying its costs.)
+Discard a card: DEEP Anomaly gains flying until end of turn.
+{2}{U}: Create a Clue token.</text>
+			<set rarity="rare" picurl="https://nixolium.github.io/sets/EPS-files/img/9.png" num="26">EPS</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Enchantment Creature — Spirit Avatar</type>
+				<maintype>Creature</maintype>
+				<manacost>1U</manacost>
+				<cmc>2</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+				<pt>2/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Script Kitty</name>
+			<text>Flash
+When Script Kitty enters, copy target activated or triggered ability you don&apos;t control. You may choose new targets for the copy.</text>
+			<set rarity="rare" picurl="https://nixolium.github.io/sets/EPS-files/img/10.png" num="34">EPS</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Cat Rogue</type>
+				<maintype>Creature</maintype>
+				<manacost>1U</manacost>
+				<cmc>2</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+				<pt>1/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Network Scanner</name>
+			<text>Whenever you discard or exile a card from your hand, create a Clue token.
+{2}{U}{U}, Sacrifice a Clue: Search your library for an artifact card, reveal it, put it into your hand, then shuffle.</text>
+			<set rarity="rare" picurl="https://nixolium.github.io/sets/EPS-files/img/11.png" num="33">EPS</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Artifact Creature — Construct</type>
+				<maintype>Creature</maintype>
+				<manacost>2U</manacost>
+				<cmc>3</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+				<pt>3/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Chrome Coilfish</name>
+			<text>Flying, vigilance
+Whenever you discard or exile a card from your hand, another target creature you control gets +1/+1 and gains flying until end of turn.
+{T}: Draw a card, then discard a card.</text>
+			<set rarity="rare" picurl="https://nixolium.github.io/sets/EPS-files/img/12.png" num="23">EPS</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Artifact Creature — Fish Drone</type>
+				<maintype>Creature</maintype>
+				<manacost>1U</manacost>
+				<cmc>2</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+				<pt>1/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Smogdrifter</name>
+			<text>Flying
+Whenever Smogdrifter enters, create a Clue token, then sacrifice any number of Clues. Draw a card for each token sacrificed this way.</text>
+			<set rarity="rare" picurl="https://nixolium.github.io/sets/EPS-files/img/13.png" num="35">EPS</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Artifact Creature — Drone</type>
+				<maintype>Creature</maintype>
+				<manacost>3U</manacost>
+				<cmc>4</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+				<pt>3/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Leviathan</name>
+			<text>Whenever LEVIATHAN enters or attacks, you may put a +1/+1 or a loyalty counter on target creature or planeswalker. If you do, you gain control of it.
+Crew 6</text>
+			<set rarity="rare" picurl="https://nixolium.github.io/sets/EPS-files/img/14.png" num="36">EPS</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Artifact — Vehicle</type>
+				<maintype>Artifact</maintype>
+				<manacost>4UU</manacost>
+				<cmc>6</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+				<pt>6/6</pt>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>Railgun Etheree</name>
+			<text>Accelerate (Each card exiled from your hand face down while casting this spell pays for {2}. As a sorcery, pay {2} to return a card exiled this way to your hand.)
+Flying, vigilance</text>
+			<set rarity="rare" picurl="https://nixolium.github.io/sets/EPS-files/img/15.png" num="18">EPS</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Enchantment Creature — Angel Avatar</type>
+				<maintype>Creature</maintype>
+				<manacost>4WW</manacost>
+				<cmc>6</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+				<pt>3/5</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Wavedash</name>
+			<text>Until end of turn, target creature gains hexproof and &quot;{Q}: Draw a card. Activate only once.&quot;</text>
+			<set rarity="rare" picurl="https://nixolium.github.io/sets/EPS-files/img/16.png" num="38">EPS</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Instant</type>
+				<maintype>Instant</maintype>
+				<manacost>U</manacost>
+				<cmc>1</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Kinetic Fling</name>
+			<text>Return target nonland permanent to its owner&apos;s hand. Create a Clue token.
+If your hand is empty, you may sacrifice an artifact. If you do, draw two cards.</text>
+			<set rarity="rare" picurl="https://nixolium.github.io/sets/EPS-files/img/17.png" num="30">EPS</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Instant</type>
+				<maintype>Instant</maintype>
+				<manacost>2U</manacost>
+				<cmc>3</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Digital Cruise</name>
+			<text>Accelerate (Each card exiled from your hand face down while casting this spell pays for {2}. As a sorcery, pay {2} to return a card exiled this way to your hand.)
+Draw three cards.</text>
+			<set rarity="rare" picurl="https://nixolium.github.io/sets/EPS-files/img/18.png" num="28">EPS</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Instant</type>
+				<maintype>Instant</maintype>
+				<manacost>7U</manacost>
+				<cmc>8</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Dazing Chains</name>
+			<text>Accelerate (Each card exiled from your hand face down while casting this spell pays for {2}. As a sorcery, pay {2} to return a card exiled this way to your hand.)
+Tap target nonland permanent. Put three stun counters on it.</text>
+			<set rarity="rare" picurl="https://nixolium.github.io/sets/EPS-files/img/19.png" num="24">EPS</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Instant</type>
+				<maintype>Instant</maintype>
+				<manacost>2U</manacost>
+				<cmc>3</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>All Eyes on You</name>
+			<text>Target player reveals their hand. 
+Draw a card.
+Coalesce {5}{U}{U} (You may cast this from your graveyard for {5}{U}{U}. If you do, it enters as a Horror creature after it resolves. Exile it if it would leave the battlefield or not resolve.)
+Opponents play with their hands revealed.</text>
+			<set rarity="rare" picurl="https://nixolium.github.io/sets/EPS-files/img/20.png" num="22">EPS</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Sorcery — Revelation</type>
+				<maintype>Sorcery</maintype>
+				<manacost>U</manacost>
+				<cmc>1</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+				<pt>4/5</pt>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>TOME 42</name>
+			<text>Indestructible
+At the beginning of each player&apos;s end step, that player may draw a card.
+Discard seven cards: Draw seven cards. TOME 42 becomes a God enchantment creature. Activate only once.</text>
+			<set rarity="mythic" picurl="https://nixolium.github.io/sets/EPS-files/img/21.png" num="37">EPS</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Enchantment</type>
+				<maintype>Enchantment</maintype>
+				<manacost>3U</manacost>
+				<cmc>4</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+				<pt>7/7</pt>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>Ayin, New Humanity&apos;s First</name>
+			<text>Deathtouch, lifelink
+When a creature scavenges Ayin, put a deathtouch and a lifelink counter on it.
+Scavenge {2}{B} ({2}{B}, Exile this card from your graveyard: Put a number of +1/+1 counters equal to this card&apos;s power on target creature. Scavenge only as a sorcery.)</text>
+			<set rarity="rare" picurl="https://nixolium.github.io/sets/EPS-files/img/22.png" num="39">EPS</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Nephilim</type>
+				<maintype>Creature</maintype>
+				<manacost>B</manacost>
+				<cmc>1</cmc>
+				<colors>B</colors>
+				<coloridentity>B</coloridentity>
+				<pt>1/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Qod, Chained and Sleeping</name>
+			<text>You may cast creature cards you own in exile with scavenge.
+Scavenge—{1}{B}, Discard a card. ({1}{B}, Discard a card, Exile this card from your graveyard: Put a number of +1/+1 counters equal to this card&apos;s power on target creature. Scavenge only as a sorcery.)</text>
+			<set rarity="rare" picurl="https://nixolium.github.io/sets/EPS-files/img/23.png" num="52">EPS</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Nephilim</type>
+				<maintype>Creature</maintype>
+				<manacost>1B</manacost>
+				<cmc>2</cmc>
+				<colors>B</colors>
+				<coloridentity>B</coloridentity>
+				<pt>2/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Identity Inquisitor</name>
+			<text>When Identity Inquisitor enters, if you control a legendary nonland permanent, each opponent discards a card. If they didn&apos;t discard an artifact card, you gain 3 life.</text>
+			<set rarity="rare" picurl="https://nixolium.github.io/sets/EPS-files/img/24.png" num="48">EPS</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Artifact Creature — Eye Cleric Construct</type>
+				<maintype>Creature</maintype>
+				<manacost>2B</manacost>
+				<cmc>3</cmc>
+				<colors>B</colors>
+				<coloridentity>B</coloridentity>
+				<pt>3/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Pristine Blacksteel</name>
+			<text>When Pristine Blacksteel enters, create a Core token. (It&apos;s an artifact with &quot;{2}, {T}, Sacrifice this artifact: Create a 2/2 Drone artifact creature token.&quot;)
+Construct and Drone creatures you control get +1/+1.</text>
+			<set rarity="rare" picurl="https://nixolium.github.io/sets/EPS-files/img/25.png" num="4">EPS</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Enchantment</type>
+				<maintype>Enchantment</maintype>
+				<manacost>2</manacost>
+				<cmc>2</cmc>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>Marrowmaw, WORM Deviant</name>
+			<text>Reach, deathtouch
+Other legendary permanents you control have reach and deathtouch.
+Whenever another legendary card is put into a graveyard from anywhere, you may exile it. If you do, put a +1/+1 counter on Marrowmaw, WORM Deviant.</text>
+			<set rarity="rare" picurl="https://nixolium.github.io/sets/EPS-files/img/26.png" num="50">EPS</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Artifact Creature — Construct</type>
+				<maintype>Creature</maintype>
+				<manacost>2B</manacost>
+				<cmc>3</cmc>
+				<colors>B</colors>
+				<coloridentity>B</coloridentity>
+				<pt>3/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>False Shiroyuki, Yeshin&apos;s Next</name>
+			<text>You don&apos;t lose the game for having 0 or less life. (You can still lose the game by drawing from an empty library.)
+Whenever you&apos;re dealt damage, you mill that many cards.</text>
+			<set rarity="mythic" picurl="https://nixolium.github.io/sets/EPS-files/img/27.png" num="43">EPS</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Reflection</type>
+				<maintype>Creature</maintype>
+				<manacost>3BB</manacost>
+				<cmc>5</cmc>
+				<colors>B</colors>
+				<coloridentity>B</coloridentity>
+				<pt>5/5</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Kerna, the First God Machine</name>
+			<text>Flying, ward—Sacrifice two creatures.
+Whenever a player casts a spell, each opponent loses 2 life and you gain 2 life. If that spell was legendary, draw a card.</text>
+			<set rarity="mythic" picurl="https://nixolium.github.io/sets/EPS-files/img/28.png" num="49">EPS</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Artifact Creature — God</type>
+				<maintype>Creature</maintype>
+				<manacost>4BB</manacost>
+				<cmc>6</cmc>
+				<colors>B</colors>
+				<coloridentity>B</coloridentity>
+				<pt>4/6</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Nemesis Protocols</name>
+			<text>Accelerate (Each card exiled from your hand face down while casting this spell pays for {2}. As a sorcery, pay {2} to return a card exiled this way to your hand.)
+Target creature gets -X/-X until end of turn. You gain X life.</text>
+			<set rarity="rare" picurl="https://nixolium.github.io/sets/EPS-files/img/29.png" num="51">EPS</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Instant</type>
+				<maintype>Instant</maintype>
+				<manacost>XB</manacost>
+				<cmc>1</cmc>
+				<colors>B</colors>
+				<coloridentity>B</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Cold Hearts Still Beat</name>
+			<text>Enchant creature
+Enchanted creature gets +2/+2 and has lifelink and &quot;{5}: You draw three cards and lose 3 life.&quot;</text>
+			<set rarity="rare" picurl="https://nixolium.github.io/sets/EPS-files/img/30.png" num="40">EPS</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Enchantment — Aura</type>
+				<maintype>Enchantment</maintype>
+				<manacost>1BB</manacost>
+				<cmc>3</cmc>
+				<colors>B</colors>
+				<coloridentity>B</coloridentity>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>Fleshmoon Whispers</name>
+			<text>As an additional cost to cast this spell, pay 2 life or tap an untapped legendary permanent you control.
+Draw two cards.</text>
+			<set rarity="rare" picurl="https://nixolium.github.io/sets/EPS-files/img/31.png" num="44">EPS</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Sorcery</type>
+				<maintype>Sorcery</maintype>
+				<manacost>BB</manacost>
+				<cmc>2</cmc>
+				<colors>B</colors>
+				<coloridentity>B</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Go for the Throat</name>
+			<text>Destroy target nonartifact creature.</text>
+			<set rarity="rare" picurl="https://nixolium.github.io/sets/EPS-files/img/32.png" num="45">EPS</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Instant</type>
+				<maintype>Instant</maintype>
+				<manacost>1B</manacost>
+				<cmc>2</cmc>
+				<colors>B</colors>
+				<coloridentity>B</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Shut Up Shut Up Shut Up</name>
+			<text>Exile target creature, enchantment, or planeswalker with an activated ability. Its controller loses 2 life.</text>
+			<set rarity="rare" picurl="https://nixolium.github.io/sets/EPS-files/img/33.png" num="54">EPS</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Instant</type>
+				<maintype>Instant</maintype>
+				<manacost>1B</manacost>
+				<cmc>2</cmc>
+				<colors>B</colors>
+				<coloridentity>B</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Red Bastion Guide</name>
+			<text>Encode (Whenever this creature attacks, you may activate one of its abilities without paying its costs.)
+Sacrifice an artifact token: Red Bastion Guide deals 1 damage to each opponent.</text>
+			<set rarity="rare" picurl="https://nixolium.github.io/sets/EPS-files/img/34.png" num="66">EPS</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Enchantment Creature — Demon Avatar</type>
+				<maintype>Creature</maintype>
+				<manacost>R</manacost>
+				<cmc>1</cmc>
+				<colors>R</colors>
+				<coloridentity>R</coloridentity>
+				<pt>1/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>SKAI Vyper</name>
+			<text>Encode (Whenever this creature attacks, you may activate one of its abilities without paying its costs.)
+{4}{R}{R}: Target creature&apos;s controller may sacrifice it. If they don&apos;t, SKAI Vyper deals 3 damage to them.</text>
+			<set rarity="rare" picurl="https://nixolium.github.io/sets/EPS-files/img/35.png" num="68">EPS</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Artifact Creature — Snake Construct</type>
+				<maintype>Creature</maintype>
+				<manacost>2RR</manacost>
+				<cmc>4</cmc>
+				<colors>R</colors>
+				<coloridentity>R</coloridentity>
+				<pt>3/5</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Entangled Invader</name>
+			<text>Encode (Whenever this creature attacks, you may activate one of its abilities without paying its costs.)
+{3}{R}: You may discard a card. If you do, exile the top two cards of your library. You may play one of them this turn.</text>
+			<set rarity="rare" picurl="https://nixolium.github.io/sets/EPS-files/img/36.png" num="60">EPS</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Ooze</type>
+				<maintype>Creature</maintype>
+				<manacost>1R</manacost>
+				<cmc>2</cmc>
+				<colors>R</colors>
+				<coloridentity>R</coloridentity>
+				<pt>2/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>New Divinity&apos;s Gaze</name>
+			<text>Accelerate (Each card exiled from your hand face down while casting this spell pays for {2}. As a sorcery, pay {2} to return a card exiled this way to your hand.)
+Gain control of target nonland permanent until end of turn. Untap that permanent. It gains haste until end of turn.</text>
+			<set rarity="rare" picurl="https://nixolium.github.io/sets/EPS-files/img/37.png" num="63">EPS</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Sorcery</type>
+				<maintype>Sorcery</maintype>
+				<manacost>3R</manacost>
+				<cmc>4</cmc>
+				<colors>R</colors>
+				<coloridentity>R</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Synod Anomaly</name>
+			<text>Haste
+Creatures you control with activated abilities get +1/+1 and have haste.</text>
+			<set rarity="rare" picurl="https://nixolium.github.io/sets/EPS-files/img/38.png" num="69">EPS</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Artifact Creature — Spirit Construct</type>
+				<maintype>Creature</maintype>
+				<manacost>2R</manacost>
+				<cmc>3</cmc>
+				<colors>R</colors>
+				<coloridentity>R</coloridentity>
+				<pt>3/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Zipline, Neon Maverick</name>
+			<text>Whenever Zipline, Neon Maverick attacks, up to one target creature you can&apos;t block this turn.
+Whenever you discard or exile a card from your hand, target creature you control gets +1/+0 and gains double strike until end of turn.</text>
+			<set rarity="rare" picurl="https://nixolium.github.io/sets/EPS-files/img/39.png" num="72">EPS</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Artifact Creature — Construct</type>
+				<maintype>Creature</maintype>
+				<manacost>3R</manacost>
+				<cmc>4</cmc>
+				<colors>R</colors>
+				<coloridentity>R</coloridentity>
+				<pt>2/5</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>On the Benefits of Flesh</name>
+			<text>Choose two —
+• Create a Core token. (It&apos;s an artifact with &quot;{2}, {T}, Sacrifice this artifact: Create a 2/2 Drone artifact creature token.&quot;)
+• Draw two cards, then discard two cards.
+• Add {C}{C}. You can&apos;t spend this mana to cast spells.</text>
+			<set rarity="rare" picurl="https://nixolium.github.io/sets/EPS-files/img/40.png" num="65">EPS</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Instant</type>
+				<maintype>Instant</maintype>
+				<manacost>1R</manacost>
+				<cmc>2</cmc>
+				<colors>R</colors>
+				<coloridentity>R</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>SKAI, Horizon&apos;s End</name>
+			<text>Flying, first strike
+Creatures you control get &quot;{2}: This creature gets +1/+1 until end of turn.&quot;
+Whenever you activate a creature you control, SKAI, Horizon&apos;s End gets +1/+1 until end of turn.</text>
+			<set rarity="mythic" picurl="https://nixolium.github.io/sets/EPS-files/img/41.png" num="67">EPS</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Artifact Creature — Eye</type>
+				<maintype>Creature</maintype>
+				<manacost>1RR</manacost>
+				<cmc>3</cmc>
+				<colors>R</colors>
+				<coloridentity>R</coloridentity>
+				<pt>3/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Break the Glass</name>
+			<text>Choose one or more —
+• Destroy target artifact.
+• Break the Glass deals 3 damage to any target and 3 damage to you.</text>
+			<set rarity="rare" picurl="https://nixolium.github.io/sets/EPS-files/img/42.png" num="56">EPS</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Sorcery</type>
+				<maintype>Sorcery</maintype>
+				<manacost>1R</manacost>
+				<cmc>2</cmc>
+				<colors>R</colors>
+				<coloridentity>R</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Whitewing&apos;s Blessing</name>
+			<text>Enchant creature
+Enchanted creature gets +3/+3 and has &quot;{3}{R}{R}, {T}: This creature deals damage equal to its power to any target.&quot;</text>
+			<set rarity="rare" picurl="https://nixolium.github.io/sets/EPS-files/img/43.png" num="71">EPS</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Enchantment — Aura</type>
+				<maintype>Enchantment</maintype>
+				<manacost>2RR</manacost>
+				<cmc>4</cmc>
+				<colors>R</colors>
+				<coloridentity>R</coloridentity>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>Maverick&apos;s Renegade</name>
+			<text>Accelerate (Each card exiled from your hand face down while casting this spell pays for {2}. As a sorcery, pay {2} to return a card exiled this way to your hand.)
+When you return this card from exile to your hand, you may reveal it. If you do, put it onto the battlefield.</text>
+			<set rarity="rare" picurl="https://nixolium.github.io/sets/EPS-files/img/44.png" num="62">EPS</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Human Rogue</type>
+				<maintype>Creature</maintype>
+				<manacost>2R</manacost>
+				<cmc>3</cmc>
+				<colors>R</colors>
+				<coloridentity>R</coloridentity>
+				<pt>3/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Nobody Left is Real</name>
+			<text>Add {R}{R}{R}{R}. When you do, you may pay {X}. If you do, create a token that&apos;s a copy of target creature with mana value X or less. It gains haste until end of turn. Sacrifice it at the beginning of the next end step.</text>
+			<set rarity="rare" picurl="https://nixolium.github.io/sets/EPS-files/img/45.png" num="64">EPS</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Sorcery</type>
+				<maintype>Sorcery</maintype>
+				<manacost>1RR</manacost>
+				<cmc>3</cmc>
+				<colors>R</colors>
+				<coloridentity>R</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Cold Detonation</name>
+			<text>Cold Detonation deals 2 damage to any target.
+If your hand is empty, create a Core token. (It&apos;s an artifact with &quot;{2}, {T}, Sacrifice this artifact: Create a 2/2 Drone artifact creature token.&quot;)</text>
+			<set rarity="rare" picurl="https://nixolium.github.io/sets/EPS-files/img/46.png" num="59">EPS</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Instant</type>
+				<maintype>Instant</maintype>
+				<manacost>R</manacost>
+				<cmc>1</cmc>
+				<colors>R</colors>
+				<coloridentity>R</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Gehenna Ray</name>
+			<text>Accelerate (Each card exiled from your hand face down while casting this spell pays for {2}. As a sorcery, pay {2} to return a card exiled this way to your hand.)
+Gehenna Ray deals 5 damage to target creature or planeswalker. If it would die this turn, exile it instead.</text>
+			<set rarity="rare" picurl="https://nixolium.github.io/sets/EPS-files/img/47.png" num="61">EPS</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Instant</type>
+				<maintype>Instant</maintype>
+				<manacost>4R</manacost>
+				<cmc>5</cmc>
+				<colors>R</colors>
+				<coloridentity>R</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>WORM Stalks</name>
+			<text>Vigilance
+{T}: Add {C}{C}. You can&apos;t spend this mana to cast spells. Activate only if you&apos;ve attacked this turn.</text>
+			<set rarity="rare" picurl="https://nixolium.github.io/sets/EPS-files/img/48.png" num="89">EPS</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Artifact Creature — Seahorse Drone</type>
+				<maintype>Creature</maintype>
+				<manacost>G</manacost>
+				<cmc>1</cmc>
+				<colors>G</colors>
+				<coloridentity>G</coloridentity>
+				<pt>1/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>BGNS Fleshproduct</name>
+			<text>As long as BGNS Fleshproduct has three or more counters on it, it has vigilance and trample.
+Whenever an artifact you control enters, put a +1/+1 counter on target creature you control.</text>
+			<set rarity="rare" picurl="https://nixolium.github.io/sets/EPS-files/img/49.png" num="73">EPS</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Homunculus Ooze</type>
+				<maintype>Creature</maintype>
+				<manacost>1G</manacost>
+				<cmc>2</cmc>
+				<colors>G</colors>
+				<coloridentity>G</coloridentity>
+				<pt>1/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Space Racer</name>
+			<text>Reach
+When Space Racer enters, create a Core token. (It&apos;s an artifact with &quot;{2}, {T}, Sacrifice this artifact: Create a 2/2 Drone artifact creature token.&quot;)</text>
+			<set rarity="rare" picurl="https://nixolium.github.io/sets/EPS-files/img/50.png" num="84">EPS</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Enchantment Creature — Avatar Artificer</type>
+				<maintype>Creature</maintype>
+				<manacost>G</manacost>
+				<cmc>1</cmc>
+				<colors>G</colors>
+				<coloridentity>G</coloridentity>
+				<pt>1/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Penda, Leyweaver</name>
+			<text>When Penda, Leyweaver enters, create a tapped Core token. (It&apos;s an artifact with &quot;{2}, {T}, Sacrifice this artifact: Create a 2/2 Drone artifact creature token.&quot;)
+Artifacts you control have &quot;{T}: Add one mana of any color.&quot;</text>
+			<set rarity="rare" picurl="https://nixolium.github.io/sets/EPS-files/img/51.png" num="80">EPS</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Spirit Artificer</type>
+				<maintype>Creature</maintype>
+				<manacost>2G</manacost>
+				<cmc>3</cmc>
+				<colors>G</colors>
+				<coloridentity>G</coloridentity>
+				<pt>1/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>The BGNS Initiative</name>
+			<text>Modified creatures you control have trample.
+Cards in your graveyard with power X have &quot;scavenge—Exile X cards from your hand or graveyard.&quot; You may only scavenge once each turn this way. (Exile this and X other cards from your graveyard: Put X +1/+1 counters on target creature. Scavenge only as a sorcery.)</text>
+			<set rarity="rare" picurl="https://nixolium.github.io/sets/EPS-files/img/52.png" num="74">EPS</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Enchantment</type>
+				<maintype>Enchantment</maintype>
+				<manacost>1GG</manacost>
+				<cmc>3</cmc>
+				<colors>G</colors>
+				<coloridentity>G</coloridentity>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>WORM, Mirage Serpent</name>
+			<text>Vigilance, trample, ward {2}
+Whenever you cast a creature spell, create an artifact token with its name and abilities. (It isn&apos;t a creature or legendary.)</text>
+			<set rarity="mythic" picurl="https://nixolium.github.io/sets/EPS-files/img/53.png" num="88">EPS</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Artifact Creature — Construct</type>
+				<maintype>Creature</maintype>
+				<manacost>3GG</manacost>
+				<cmc>5</cmc>
+				<colors>G</colors>
+				<coloridentity>G</coloridentity>
+				<pt>5/5</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Scarholm Reaver</name>
+			<text>Flash
+Whenever you scavenge another card, you may return Scarholm Reaver from your graveyard to the battlefield.
+Scavenge {4}{G}{G} ({4}{G}{G}, Exile this card from your graveyard: Put a number of +1/+1 counters equal to this card&apos;s power on target creature. Scavenge only as a sorcery.)</text>
+			<set rarity="rare" picurl="https://nixolium.github.io/sets/EPS-files/img/54.png" num="81">EPS</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Artifact Creature — Hound Drone</type>
+				<maintype>Creature</maintype>
+				<manacost>2GG</manacost>
+				<cmc>4</cmc>
+				<colors>G</colors>
+				<coloridentity>G</coloridentity>
+				<pt>4/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Yeshin, BGNS Harbinger</name>
+			<text>Trample
+Whenever another creature you control enters, if it has the same power and toughness, you may have that creature become 4/4. If this is the second time this ability triggered this turn, draw a card.</text>
+			<set rarity="rare" picurl="https://nixolium.github.io/sets/EPS-files/img/55.png" num="90">EPS</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Artifact Creature — Construct</type>
+				<maintype>Creature</maintype>
+				<manacost>2GG</manacost>
+				<cmc>4</cmc>
+				<colors>G</colors>
+				<coloridentity>G</coloridentity>
+				<pt>4/4</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Voiceless Sanctuary</name>
+			<text>Encode (Whenever this creature attacks, you may activate one of its abilities without paying its costs.)
+{1}{G}, Discard a card: Create two tapped 2/1 red Human creature tokens.
+{2}{G}{G}: Up to two creatures become 6/6. (This lasts indefinitely.)</text>
+			<set rarity="rare" picurl="https://nixolium.github.io/sets/EPS-files/img/56.png" num="85">EPS</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Enchantment Creature — Eye Shrine</type>
+				<maintype>Creature</maintype>
+				<manacost>4GG</manacost>
+				<cmc>6</cmc>
+				<colors>G</colors>
+				<coloridentity>G</coloridentity>
+				<pt>6/6</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Grisly Retrieval</name>
+			<text>Target creature you control fights another target creature. (Each deals damage equal to its power to the other.)
+Whenever a creature that fights this way dies this turn, create a Core token. (It&apos;s an artifact with &quot;{2}, {T}, Sacrifice this artifact: Create a 2/2 Drone artifact creature token.&quot;)</text>
+			<set rarity="rare" picurl="https://nixolium.github.io/sets/EPS-files/img/57.png" num="77">EPS</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Sorcery</type>
+				<maintype>Sorcery</maintype>
+				<manacost>G</manacost>
+				<cmc>1</cmc>
+				<colors>G</colors>
+				<coloridentity>G</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Everlasting Mantle</name>
+			<text>Flash
+Enchant creature
+When Everlasting Mantle enters, enchanted creature gains protection from noncreature until end of turn.
+Enchanted creature gets +2/+2.</text>
+			<set rarity="rare" picurl="https://nixolium.github.io/sets/EPS-files/img/58.png" num="75">EPS</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Enchantment — Aura</type>
+				<maintype>Enchantment</maintype>
+				<manacost>1G</manacost>
+				<cmc>2</cmc>
+				<colors>G</colors>
+				<coloridentity>G</coloridentity>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>Illiterate Prorator</name>
+			<text>Trample
+Whenever an artifact you control dies, put a +1/+1 counter on Illiterate Prorator.
+Sacrifice a token: You may move a counter from Illiterate Prorator to another target creature. Activate only as a sorcery.</text>
+			<set rarity="rare" picurl="https://nixolium.github.io/sets/EPS-files/img/59.png" num="78">EPS</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Artifact Creature — Construct</type>
+				<maintype>Creature</maintype>
+				<manacost>1G</manacost>
+				<cmc>2</cmc>
+				<colors>G</colors>
+				<coloridentity>G</coloridentity>
+				<pt>2/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Allocate Potential</name>
+			<text>Search your library for a card with an activated ability, reveal it, put it into your hand, then shuffle.</text>
+			<set rarity="rare" picurl="https://nixolium.github.io/sets/EPS-files/img/60.png" num="91">EPS</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Sorcery</type>
+				<maintype>Sorcery</maintype>
+				<manacost>GW</manacost>
+				<cmc>2</cmc>
+				<colors>WG</colors>
+				<coloridentity>WG</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Eminevoyance</name>
+			<text>Each creature you control gets +1/+1 for each loyalty counter on it.
+At the beginning of your end step, put a loyalty counter on any number of target legendary permanents you control.</text>
+			<set rarity="rare" picurl="https://nixolium.github.io/sets/EPS-files/img/61.png" num="94">EPS</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Enchantment</type>
+				<maintype>Enchantment</maintype>
+				<manacost>WB</manacost>
+				<cmc>2</cmc>
+				<colors>WB</colors>
+				<coloridentity>WB</coloridentity>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>Atelier Technopath</name>
+			<text>Whenever you discard or exile a card from your hand, choose one you haven&apos;t chosen this turn —
+• Create a 2/2 Drone artifact creature token.
+• Draw a card.</text>
+			<set rarity="rare" picurl="https://nixolium.github.io/sets/EPS-files/img/62.png" num="93">EPS</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Nephilim Artificer</type>
+				<maintype>Creature</maintype>
+				<manacost>1UR</manacost>
+				<cmc>3</cmc>
+				<colors>UR</colors>
+				<coloridentity>UR</coloridentity>
+				<pt>2/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Palesign Death Engine</name>
+			<text>Protection from mana value 2 or less (This creature can&apos;t be blocked, targeted, dealt damage, enchanted, or equipped by anything with mana value 2 or less.)
+Whenever you scavenge, put two +1/+1 counters on each creature you control.</text>
+			<set rarity="rare" picurl="https://nixolium.github.io/sets/EPS-files/img/63.png" num="97">EPS</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Artifact Creature — Beast Construct</type>
+				<maintype>Creature</maintype>
+				<manacost>2BG</manacost>
+				<cmc>4</cmc>
+				<colors>BG</colors>
+				<coloridentity>BG</coloridentity>
+				<pt>4/4</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Kalista, Gilded Mixologist</name>
+			<text>If an ability of another creature you control triggers, if that creature attacked this turn, you may have that ability trigger an additional time.
+{T}: Another target creature gains haste until end of turn.</text>
+			<set rarity="rare" picurl="https://nixolium.github.io/sets/EPS-files/img/64.png" num="96">EPS</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Human Advisor</type>
+				<maintype>Creature</maintype>
+				<manacost>1RW</manacost>
+				<cmc>3</cmc>
+				<colors>WR</colors>
+				<coloridentity>WR</coloridentity>
+				<pt>2/4</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>The Epsilon Network</name>
+			<text>The Epsilon Network has the activated abilities of each Eye you control.
+{4}: Target noncreature token becomes a 4/4 Eye creature in addition to its other types. It gains flying. (Indefinitely.)</text>
+			<set rarity="rare" picurl="https://nixolium.github.io/sets/EPS-files/img/65.png" num="95">EPS</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Artifact</type>
+				<maintype>Artifact</maintype>
+				<manacost>GU</manacost>
+				<cmc>2</cmc>
+				<colors>UG</colors>
+				<coloridentity>UG</coloridentity>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>The Whirring Grows Louder</name>
+			<text>Create a Clue or Core token. (They are artifacts with &quot;{2}, Sacrifice this artifact: Draw a card.&quot; and &quot;{2}, {T}, Sacrifice this artifact: Create a 2/2 Drone artifact creature token.&quot; respectively.)</text>
+			<set rarity="rare" picurl="https://nixolium.github.io/sets/EPS-files/img/66.png" num="87">EPS</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Sorcery</type>
+				<maintype>Sorcery</maintype>
+				<manacost>0</manacost>
+				<cmc>0</cmc>
+				<colors>G</colors>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Wireframe Curator</name>
+			<text>Encode (Whenever this creature attacks, you may activate one of its abilities without paying its costs.)
+{4}: Create a Core token. (It&apos;s an artifact with &quot;{2}, {T}, Sacrifice this artifact: Create a 2/2 Drone artifact creature token.&quot;)</text>
+			<set rarity="rare" picurl="https://nixolium.github.io/sets/EPS-files/img/67.png" num="105">EPS</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Artifact Creature — Construct</type>
+				<maintype>Creature</maintype>
+				<manacost>3</manacost>
+				<cmc>3</cmc>
+				<pt>2/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Azalea, Otherworld Executioner</name>
+			<text>At the beginning of your end step, if you&apos;ve activated three or more nonmana abilities this turn, choose one —
+• Exile up to one target nonland permanent with mana value 3 or less.
+• Target player draws a card.</text>
+			<set rarity="rare" picurl="https://nixolium.github.io/sets/EPS-files/img/68.png" num="2">EPS</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Reflection Horror</type>
+				<maintype>Creature</maintype>
+				<manacost>3</manacost>
+				<cmc>3</cmc>
+				<pt>3/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>The Yesterday Machine</name>
+			<text>{T}: Add one mana of any color.
+{T}: Put a card you own in exile into your hand. Activate only once.</text>
+			<set rarity="rare" picurl="https://nixolium.github.io/sets/EPS-files/img/69.png" num="106">EPS</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Artifact</type>
+				<maintype>Artifact</maintype>
+				<manacost>3</manacost>
+				<cmc>3</cmc>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>Blackbox Gate</name>
+			<text>When Blackbox Gate enters, search your library for a basic land card, reveal it, put it into your hand, then shuffle.
+{T}: Add {C}. You can&apos;t spend this mana to cast spells.
+{2}: Add one mana of any color.</text>
+			<set rarity="rare" picurl="https://nixolium.github.io/sets/EPS-files/img/70.png" num="104">EPS</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Artifact</type>
+				<maintype>Artifact</maintype>
+				<manacost>2</manacost>
+				<cmc>2</cmc>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>Nauta, the Eons Watch</name>
+			<text>Whenever another artifact you control enters, put a flying counter on target creature you control.
+Remove four counters from Nauta, the Eons Watch: Create a token that&apos;s a copy of another target creature except it&apos;s 4/4. Activate only as a sorcery.</text>
+			<set rarity="rare" picurl="https://nixolium.github.io/sets/EPS-files/img/71.png" num="32">EPS</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Artifact Creature — Construct</type>
+				<maintype>Creature</maintype>
+				<manacost>2UU</manacost>
+				<cmc>4</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+				<pt>4/4</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Argrave Osgood</name>
+			<text>Nontoken artifacts and creatures you control have &quot;{8}, Exile this permanent: Search your library for a permanent card that shares a card type, put it onto the battlefield, then shuffle.&quot;</text>
+			<set rarity="mythic" picurl="https://nixolium.github.io/sets/EPS-files/img/72.png" num="92">EPS</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Human Artificer</type>
+				<maintype>Creature</maintype>
+				<manacost>3RG</manacost>
+				<cmc>5</cmc>
+				<colors>RG</colors>
+				<coloridentity>RG</coloridentity>
+				<pt>4/5</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>She Who is CENSORED</name>
+			<text>Activated abilities cost {2} more to activate unless they&apos;re mana abilities.</text>
+			<set rarity="rare" picurl="https://nixolium.github.io/sets/EPS-files/img/73.png" num="100">EPS</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Reflection</type>
+				<maintype>Creature</maintype>
+				<manacost>WU</manacost>
+				<cmc>2</cmc>
+				<colors>WU</colors>
+				<coloridentity>WU</coloridentity>
+				<pt>2/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Shayu, Palesign Ranger</name>
+			<text>Reach
+When Shayu, Palesign Ranger enters, you may reveal your library. If you do, choose a card with the greatest mana value, shuffle, then put it on top.</text>
+			<set rarity="rare" picurl="https://nixolium.github.io/sets/EPS-files/img/74.png" num="83">EPS</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Human Scout</type>
+				<maintype>Creature</maintype>
+				<manacost>1GG</manacost>
+				<cmc>3</cmc>
+				<colors>G</colors>
+				<coloridentity>G</coloridentity>
+				<pt>3/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Synthetic Black Hole</name>
+			<text>You may cast this spell without paying its mana cost if it&apos;s the only card in your hand.
+Exile target creature or planeswalker.</text>
+			<set rarity="rare" picurl="https://nixolium.github.io/sets/EPS-files/img/75.png" num="55">EPS</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Instant</type>
+				<maintype>Instant</maintype>
+				<manacost>3B</manacost>
+				<cmc>4</cmc>
+				<colors>B</colors>
+				<coloridentity>B</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Everything is Sharp and Hurts</name>
+			<text>Choose one or more —
+• Each opponent discards a card.
+• You may sacrifice a permanent. If you do, you draw a card and you gain 2 life.</text>
+			<set rarity="rare" picurl="https://nixolium.github.io/sets/EPS-files/img/76.png" num="42">EPS</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Sorcery</type>
+				<maintype>Sorcery</maintype>
+				<manacost>B</manacost>
+				<cmc>1</cmc>
+				<colors>B</colors>
+				<coloridentity>B</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Deauthorize</name>
+			<text>Choose one —
+• Counter target noncreature spell unless its controller pays {1}.
+• Return target nonland permanent to its owner&apos;s hand unless its controller pays {1}.</text>
+			<set rarity="rare" picurl="https://nixolium.github.io/sets/EPS-files/img/77.png" num="25">EPS</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Instant</type>
+				<maintype>Instant</maintype>
+				<manacost>U</manacost>
+				<cmc>1</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Enter the Alterverse</name>
+			<text>Draw a card for each blue mana spent to cast this spell.</text>
+			<set rarity="rare" picurl="https://nixolium.github.io/sets/EPS-files/img/78.png" num="29">EPS</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Sorcery</type>
+				<maintype>Sorcery</maintype>
+				<manacost>3U</manacost>
+				<cmc>4</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Orb Eater</name>
+			<text>Whenever Orb Eater enters or attacks, mill two cards.
+Scavenge {3}{G} ({3}{G}, Exile this card from your graveyard: Put a number of +1/+1 counters equal to this card&apos;s power on target creature. Scavenge only as a sorcery.)</text>
+			<set rarity="rare" picurl="https://nixolium.github.io/sets/EPS-files/img/79.png" num="79">EPS</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Artifact Creature — Ox Drone</type>
+				<maintype>Creature</maintype>
+				<manacost>1G</manacost>
+				<cmc>2</cmc>
+				<colors>G</colors>
+				<coloridentity>G</coloridentity>
+				<pt>2/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Kura, Deadzone Innovator</name>
+			<text>If you would create a Clue or Core token, instead create one of each. (They are artifacts with &quot;{2}, Sacrifice this artifact: Draw a card.&quot; and &quot;{2}, {T}, Sacrifice this artifact: Create a 2/2 Drone artifact creature token.&quot; respectively.)
+{T}: Add {C}{C}. You can&apos;t spend this mana to cast spells.</text>
+			<set rarity="rare" picurl="https://nixolium.github.io/sets/EPS-files/img/80.png" num="31">EPS</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Skeleton Artificer</type>
+				<maintype>Creature</maintype>
+				<manacost>2U</manacost>
+				<cmc>3</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+				<pt>2/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Violence Without Reason</name>
+			<text>Create two 2/1 red Human creature tokens. Violence Without Reason deals 2 damage to each creature.
+Coalesce {4}{R}{R} (You may cast this from your graveyard for {4}{R}{R}. If you do, it enters as a Horror creature after it resolves. Exile it if it would leave the battlefield or not resolve.)</text>
+			<set rarity="rare" picurl="https://nixolium.github.io/sets/EPS-files/img/81.png" num="70">EPS</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Sorcery — Revelation</type>
+				<maintype>Sorcery</maintype>
+				<manacost>2R</manacost>
+				<cmc>3</cmc>
+				<colors>R</colors>
+				<coloridentity>R</coloridentity>
+				<pt>4/4</pt>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Science Gone Too Far</name>
+			<text>Put X +1/+1 counters and a trample counter on target creature you control.
+Coalesce {X}{X}{G}{G} (You may cast this from your graveyard for {X}{X}{G}{G}. If you do, it enters as a Horror creature after it resolves. Exile it if it would leave the battlefield or not resolve.)
+{T}: Double the number of counters of each kind on target creature you control.</text>
+			<set rarity="rare" picurl="https://nixolium.github.io/sets/EPS-files/img/82.png" num="82">EPS</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Sorcery — Revelation</type>
+				<maintype>Sorcery</maintype>
+				<manacost>XG</manacost>
+				<cmc>1</cmc>
+				<colors>G</colors>
+				<coloridentity>G</coloridentity>
+				<pt>0/4</pt>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Crowned by Eldritch Kings</name>
+			<text>Return target creature or planeswalker card from your graveyard to your hand.
+Coalesce {4}{B}{B} (You may cast this from your graveyard for {4}{B}{B}. If you do, it enters as a Horror creature after it resolves. Exile it if it would leave the battlefield or not resolve.)</text>
+			<set rarity="rare" picurl="https://nixolium.github.io/sets/EPS-files/img/83.png" num="41">EPS</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Sorcery — Revelation</type>
+				<maintype>Sorcery</maintype>
+				<manacost>B</manacost>
+				<cmc>1</cmc>
+				<colors>B</colors>
+				<coloridentity>B</coloridentity>
+				<pt>5/3</pt>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Somiel, EnLight Crown</name>
+			<text>Flying, lifelink
+Whenever you activate a creature you control, it gains flying and lifelink until end of turn. Then you may have that creature&apos;s base power and toughness become equal to Somiel&apos;s power and toughness.</text>
+			<set rarity="mythic" picurl="https://nixolium.github.io/sets/EPS-files/img/84.png" num="19">EPS</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Horror Angel</type>
+				<maintype>Creature</maintype>
+				<manacost>3WW</manacost>
+				<cmc>5</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+				<pt>5/5</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Celosia, the Level Runner</name>
+			<text>Whenever a source you control deals noncombat damage, put a loyalty counter on Celosia, then scry 1.
+[0]: Celosia deals 1 damage to target player or planeswalker.
+[-X]: Exile the top X cards of your library. You may play them this turn.</text>
+			<set rarity="mythic" picurl="https://nixolium.github.io/sets/EPS-files/img/85.png" num="58">EPS</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Planeswalker — Celosia</type>
+				<maintype>Planeswalker</maintype>
+				<manacost>RR</manacost>
+				<cmc>2</cmc>
+				<colors>R</colors>
+				<coloridentity>R</coloridentity>
+				<loyalty>2</loyalty>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>Hall of the Undesirables</name>
+			<text>At the beginning of your end step, target opponent chooses a number. When they do, choose one —
+• You gain that much life.
+• You draw a card and lose that much life.</text>
+			<set rarity="rare" picurl="https://nixolium.github.io/sets/EPS-files/img/86.png" num="46">EPS</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Enchantment</type>
+				<maintype>Enchantment</maintype>
+				<manacost>BB</manacost>
+				<cmc>2</cmc>
+				<colors>B</colors>
+				<coloridentity>B</coloridentity>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>Celosia Conquers the Sky</name>
+			<text>Celosia Conquers the Sky deals 3 damage to each creature and planeswalker. Exile cards from the top of your library equal to excess damage dealt this way. Until the end of your next turn, you may play those cards.
+Exile Celosia Conquers the Sky.</text>
+			<set rarity="rare" picurl="https://nixolium.github.io/sets/EPS-files/img/87.png" num="57">EPS</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Sorcery</type>
+				<maintype>Sorcery</maintype>
+				<manacost>3RR</manacost>
+				<cmc>5</cmc>
+				<colors>R</colors>
+				<coloridentity>R</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Deem Unnecessary</name>
+			<text>Accelerate (Each card exiled from your hand face down while casting this spell pays for {2}. As a sorcery, pay {2} to return a card exiled this way to your hand.)
+Exile target nonland permanent with mana value 3 or less.</text>
+			<set rarity="rare" picurl="https://nixolium.github.io/sets/EPS-files/img/88.png" num="9">EPS</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Instant</type>
+				<maintype>Instant</maintype>
+				<manacost>2W</manacost>
+				<cmc>3</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Out of Order</name>
+			<text>Flash
+When Out of Order enters, exile target artifact, enchantment, or planeswalker.
+Players can&apos;t cast spells with the same name as a card exiled by Out of Order.</text>
+			<set rarity="rare" picurl="https://nixolium.github.io/sets/EPS-files/img/89.png" num="16">EPS</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Enchantment</type>
+				<maintype>Enchantment</maintype>
+				<manacost>1W</manacost>
+				<cmc>2</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>Walls Stained Red</name>
+			<text>For each card type, you may exile a card of that type from your graveyard. As long as it&apos;s exiled, you may pay {2} as a sorcery to put it into your hand.
+Put Walls Stained Red on the bottom of its owner&apos;s library.</text>
+			<set rarity="rare" picurl="https://nixolium.github.io/sets/EPS-files/img/90.png" num="86">EPS</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Sorcery</type>
+				<maintype>Sorcery</maintype>
+				<manacost>1G</manacost>
+				<cmc>2</cmc>
+				<colors>G</colors>
+				<coloridentity>G</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Osgood&apos;s Lunacy Moderator</name>
+			<text>When Osgood&apos;s Lunacy Moderator enters, if you control a legendary nonland permanent, put two +1/+1 counters on this creature. Otherwise, create Shiny Rock, a legendary artifact token. (It has no abilities.)</text>
+			<set rarity="rare" picurl="https://nixolium.github.io/sets/EPS-files/img/91.png" num="15">EPS</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Artifact Creature — Construct Artificer</type>
+				<maintype>Creature</maintype>
+				<manacost>1W</manacost>
+				<cmc>2</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+				<pt>2/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Sacreligion&apos;s Intercessor</name>
+			<text>When Sacreligion&apos;s Intercessor enters, reveal cards from the top of your library until you reveal a legendary card. You may put it into your hand. If you do, you lose 1 life for each card revealed this way. Put the rest onto the bottom of your library in a random order.</text>
+			<set rarity="rare" picurl="https://nixolium.github.io/sets/EPS-files/img/92.png" num="53">EPS</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Nephilim Cleric</type>
+				<maintype>Creature</maintype>
+				<manacost>1B</manacost>
+				<cmc>2</cmc>
+				<colors>B</colors>
+				<coloridentity>B</coloridentity>
+				<pt>2/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Here Without You</name>
+			<text>Target opponent may pay 2 life. If they do, draw two cards. Otherwise, create a 4/4 black Horror creature token.</text>
+			<set rarity="rare" picurl="https://nixolium.github.io/sets/EPS-files/img/93.png" num="47">EPS</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Sorcery</type>
+				<maintype>Sorcery</maintype>
+				<manacost>1B</manacost>
+				<cmc>2</cmc>
+				<colors>B</colors>
+				<coloridentity>B</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Atelier Raycaster</name>
+			<text>When Atelier Raycaster enters, you may return another permanent you control to its owner&apos;s hand. If you do, create a Clue token.
+Clues you control have &quot;{2}, {T}: Each player draws a card.&quot;</text>
+			<set rarity="rare" picurl="https://nixolium.github.io/sets/EPS-files/img/94.png" num="7">EPS</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Enchantment Creature — Moonfolk Avatar</type>
+				<maintype>Creature</maintype>
+				<manacost>2W</manacost>
+				<cmc>3</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+				<pt>3/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>The Halcyon Revolution</name>
+			<text>Each player may choose a creature or planeswalker they control. It becomes an artifact. (It loses its other card types.)
+Destroy all creatures and planeswalkers.</text>
+			<set rarity="rare" picurl="https://nixolium.github.io/sets/EPS-files/img/95.png" num="12">EPS</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Sorcery</type>
+				<maintype>Sorcery</maintype>
+				<manacost>2WW</manacost>
+				<cmc>4</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Wayfarer&apos;s Shrine</name>
+			<text>{T}, Pay 1 life, Sacrifice Wayfarer&apos;s Shrine: Search your library for a basic land card, put it onto the battlefield, then shuffle.</text>
+			<set rarity="masterpiece" picurl="https://nixolium.github.io/sets/EPS-files/img/96.png" num="1">EPS</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Land</type>
+				<maintype>Land</maintype>
+				<manacost></manacost>
+				<cmc>0</cmc>
+			</prop>
+			<tablerow>0</tablerow>
+		</card>
+		<card>
+			<name>Extraction Altar</name>
+			<text>Extraction Altar enters tapped unless you have two or fewer other cards in hand.
+{T}: Add {W}, {U}, or {B}.</text>
+			<set rarity="rare" picurl="https://nixolium.github.io/sets/EPS-files/img/97.png" num="109">EPS</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Land</type>
+				<maintype>Land</maintype>
+				<manacost></manacost>
+				<cmc>0</cmc>
+				<coloridentity>WUB</coloridentity>
+			</prop>
+			<tablerow>0</tablerow>
+		</card>
+		<card>
+			<name>Field of Blades</name>
+			<text>Field of Blades enters tapped unless you have two or fewer other cards in hand.
+{T}: Add {R}, {W}, or {B}.</text>
+			<set rarity="rare" picurl="https://nixolium.github.io/sets/EPS-files/img/98.png" num="110">EPS</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Land</type>
+				<maintype>Land</maintype>
+				<manacost></manacost>
+				<cmc>0</cmc>
+				<coloridentity>WBR</coloridentity>
+			</prop>
+			<tablerow>0</tablerow>
+		</card>
+		<card>
+			<name>Monitored Crossings</name>
+			<text>Monitored Crossings enters tapped unless you have two or fewer other cards in hand.
+{T}: Add {G}, {W}, or {U}.</text>
+			<set rarity="rare" picurl="https://nixolium.github.io/sets/EPS-files/img/99.png" num="116">EPS</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Land</type>
+				<maintype>Land</maintype>
+				<manacost></manacost>
+				<cmc>0</cmc>
+				<coloridentity>WUG</coloridentity>
+			</prop>
+			<tablerow>0</tablerow>
+		</card>
+		<card>
+			<name>Feed the Machine</name>
+			<text>Choose one —
+• Destroy target artifact or enchantment.
+• Target creature you control deals damage equal to its power to target creature or planeswalker.</text>
+			<set rarity="rare" picurl="https://nixolium.github.io/sets/EPS-files/img/100.png" num="76">EPS</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Instant</type>
+				<maintype>Instant</maintype>
+				<manacost>1G</manacost>
+				<cmc>2</cmc>
+				<colors>G</colors>
+				<coloridentity>G</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Holographic River</name>
+			<text>Holographic River enters tapped unless you have two or fewer other cards in hand.
+{T}: Add {G}, {U}, or {R}.</text>
+			<set rarity="rare" picurl="https://nixolium.github.io/sets/EPS-files/img/101.png" num="112">EPS</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Land</type>
+				<maintype>Land</maintype>
+				<manacost></manacost>
+				<cmc>0</cmc>
+				<coloridentity>URG</coloridentity>
+			</prop>
+			<tablerow>0</tablerow>
+		</card>
+		<card>
+			<name>Desolate Highway</name>
+			<text>Desolate Highway enters tapped unless you have two or fewer other cards in hand.
+{T}: Add {B}, {R}, or {G}.</text>
+			<set rarity="rare" picurl="https://nixolium.github.io/sets/EPS-files/img/102.png" num="108">EPS</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Land</type>
+				<maintype>Land</maintype>
+				<manacost></manacost>
+				<cmc>0</cmc>
+				<coloridentity>BRG</coloridentity>
+			</prop>
+			<tablerow>0</tablerow>
+		</card>
+		<card>
+			<name>Murmuring Expanse</name>
+			<text>Murmuring Expanse enters tapped unless you have two or fewer other cards in hand.
+{T}: Add {U}, {B}, or {R}.</text>
+			<set rarity="rare" picurl="https://nixolium.github.io/sets/EPS-files/img/103.png" num="118">EPS</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Land</type>
+				<maintype>Land</maintype>
+				<manacost></manacost>
+				<cmc>0</cmc>
+				<coloridentity>UBR</coloridentity>
+			</prop>
+			<tablerow>0</tablerow>
+		</card>
+		<card>
+			<name>Kerosine Coast</name>
+			<text>Kerosine Coast enters tapped unless you have two or fewer other cards in hand.
+{T}: Add {B}, {G}, or {U}.</text>
+			<set rarity="rare" picurl="https://nixolium.github.io/sets/EPS-files/img/104.png" num="115">EPS</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Land</type>
+				<maintype>Land</maintype>
+				<manacost></manacost>
+				<cmc>0</cmc>
+				<coloridentity>UBG</coloridentity>
+			</prop>
+			<tablerow>0</tablerow>
+		</card>
+		<card>
+			<name>Industrial Wreckage</name>
+			<text>Industrial Wreckage enters tapped unless you have two or fewer other cards in hand.
+{T}: Add {W}, {B}, or {G}.</text>
+			<set rarity="rare" picurl="https://nixolium.github.io/sets/EPS-files/img/105.png" num="113">EPS</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Land</type>
+				<maintype>Land</maintype>
+				<manacost></manacost>
+				<cmc>0</cmc>
+				<coloridentity>WBG</coloridentity>
+			</prop>
+			<tablerow>0</tablerow>
+		</card>
+		<card>
+			<name>Crimson Foyer</name>
+			<text>Crimson Foyer enters tapped unless you have two or fewer other cards in hand.
+{T}: Add {R}, {G}, or {W}.</text>
+			<set rarity="rare" picurl="https://nixolium.github.io/sets/EPS-files/img/106.png" num="107">EPS</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Land</type>
+				<maintype>Land</maintype>
+				<manacost></manacost>
+				<cmc>0</cmc>
+				<coloridentity>WRG</coloridentity>
+			</prop>
+			<tablerow>0</tablerow>
+		</card>
+		<card>
+			<name>Radio Tower</name>
+			<text>Radio Tower enters tapped unless you have two or fewer other cards in hand.
+{T}: Add {U}, {R}, or {W}.</text>
+			<set rarity="rare" picurl="https://nixolium.github.io/sets/EPS-files/img/107.png" num="121">EPS</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Land</type>
+				<maintype>Land</maintype>
+				<manacost></manacost>
+				<cmc>0</cmc>
+				<coloridentity>WUR</coloridentity>
+			</prop>
+			<tablerow>0</tablerow>
+		</card>
+		<card>
+			<name>Astral Ambiance</name>
+			<text>At the beginning of your end step, you may exile target card from a graveyard.
+{W}{U}{B}{R}{G}: Astral Ambiance becomes a 7/7 Horror creature in addition to its other types. (This lasts indefinitely.)</text>
+			<set rarity="rare" picurl="https://nixolium.github.io/sets/EPS-files/img/108.png" num="1">EPS</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Enchantment</type>
+				<maintype>Enchantment</maintype>
+				<manacost>1</manacost>
+				<cmc>1</cmc>
+				<coloridentity>WUBRG</coloridentity>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>Query Network</name>
+			<text>When Query Network enters, each player may scry 2.
+{T}: Add {C}.</text>
+			<set rarity="rare" picurl="https://nixolium.github.io/sets/EPS-files/img/109.png" num="120">EPS</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Land</type>
+				<maintype>Land</maintype>
+				<manacost></manacost>
+				<cmc>0</cmc>
+			</prop>
+			<tablerow>0</tablerow>
+		</card>
+		<card>
+			<name>Wicked Weaponry</name>
+			<text>As long as it&apos;s your turn, permanents you control with two or more card types have menace, lifelink, and haste.</text>
+			<set rarity="rare" picurl="https://nixolium.github.io/sets/EPS-files/img/110.png" num="103">EPS</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Enchantment</type>
+				<maintype>Enchantment</maintype>
+				<manacost>BR</manacost>
+				<cmc>2</cmc>
+				<colors>BR</colors>
+				<coloridentity>BR</coloridentity>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>Quicksilver Holo</name>
+			<text>At the beginning of your end step, you may draw X cards, where X is Quicksilver Holo&apos;s power. If you do, discard that many cards.
+{2}: Quicksilver Holo gets +1/+1 until end of turn.</text>
+			<set rarity="rare" picurl="https://nixolium.github.io/sets/EPS-files/img/111.png" num="98">EPS</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Enchantment Creature — Elf Avatar</type>
+				<maintype>Creature</maintype>
+				<manacost>1UB</manacost>
+				<cmc>3</cmc>
+				<colors>UB</colors>
+				<coloridentity>UB</coloridentity>
+				<pt>2/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Digital Champion</name>
+			<text>Flash
+Digital Champion can only attack or block alone.
+Whenever you discard or exile a card from your hand, put a +1/+1 counter on Digital Champion.</text>
+			<set rarity="rare" picurl="https://nixolium.github.io/sets/EPS-files/img/112.png" num="27">EPS</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Human Artificer</type>
+				<maintype>Creature</maintype>
+				<manacost>U</manacost>
+				<cmc>1</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+				<pt>1/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Serenyi, the Heresiarch</name>
+			<text>When Serenyi dies, exile him. When you do, create Antihero&apos;s Path, a black Saga enchantment token with the following loyalty abilities as chapters, in order.
+[+1]: Create a 2/1 red Human creature token.
+[0]: Put a lifelink counter on target permanent you control.
+[-3]: This permanent deals 3 damage to any target. This damages creatures in the form of -1/-1 counters.</text>
+			<set rarity="mythic" picurl="https://nixolium.github.io/sets/EPS-files/img/113.png" num="99">EPS</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Planeswalker — Serenyi</type>
+				<maintype>Planeswalker</maintype>
+				<manacost>1BBR</manacost>
+				<cmc>4</cmc>
+				<colors>BR</colors>
+				<coloridentity>BR</coloridentity>
+				<loyalty>3</loyalty>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>Spectral Spellbreaker</name>
+			<text>Spectral Spellbreaker has protection from each opponent that controls no creatures (This creature can&apos;t be blocked, targeted or dealt damage by each opponent that controls no creatures.)</text>
+			<set rarity="rare" picurl="https://nixolium.github.io/sets/EPS-files/img/114.png" num="20">EPS</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Enchantment Creature — Avatar Assassin</type>
+				<maintype>Creature</maintype>
+				<manacost>1W</manacost>
+				<cmc>2</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+				<pt>3/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Vielle, the Night Electric</name>
+			<text>Deathtouch, protection from legendary
+Whenever you activate a non-mana ability, if you removed a counter or sacrificed to activate it, copy that ability. You may choose new targets for the copy.</text>
+			<set rarity="mythic" picurl="https://nixolium.github.io/sets/EPS-files/img/115.png" num="102">EPS</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Human Axiom</type>
+				<maintype>Creature</maintype>
+				<manacost>1UBB</manacost>
+				<cmc>4</cmc>
+				<colors>UB</colors>
+				<coloridentity>UB</coloridentity>
+				<pt>4/5</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Hexarchate Aethershell</name>
+			<text>When Hexarchate Aethershell enters, you may put a permanent card with mana value 1 from your hand onto the battlefield.</text>
+			<set rarity="rare" picurl="https://nixolium.github.io/sets/EPS-files/img/116.png" num="3">EPS</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Enchantment Creature — Avatar</type>
+				<maintype>Creature</maintype>
+				<manacost>1</manacost>
+				<cmc>1</cmc>
+				<pt>1/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Synod Skitterer</name>
+			<text>Trample
+Synod Skitterer gets +1/+1 for each artifact you control.</text>
+			<set rarity="rare" picurl="https://nixolium.github.io/sets/EPS-files/img/117.png" num="101">EPS</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Artifact Creature — Drone</type>
+				<maintype>Creature</maintype>
+				<manacost>RG</manacost>
+				<cmc>2</cmc>
+				<colors>RG</colors>
+				<coloridentity>RG</coloridentity>
+				<pt>0/0</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Plains</name>
+			<text></text>
+			<set rarity="common" picurl="https://nixolium.github.io/sets/EPS-files/img/118.png" num="122">EPS</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Basic Land — Plains</type>
+				<maintype>Land</maintype>
+				<manacost></manacost>
+				<cmc>0</cmc>
+				<coloridentity>W</coloridentity>
+			</prop>
+			<tablerow>0</tablerow>
+		</card>
+		<card>
+			<name>Island</name>
+			<text></text>
+			<set rarity="common" picurl="https://nixolium.github.io/sets/EPS-files/img/119.png" num="114">EPS</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Basic Land — Island</type>
+				<maintype>Land</maintype>
+				<manacost></manacost>
+				<cmc>0</cmc>
+				<coloridentity>U</coloridentity>
+			</prop>
+			<tablerow>0</tablerow>
+		</card>
+		<card>
+			<name>Swamp</name>
+			<text></text>
+			<set rarity="common" picurl="https://nixolium.github.io/sets/EPS-files/img/120.png" num="123">EPS</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Basic Land — Swamp</type>
+				<maintype>Land</maintype>
+				<manacost></manacost>
+				<cmc>0</cmc>
+				<coloridentity>B</coloridentity>
+			</prop>
+			<tablerow>0</tablerow>
+		</card>
+		<card>
+			<name>Mountain</name>
+			<text></text>
+			<set rarity="common" picurl="https://nixolium.github.io/sets/EPS-files/img/121.png" num="117">EPS</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Basic Land — Mountain</type>
+				<maintype>Land</maintype>
+				<manacost></manacost>
+				<cmc>0</cmc>
+				<coloridentity>R</coloridentity>
+			</prop>
+			<tablerow>0</tablerow>
+		</card>
+		<card>
+			<name>Forest</name>
+			<text></text>
+			<set rarity="common" picurl="https://nixolium.github.io/sets/EPS-files/img/122.png" num="111">EPS</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Basic Land — Forest</type>
+				<maintype>Land</maintype>
+				<manacost></manacost>
+				<cmc>0</cmc>
+				<coloridentity>G</coloridentity>
+			</prop>
+			<tablerow>0</tablerow>
+		</card>
+		<card>
+			<name>Angel EPS</name>
+			<text></text>
+			<set rarity="common" picurl="https://nixolium.github.io/sets/EPS-files/img/123.png" num="2">EPS</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Token Creature — Angel</type>
+				<maintype>Creature</maintype>
+				<manacost></manacost>
+				<cmc>0</cmc>
+				<colors>W</colors>
+				<pt>4/4</pt>
+			</prop>
+			<tablerow>2</tablerow>
+			<token>1</token>
+		</card>
+		<card>
+			<name>Horror EPS</name>
+			<text></text>
+			<set rarity="common" picurl="https://nixolium.github.io/sets/EPS-files/img/124.png" num="3">EPS</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Token Creature — Horror</type>
+				<maintype>Creature</maintype>
+				<manacost></manacost>
+				<cmc>0</cmc>
+				<colors>B</colors>
+				<pt>4/4</pt>
+			</prop>
+			<tablerow>2</tablerow>
+			<token>1</token>
+		</card>
+		<card>
+			<name>Human EPS</name>
+			<text></text>
+			<set rarity="common" picurl="https://nixolium.github.io/sets/EPS-files/img/125.png" num="4">EPS</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Token Creature — Human</type>
+				<maintype>Creature</maintype>
+				<manacost></manacost>
+				<cmc>0</cmc>
+				<colors>R</colors>
+				<pt>2/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+			<token>1</token>
+		</card>
+		<card>
+			<name>Clue EPS</name>
+			<text>{2}, Sacrifice this artifact: Draw a card.</text>
+			<set rarity="common" picurl="https://nixolium.github.io/sets/EPS-files/img/126.png" num="5">EPS</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Token Artifact — Clue</type>
+				<maintype>Artifact</maintype>
+				<manacost></manacost>
+				<cmc>0</cmc>
+			</prop>
+			<tablerow>1</tablerow>
+			<token>1</token>
+		</card>
+		<card>
+			<name>Core EPS</name>
+			<text>{2}, {T}, Sacrifice this artifact: Create a 2/2 Drone artifact creature token.</text>
+			<set rarity="common" picurl="https://nixolium.github.io/sets/EPS-files/img/127.png" num="6">EPS</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Token Artifact — Clue</type>
+				<maintype>Artifact</maintype>
+				<manacost></manacost>
+				<cmc>0</cmc>
+			</prop>
+			<tablerow>1</tablerow>
+			<token>1</token>
+		</card>
+		<card>
+			<name>Drone EPS</name>
+			<text></text>
+			<set rarity="common" picurl="https://nixolium.github.io/sets/EPS-files/img/128.png" num="7">EPS</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Token Artifact Creature — Drone</type>
+				<maintype>Creature</maintype>
+				<manacost></manacost>
+				<cmc>0</cmc>
+				<pt>2/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+			<token>1</token>
+		</card>
+		<card>
+			<name>Shiny Rock EPS</name>
+			<text></text>
+			<set rarity="common" picurl="https://nixolium.github.io/sets/EPS-files/img/129.png" num="8">EPS</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Token Artifact Artifact</type>
+				<maintype>Artifact</maintype>
+				<manacost></manacost>
+				<cmc>0</cmc>
+			</prop>
+			<tablerow>1</tablerow>
+			<token>1</token>
+		</card>
+		<card>
+			<name>Palesign</name>
+			<text>{T}: Add {C}.
+{2}, {T}, Sacrifice a token: Draw a card.
+Grandeur — {1}, Discard another card named Palesign: Create a 2/2 Drone artifact creature token.</text>
+			<set rarity="mythic" picurl="https://nixolium.github.io/sets/EPS-files/img/130.png" num="119">EPS</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Land</type>
+				<maintype>Land</maintype>
+				<manacost></manacost>
+				<cmc>0</cmc>
+			</prop>
+			<tablerow>0</tablerow>
+		</card>
+		<card>
+			<name>Accelerate EPS</name>
+			<text></text>
+			<set rarity="common" picurl="https://nixolium.github.io/sets/EPS-files/img/131.png" num="1">EPS</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Reminder</type>
+				<maintype>Reminder</maintype>
+				<manacost></manacost>
+				<cmc>0</cmc>
+			</prop>
+			<tablerow>1</tablerow>
+			<token>1</token>
+		</card>
+	</cards>
+</cockatrice_carddatabase>

@@ -1,4 +1,14 @@
-﻿VERSION 28 CHANGELOG
+﻿VERSION 29 CHANGELOG
+====================
+
+
+
+Dreamer Gold Resonance_Promo
+flavor_text: [i]“Throughout heaven and earth, I alone am the honored one”[/i] => [i]“Throughout heaven and earth, I alone am the honored one.”[/i]
+pt: 2/2 => 5/5
+
+
+VERSION 28 CHANGELOG
 ====================
 
 Dreamer Gold Resonance_Promo added.

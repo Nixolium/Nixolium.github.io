@@ -1,13 +1,16 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-	<link rel="icon" type="image/png" href="/sets/DRM-files/icon.png"/>
-	<link rel="stylesheet" href="/resources/header.css">
+	<link rel="icon" type="image/png" href="../sets/DRM-files/icon.png"/>
+	<link rel="stylesheet" href="../resources/header.css">
 	<title>DRM visual preview</title>
+	<script title="root">
+		const rootPath = "..";
+	</script>
 	<style>
 		@font-face {
 			font-family: Beleren;
-			src: url('/resources/beleren.ttf');
+			src: url('../resources/beleren.ttf');
 		}
 		body {
 			font-family: Arial, sans-serif;
@@ -45,13 +48,15 @@
 			left: 10%;
 			top: 10%;
 			width: 85%;
+			border-radius: 3.733% / 2.677%;
 		}
 		.sidebar-img {
 			vertical-align: middle;
 			width: 100%;
+			border-radius: 3.733% / 2.677%;
 		}
 		.close-btn {
-			background: url('/img/close.png') no-repeat;
+			background: url('../img/close.png') no-repeat;
 			background-size: contain;
 			background-position: center;
 			width: 10%;
@@ -62,7 +67,7 @@
 			right: 4%;
 		}
 		.close-btn:hover {
-			background: url('/img/close-hover.png') no-repeat;
+			background: url('../img/close-hover.png') no-repeat;
 			background-size: contain;
 			background-position: center;
 		}
@@ -82,6 +87,7 @@
 			display: block;
 			visibility: hidden;
 			cursor: pointer;
+			border-radius: 3.733% / 2.677%;
 		}
 		.banner {
 			width: 100%;
@@ -102,9 +108,10 @@
 		.container img {
 			width: 100%;
 			height: auto;
+			border-radius: 3.733% / 2.677%;
 		}
 		.flip-btn {
-			background: url('/img/flip.png') no-repeat;
+			background: url('../img/flip.png') no-repeat;
 			background-size: contain;
 			background-position: center;
 			width: 15%;
@@ -118,7 +125,7 @@
 			opacity: 0.5;
 		}
 		.flip-btn:hover {
-			background: url('/img/flip-hover.png') no-repeat;
+			background: url('../img/flip-hover.png') no-repeat;
 			background-size: contain;
 			background-position: center;
 		}
@@ -174,408 +181,440 @@
 	</style>
 </head>
 <body>
-	<img class="preload-hidden" src="/img/dot.png" />
-	<img class="preload-hidden" src="/sets/DRM-files/logo.png" />
-	<img class="preload-hidden" src="/sets/AEK-files/icon.png" />
-		<img class="preload-hidden" src="/sets/DRM-files/icon.png" />
-		<img class="preload-hidden" src="/sets/EPS-files/icon.png" />
-		<img class="preload-hidden" id="bg" src="/sets/DRM-files/bg.png" />
+	<img class="preload-hidden" src="../img/dot.png" />
+	<img class="preload-hidden" src="../sets/DRM-files/logo.png" />
+	<img class="preload-hidden" src="../sets/AEK-files/icon.png" />
+		<img class="preload-hidden" src="../sets/DRM-files/icon.png" />
+		<img class="preload-hidden" src="../sets/EPS-files/icon.png" />
+		<img class="preload-hidden" id="bg" src="../sets/DRM-files/bg.png" />
 
 		<div class="header">
 		<div class="search-grid">
-			<a href="/"><img class="sg-logo" src="/img/banner.png"></a>
-			<img class="sg-icon" src="/img/search.png">
-			<input type="text" inputmode="search" placeholder="Search ..." name="search" id="search" spellcheck="false" autocomplete="off" autocorrect="off" spellcheck="false">
-			<a href="/all-sets"><img src="/img/sets.png" class="sg-icon">Sets</a>
-			<a href="/deckbuilder"><img src="/img/deck.png" class="sg-icon">Deckbuilder</a>
-			<a onclick="randomCard()"><img src="/img/random.png" class="sg-icon">Random</a>
+			<a onclick="window.location.href = rootPath + '/'"><img class="sg-logo" id="header-banner"></a>
+			<img class="sg-icon" id="header-search" onclick="goToSearch()">
+			<div style="position: relative; width: 100%;">
+				<input type="text" inputmode="search" placeholder="Search ..." name="search" id="search" spellcheck="false" autocomplete="off" autocorrect="off" spellcheck="false">
+				<div id="tag-dropdown" style="display: none; position: absolute; top: 100%; left: 0; width: 100%; background: white; border: 1px solid #d5d9d9; z-index: 1000; max-height: 200px; overflow-y: auto; color: black; box-shadow: 0 4px 8px rgba(0,0,0,0.1);"></div>
+			</div>
+			<a onclick="window.location.href = rootPath + '/all-sets'"><img id="header-sets" class="sg-icon">Sets</a>
+			<a id="header-articles-link" onclick="window.location.href = rootPath + '/all-articles'" style="display: none;"><img id="header-articles" class="sg-icon">Articles</a>
+			<a id="header-decks-link" onclick="window.location.href = rootPath + '/decks'" style="display: none;"><img id="header-decks" class="sg-icon">Decks</a>
+			<a onclick="window.location.href = rootPath + '/deckbuilder'"><img id="header-deckbuilder" class="sg-icon">Deckbuilder</a>
+			<a onclick="randomCard()"><img id="header-random" class="sg-icon">Random</a>
 		</div>
 	</div>
+	<script>
+		document.addEventListener("DOMContentLoaded", function () {
+			document.getElementById("header-banner").src = rootPath + "/img/banner.png";
+			document.getElementById("header-search").src = rootPath + "/img/search.png";
+			document.getElementById("header-sets").src = rootPath + "/img/sets.png";
+			document.getElementById("header-articles").src = rootPath + "/img/articles.png";
+			document.getElementById("header-decks").src = rootPath + "/img/deck.png";
+			document.getElementById("header-deckbuilder").src = rootPath + "/img/deckbuilder.png";
+			document.getElementById("header-random").src = rootPath + "/img/random.png";
+
+			// Hide Articles if none exist
+			fetch(rootPath + '/all-articles.html', { method: 'HEAD' })
+				.then(response => {
+					if (response.ok) document.getElementById('header-articles-link').style.display = 'flex';
+				}).catch(() => {});
+
+			// Hide Decks if none exist
+			fetch(rootPath + '/decks.html', { method: 'HEAD' })
+				.then(response => {
+					if (response.ok) document.getElementById('header-decks-link').style.display = 'flex';
+				}).catch(() => {});
+		});
+
+		function goToSearch() {
+			window.location.href = rootPath + "/search";
+		}
+	</script>
 
 	<div class="dropdown" id="dropdown" onmouseenter="rolldown()" onmouseleave="rollup()">
 	
-		<a class="set-bar" href="DRM"><img src="/sets/DRM-files/icon.png">Dreamers of Antausia</a>
+		<a class="set-bar" href="../previews/DRM"><img src="../sets/DRM-files/icon.png">Dreamers of Antausia</a>
 	
-		<a class="set-bar inactive" href="AEK"><img src="/sets/AEK-files/icon.png">Aekyu: Idyllic Days</a>
+		<a class="set-bar inactive" href="../previews/AEK"><img src="../sets/AEK-files/icon.png">Aekyu: Idyllic Days</a>
 	
-		<a class="set-bar inactive" href="EPS"><img src="/sets/EPS-files/icon.png">Epsil</a>
+		<a class="set-bar inactive" href="../previews/EPS"><img src="../sets/EPS-files/icon.png">Epsil</a>
 	
 		</div>
 		<div class="banner">
-		<img class="logo" src="/sets/DRM-files/logo.png">
+		<img class="logo" src="../sets/DRM-files/logo.png">
 		</div>
 		<div class="main-content" id="main-content">
 			<div class="grid-container">
-					<div class="container"><img loading="lazy" alt="/sets\DRM-files\img\175.png" id="175" data-flag="@X" onclick="openSidebar('175',false)"></div>
-				<div class="container"><img loading="lazy" alt="/sets\DRM-files\img\250.png" id="250" data-flag="@X" onclick="openSidebar('250',false)"></div>
-				<div class="container"><img loading="lazy" alt="/sets\DRM-files\img\110.png" id="110" data-flag="@X" onclick="openSidebar('110',false)"></div>
-				<div class="container"><img loading="lazy" alt="/sets\DRM-files\img\75.png" id="75" data-flag="@X" onclick="openSidebar('75',false)"></div>
-				<div class="container"><img loading="lazy" alt="/sets\DRM-files\img\193.png" id="193" data-flag="@X" onclick="openSidebar('193',false)"></div>
-				<div class="container"><img loading="lazy" alt="/sets\DRM-files\img\202.png" id="202" data-flag="@X" onclick="openSidebar('202',false)"></div>
-				<div class="container"><img loading="lazy" alt="/sets\DRM-files\img\277.png" id="277" data-flag="@X" onclick="openSidebar('277',false)"></div>
-				<div class="container"><img loading="lazy" alt="/sets\DRM-files\img\279.png" id="279" data-flag="@X" onclick="openSidebar('279',false)"></div>
-				<div class="container"><img loading="lazy" alt="/sets\DRM-files\img\113.png" id="113" data-flag="@X" onclick="openSidebar('113',false)"></div>
-				<div class="container"><img loading="lazy" alt="/sets\DRM-files\img\173.png" id="173" data-flag="@X" onclick="openSidebar('173',false)"></div>
-				<div class="container"><img loading="lazy" alt="/sets\DRM-files\img\243.png" id="243" data-flag="@X" onclick="openSidebar('243',false)"></div>
-				<div class="container"><img loading="lazy" alt="/sets\DRM-files\img\184.png" id="184" data-flag="@X" onclick="openSidebar('184',false)"></div>
-				<div class="container"><img loading="lazy" alt="/sets\DRM-files\img\256.png" id="256" data-flag="@X" onclick="openSidebar('256',false)"></div>
-				<div class="container"><img loading="lazy" alt="/sets\DRM-files\img\258.png" id="258" data-flag="@X" onclick="openSidebar('258',false)"></div>
-				<div class="container"><img loading="lazy" alt="/sets\DRM-files\img\263.png" id="263" data-flag="@X" onclick="openSidebar('263',false)"></div>
-				<div class="container"><img loading="lazy" alt="/sets\DRM-files\img\281.png" id="281" data-flag="@X" onclick="openSidebar('281',false)"></div>
-				<div class="container"><img loading="lazy" alt="/sets\DRM-files\img\142.png" id="142" data-flag="@X" onclick="openSidebar('142',false)"></div>
-				<div class="container"><img loading="lazy" alt="/sets\DRM-files\img\280.png" id="280" data-flag="@X" onclick="openSidebar('280',false)"></div>
-				<div class="container"><img loading="lazy" alt="/sets\DRM-files\img\257.png" id="257" data-flag="@X" onclick="openSidebar('257',false)"></div>
-				<div class="container"><img loading="lazy" alt="/sets\DRM-files\img\252.png" id="252" data-flag="@X" onclick="openSidebar('252',false)"></div>
-				<div class="container"><img loading="lazy" alt="/sets\DRM-files\img\276.png" id="276" data-flag="@X" onclick="openSidebar('276',false)"></div>
-				<div class="container"><img loading="lazy" alt="/sets\DRM-files\img\119.png" id="119" data-flag="@X" onclick="openSidebar('119',false)"></div>
-				<div class="container"><img loading="lazy" alt="/sets\DRM-files\img\251.png" id="251" data-flag="@X" onclick="openSidebar('251',false)"></div>
-				<div class="container"><img loading="lazy" alt="/sets\DRM-files\img\283.png" id="283" data-flag="@X" onclick="openSidebar('283',false)"></div>
-				<div class="container"><img loading="lazy" alt="/sets\DRM-files\img\106.png" id="106" data-flag="@X" onclick="openSidebar('106',false)"></div>
-				<div class="container"><img loading="lazy" alt="/sets\DRM-files\img\206.png" id="206" data-flag="@X" onclick="openSidebar('206',false)"></div>
-				<div class="container"><img loading="lazy" alt="/sets\DRM-files\img\284.png" id="284" data-flag="@X" onclick="openSidebar('284',false)"></div>
-				<div class="container"><img loading="lazy" alt="/sets\DRM-files\img\190.png" id="190" data-flag="@X" onclick="openSidebar('190',false)"></div>
-				<div class="container"><img loading="lazy" alt="/sets\DRM-files\img\162.png" id="162" data-flag="@X" onclick="openSidebar('162',false)"></div>
-				<div class="container"><img loading="lazy" alt="/sets\DRM-files\img\274.png" id="274" data-flag="@X" onclick="openSidebar('274',false)"></div>
-				<div class="container"><img loading="lazy" alt="/sets\DRM-files\img\80.png" id="80" data-flag="@X" onclick="openSidebar('80',false)"></div>
-				<div class="container"><img loading="lazy" alt="/sets\DRM-files\img\78.png" id="78" data-flag="@X" onclick="openSidebar('78',false)"></div>
-				<div class="container"><img loading="lazy" alt="/sets\DRM-files\img\223.png" id="223" data-flag="@X" onclick="openSidebar('223',false)"></div>
-				<div class="container"><img loading="lazy" alt="/sets\DRM-files\img\145.png" id="145" data-flag="@X" onclick="openSidebar('145',false)"></div>
-				<div class="container"><img loading="lazy" alt="/sets\DRM-files\img\292.png" id="292" data-flag="@X" onclick="openSidebar('292',false)"></div>
-				<div class="container"><img loading="lazy" alt="/sets\DRM-files\img\65.png" id="65" data-flag="@X" onclick="openSidebar('65',false)"></div>
-				<div class="container"><img loading="lazy" alt="/sets\DRM-files\img\43.png" id="43" data-flag="@X" onclick="openSidebar('43',false)"></div>
-				<div class="container"><img loading="lazy" alt="/sets\DRM-files\img\153.png" id="153" data-flag="@X" onclick="openSidebar('153',false)"></div>
-				<div class="container"><img loading="lazy" alt="/sets\DRM-files\img\123.png" id="123" data-flag="@X" onclick="openSidebar('123',false)"></div>
-				<div class="container"><img loading="lazy" alt="/sets\DRM-files\img\73.png" id="73" data-flag="@X" onclick="openSidebar('73',false)"></div>
-				<div class="container"><img loading="lazy" alt="/sets\DRM-files\img\59.png" id="59" data-flag="@X" onclick="openSidebar('59',false)"></div>
-				<div class="container"><img loading="lazy" alt="/sets\DRM-files\img\34.png" id="34" data-flag="@X" onclick="openSidebar('34',false)"></div>
-				<div class="container"><img loading="lazy" alt="/sets\DRM-files\img\137.png" id="137" data-flag="@X" onclick="openSidebar('137',false)"></div>
-				<div class="container"><img loading="lazy" alt="/sets\DRM-files\img\90.png" id="90" data-flag="@X" onclick="openSidebar('90',false)"></div>
-				<div class="container"><img loading="lazy" alt="/sets\DRM-files\img\285.png" id="285" data-flag="@X" onclick="openSidebar('285',false)"></div>
-				<div class="container"><img loading="lazy" alt="/sets\DRM-files\img\9.png" id="9" data-flag="@X" onclick="openSidebar('9',false)"></div>
-				<div class="container"><img loading="lazy" alt="/sets\DRM-files\img\3.png" id="3" data-flag="@X" onclick="openSidebar('3',false)"></div>
-				<div class="container"><img loading="lazy" alt="/sets\DRM-files\img\118.png" id="118" data-flag="@X" onclick="openSidebar('118',false)"></div>
-				<div class="container"><img loading="lazy" alt="/sets\DRM-files\img\47.png" id="47" data-flag="@X" onclick="openSidebar('47',false)"></div>
-				<div class="container"><img loading="lazy" alt="/sets\DRM-files\img\201.png" id="201" data-flag="@X" onclick="openSidebar('201',false)"></div>
-				<div class="container"><img loading="lazy" alt="/sets\DRM-files\img\264.png" id="264" data-flag="@X" onclick="openSidebar('264',false)"></div>
-				<div class="container"><img loading="lazy" alt="/sets\DRM-files\img\262.png" id="262" data-flag="@X" onclick="openSidebar('262',false)"></div>
-				<div class="container"><img loading="lazy" alt="/sets\DRM-files\img\249.png" id="249" data-flag="@X" onclick="openSidebar('249',false)"></div>
-				<div class="container"><img loading="lazy" alt="/sets\DRM-files\img\141.png" id="141" data-flag="@X" onclick="openSidebar('141',false)"></div>
-				<div class="container"><img loading="lazy" alt="/sets\DRM-files\img\229.png" id="229" data-flag="@X" onclick="openSidebar('229',false)"></div>
-				<div class="container"><img loading="lazy" alt="/sets\DRM-files\img\228.png" id="228" data-flag="@X" onclick="openSidebar('228',false)"></div>
-				<div class="container"><img loading="lazy" alt="/sets\DRM-files\img\6.png" id="6" data-flag="@X" onclick="openSidebar('6',false)"></div>
-				<div class="container"><img loading="lazy" alt="/sets\DRM-files\img\239.png" id="239" data-flag="@X" onclick="openSidebar('239',false)"></div>
-				<div class="container"><img loading="lazy" alt="/sets\DRM-files\img\208.png" id="208" data-flag="@X" onclick="openSidebar('208',false)"></div>
-				<div class="container"><img loading="lazy" alt="/sets\DRM-files\img\226.png" id="226" data-flag="@X" onclick="openSidebar('226',false)"></div>
-				<div class="container"><img loading="lazy" alt="/sets\DRM-files\img\220.png" id="220" data-flag="@X" onclick="openSidebar('220',false)"></div>
-				<div class="container"><img loading="lazy" alt="/sets\DRM-files\img\218.png" id="218" data-flag="@X" onclick="openSidebar('218',false)"></div>
-				<div class="container"><img loading="lazy" alt="/sets\DRM-files\img\233.png" id="233" data-flag="@X" onclick="openSidebar('233',false)"></div>
-				<div class="container"><img loading="lazy" alt="/sets\DRM-files\img\245.png" id="245" data-flag="@X" onclick="openSidebar('245',false)"></div>
-				<div class="container"><img loading="lazy" alt="/sets\DRM-files\img\210.png" id="210" data-flag="@X" onclick="openSidebar('210',false)"></div>
-				<div class="container"><img loading="lazy" alt="/sets\DRM-files\img\172.png" id="172" data-flag="@X" onclick="openSidebar('172',false)"></div>
-				<div class="container"><img loading="lazy" alt="/sets\DRM-files\img\217.png" id="217" data-flag="@X" onclick="openSidebar('217',false)"></div>
-				<div class="container"><img loading="lazy" alt="/sets\DRM-files\img\195.png" id="195" data-flag="@X" onclick="openSidebar('195',false)"></div>
-				<div class="container"><img loading="lazy" alt="/sets\DRM-files\img\171.png" id="171" data-flag="@X" onclick="openSidebar('171',false)"></div>
-				<div class="container"><img loading="lazy" alt="/sets\DRM-files\img\187.png" id="187" data-flag="@X" onclick="openSidebar('187',false)"></div>
-				<div class="container"><img loading="lazy" alt="/sets\DRM-files\img\156.png" id="156" data-flag="@X" onclick="openSidebar('156',false)"></div>
-				<div class="container"><img loading="lazy" alt="/sets\DRM-files\img\211.png" id="211" data-flag="@X" onclick="openSidebar('211',false)"></div>
-				<div class="container"><img loading="lazy" alt="/sets\DRM-files\img\164.png" id="164" data-flag="@X" onclick="openSidebar('164',false)"></div>
-				<div class="container"><img loading="lazy" alt="/sets\DRM-files\img\192.png" id="192" data-flag="@X" onclick="openSidebar('192',false)"></div>
-				<div class="container"><img loading="lazy" alt="/sets\DRM-files\img\169.png" id="169" data-flag="@X" onclick="openSidebar('169',false)"></div>
-				<div class="container"><img loading="lazy" alt="/sets\DRM-files\img\125.png" id="125" data-flag="@X" onclick="openSidebar('125',false)"></div>
-				<div class="container"><img loading="lazy" alt="/sets\DRM-files\img\199.png" id="199" data-flag="@X" onclick="openSidebar('199',false)"></div>
-				<div class="container"><img loading="lazy" alt="/sets\DRM-files\img\124.png" id="124" data-flag="@X" onclick="openSidebar('124',false)"></div>
-				<div class="container"><img loading="lazy" alt="/sets\DRM-files\img\160.png" id="160" data-flag="@X" onclick="openSidebar('160',false)"></div>
-				<div class="container"><img loading="lazy" alt="/sets\DRM-files\img\163.png" id="163" data-flag="@X" onclick="openSidebar('163',false)"></div>
-				<div class="container"><img loading="lazy" alt="/sets\DRM-files\img\103.png" id="103" data-flag="@X" onclick="openSidebar('103',false)"></div>
-				<div class="container"><img loading="lazy" alt="/sets\DRM-files\img\155.png" id="155" data-flag="@X" onclick="openSidebar('155',false)"></div>
-				<div class="container"><img loading="lazy" alt="/sets\DRM-files\img\93.png" id="93" data-flag="@X" onclick="openSidebar('93',false)"></div>
-				<div class="container"><img loading="lazy" alt="/sets\DRM-files\img\115.png" id="115" data-flag="@X" onclick="openSidebar('115',false)"></div>
-				<div class="container"><img loading="lazy" alt="/sets\DRM-files\img\96.png" id="96" data-flag="@X" onclick="openSidebar('96',false)"></div>
-				<div class="container"><img loading="lazy" alt="/sets\DRM-files\img\85.png" id="85" data-flag="@X" onclick="openSidebar('85',false)"></div>
-				<div class="container"><img loading="lazy" alt="/sets\DRM-files\img\105.png" id="105" data-flag="@X" onclick="openSidebar('105',false)"></div>
-				<div class="container"><img loading="lazy" alt="/sets\DRM-files\img\72.png" id="72" data-flag="@X" onclick="openSidebar('72',false)"></div>
-				<div class="container"><img loading="lazy" alt="/sets\DRM-files\img\112.png" id="112" data-flag="@X" onclick="openSidebar('112',false)"></div>
-				<div class="container"><img loading="lazy" alt="/sets\DRM-files\img\92.png" id="92" data-flag="@X" onclick="openSidebar('92',false)"></div>
-				<div class="container"><img loading="lazy" alt="/sets\DRM-files\img\79.png" id="79" data-flag="@X" onclick="openSidebar('79',false)"></div>
-				<div class="container"><img loading="lazy" alt="/sets\DRM-files\img\99.png" id="99" data-flag="@X" onclick="openSidebar('99',false)"></div>
-				<div class="container"><img loading="lazy" alt="/sets\DRM-files\img\66.png" id="66" data-flag="@X" onclick="openSidebar('66',false)"></div>
-				<div class="container"><img loading="lazy" alt="/sets\DRM-files\img\143.png" id="143" data-flag="@X" onclick="openSidebar('143',false)"></div>
-				<div class="container"><img loading="lazy" alt="/sets\DRM-files\img\62.png" id="62" data-flag="@X" onclick="openSidebar('62',false)"></div>
-				<div class="container"><img loading="lazy" alt="/sets\DRM-files\img\70.png" id="70" data-flag="@X" onclick="openSidebar('70',false)"></div>
-				<div class="container"><img loading="lazy" alt="/sets\DRM-files\img\81.png" id="81" data-flag="@X" onclick="openSidebar('81',false)"></div>
-				<div class="container"><img loading="lazy" alt="/sets\DRM-files\img\30.png" id="30" data-flag="@X" onclick="openSidebar('30',false)"></div>
-				<div class="container"><img loading="lazy" alt="/sets\DRM-files\img\86.png" id="86" data-flag="@X" onclick="openSidebar('86',false)"></div>
-				<div class="container"><img loading="lazy" alt="/sets\DRM-files\img\48.png" id="48" data-flag="@X" onclick="openSidebar('48',false)"></div>
-				<div class="container"><img loading="lazy" alt="/sets\DRM-files\img\67.png" id="67" data-flag="@X" onclick="openSidebar('67',false)"></div>
-				<div class="container"><img loading="lazy" alt="/sets\DRM-files\img\58.png" id="58" data-flag="@X" onclick="openSidebar('58',false)"></div>
-				<div class="container"><img loading="lazy" alt="/sets\DRM-files\img\24.png" id="24" data-flag="@X" onclick="openSidebar('24',false)"></div>
-				<div class="container"><img loading="lazy" alt="/sets\DRM-files\img\68.png" id="68" data-flag="@X" onclick="openSidebar('68',false)"></div>
-				<div class="container"><img loading="lazy" alt="/sets\DRM-files\img\29.png" id="29" data-flag="@X" onclick="openSidebar('29',false)"></div>
-				<div class="container"><img loading="lazy" alt="/sets\DRM-files\img\52.png" id="52" data-flag="@X" onclick="openSidebar('52',false)"></div>
-				<div class="container"><img loading="lazy" alt="/sets\DRM-files\img\135.png" id="135" data-flag="@X" onclick="openSidebar('135',false)"></div>
-				<div class="container"><img loading="lazy" alt="/sets\DRM-files\img\21.png" id="21" data-flag="@X" onclick="openSidebar('21',false)"></div>
-				<div class="container"><img loading="lazy" alt="/sets\DRM-files\img\31.png" id="31" data-flag="@X" onclick="openSidebar('31',false)"></div>
-				<div class="container"><img loading="lazy" alt="/sets\DRM-files\img\10.png" id="10" data-flag="@X" onclick="openSidebar('10',false)"></div>
-				<div class="container"><img loading="lazy" alt="/sets\DRM-files\img\49.png" id="49" data-flag="@X" onclick="openSidebar('49',false)"></div>
-				<div class="container"><img loading="lazy" alt="/sets\DRM-files\img\45.png" id="45" data-flag="@X" onclick="openSidebar('45',false)"></div>
-				<div class="container"><img loading="lazy" alt="/sets\DRM-files\img\17.png" id="17" data-flag="@X" onclick="openSidebar('17',false)"></div>
-				<div class="container"><img loading="lazy" alt="/sets\DRM-files\img\11.png" id="11" data-flag="@X" onclick="openSidebar('11',false)"></div>
-				<div class="container"><img loading="lazy" alt="/sets\DRM-files\img\46.png" id="46" data-flag="@X" onclick="openSidebar('46',false)"></div>
-				<div class="container"><img loading="lazy" alt="/sets\DRM-files\img\265.png" id="265" data-flag="@X" onclick="openSidebar('265',false)"></div>
-				<div class="container"><img loading="lazy" alt="/sets\DRM-files\img\189.png" id="189" data-flag="@X" onclick="openSidebar('189',false)"></div>
-				<div class="container"><img loading="lazy" alt="/sets\DRM-files\img\216.png" id="216" data-flag="@X" onclick="openSidebar('216',false)"></div>
-				<div class="container"><img loading="lazy" alt="/sets\DRM-files\img\241.png" id="241" data-flag="@X" onclick="openSidebar('241',false)"></div>
-				<div class="container"><img loading="lazy" alt="/sets\DRM-files\img\244.png" id="244" data-flag="@X" onclick="openSidebar('244',false)"></div>
-				<div class="container"><img loading="lazy" alt="/sets\DRM-files\img\253.png" id="253" data-flag="@X" onclick="openSidebar('253',false)"></div>
-				<div class="container"><img loading="lazy" alt="/sets\DRM-files\img\165.png" id="165" data-flag="@X" onclick="openSidebar('165',false)"></div>
-				<div class="container"><img loading="lazy" alt="/sets\DRM-files\img\209.png" id="209" data-flag="@X" onclick="openSidebar('209',false)"></div>
-				<div class="container"><img loading="lazy" alt="/sets\DRM-files\img\236.png" id="236" data-flag="@X" onclick="openSidebar('236',false)"></div>
-				<div class="container"><img loading="lazy" alt="/sets\DRM-files\img\204.png" id="204" data-flag="@X" onclick="openSidebar('204',false)"></div>
-				<div class="container"><img loading="lazy" alt="/sets\DRM-files\img\222.png" id="222" data-flag="@X" onclick="openSidebar('222',false)"></div>
-				<div class="container"><img loading="lazy" alt="/sets\DRM-files\img\129.png" id="129" data-flag="@X" onclick="openSidebar('129',false)"></div>
-				<div class="container"><img loading="lazy" alt="/sets\DRM-files\img\198.png" id="198" data-flag="@X" onclick="openSidebar('198',false)"></div>
-				<div class="container"><img loading="lazy" alt="/sets\DRM-files\img\227.png" id="227" data-flag="@X" onclick="openSidebar('227',false)"></div>
-				<div class="container"><img loading="lazy" alt="/sets\DRM-files\img\237.png" id="237" data-flag="@X" onclick="openSidebar('237',false)"></div>
-				<div class="container"><img loading="lazy" alt="/sets\DRM-files\img\178.png" id="178" data-flag="@X" onclick="openSidebar('178',false)"></div>
-				<div class="container"><img loading="lazy" alt="/sets\DRM-files\img\117.png" id="117" data-flag="@X" onclick="openSidebar('117',false)"></div>
-				<div class="container"><img loading="lazy" alt="/sets\DRM-files\img\183.png" id="183" data-flag="@X" onclick="openSidebar('183',false)"></div>
-				<div class="container"><img loading="lazy" alt="/sets\DRM-files\img\212.png" id="212" data-flag="@X" onclick="openSidebar('212',false)"></div>
-				<div class="container"><img loading="lazy" alt="/sets\DRM-files\img\200.png" id="200" data-flag="@X" onclick="openSidebar('200',false)"></div>
-				<div class="container"><img loading="lazy" alt="/sets\DRM-files\img\71.png" id="71" data-flag="@X" onclick="openSidebar('71',false)"></div>
-				<div class="container"><img loading="lazy" alt="/sets\DRM-files\img\109.png" id="109" data-flag="@X" onclick="openSidebar('109',false)"></div>
-				<div class="container"><img loading="lazy" alt="/sets\DRM-files\img\234.png" id="234" data-flag="@X" onclick="openSidebar('234',false)"></div>
-				<div class="container"><img loading="lazy" alt="/sets\DRM-files\img\181.png" id="181" data-flag="@X" onclick="openSidebar('181',false)"></div>
-				<div class="container"><img loading="lazy" alt="/sets\DRM-files\img\197.png" id="197" data-flag="@X" onclick="openSidebar('197',false)"></div>
-				<div class="container"><img loading="lazy" alt="/sets\DRM-files\img\139.png" id="139" data-flag="@X" onclick="openSidebar('139',false)"></div>
-				<div class="container"><img loading="lazy" alt="/sets\DRM-files\img\104.png" id="104" data-flag="@X" onclick="openSidebar('104',false)"></div>
-				<div class="container"><img loading="lazy" alt="/sets\DRM-files\img\168.png" id="168" data-flag="@X" onclick="openSidebar('168',false)"></div>
-				<div class="container"><img loading="lazy" alt="/sets\DRM-files\img\179.png" id="179" data-flag="@X" onclick="openSidebar('179',false)"></div>
-				<div class="container"><img loading="lazy" alt="/sets\DRM-files\img\188.png" id="188" data-flag="@X" onclick="openSidebar('188',false)"></div>
-				<div class="container"><img loading="lazy" alt="/sets\DRM-files\img\76.png" id="76" data-flag="@X" onclick="openSidebar('76',false)"></div>
-				<div class="container"><img loading="lazy" alt="/sets\DRM-files\img\84.png" id="84" data-flag="@X" onclick="openSidebar('84',false)"></div>
-				<div class="container"><img loading="lazy" alt="/sets\DRM-files\img\159.png" id="159" data-flag="@X" onclick="openSidebar('159',false)"></div>
-				<div class="container"><img loading="lazy" alt="/sets\DRM-files\img\177.png" id="177" data-flag="@X" onclick="openSidebar('177',false)"></div>
-				<div class="container"><img loading="lazy" alt="/sets\DRM-files\img\167.png" id="167" data-flag="@X" onclick="openSidebar('167',false)"></div>
-				<div class="container"><img loading="lazy" alt="/sets\DRM-files\img\50.png" id="50" data-flag="@X" onclick="openSidebar('50',false)"></div>
-				<div class="container"><img loading="lazy" alt="/sets\DRM-files\img\82.png" id="82" data-flag="@X" onclick="openSidebar('82',false)"></div>
-				<div class="container"><img loading="lazy" alt="/sets\DRM-files\img\131.png" id="131" data-flag="@X" onclick="openSidebar('131',false)"></div>
-				<div class="container"><img loading="lazy" alt="/sets\DRM-files\img\144.png" id="144" data-flag="@X" onclick="openSidebar('144',false)"></div>
-				<div class="container"><img loading="lazy" alt="/sets\DRM-files\img\116.png" id="116" data-flag="@X" onclick="openSidebar('116',false)"></div>
-				<div class="container"><img loading="lazy" alt="/sets\DRM-files\img\41.png" id="41" data-flag="@X" onclick="openSidebar('41',false)"></div>
-				<div class="container"><img loading="lazy" alt="/sets\DRM-files\img\39.png" id="39" data-flag="@X" onclick="openSidebar('39',false)"></div>
-				<div class="container"><img loading="lazy" alt="/sets\DRM-files\img\100.png" id="100" data-flag="@X" onclick="openSidebar('100',false)"></div>
-				<div class="container"><img loading="lazy" alt="/sets\DRM-files\img\64.png" id="64" data-flag="@X" onclick="openSidebar('64',false)"></div>
-				<div class="container"><img loading="lazy" alt="/sets\DRM-files\img\108.png" id="108" data-flag="@X" onclick="openSidebar('108',false)"></div>
-				<div class="container"><img loading="lazy" alt="/sets\DRM-files\img\40.png" id="40" data-flag="@X" onclick="openSidebar('40',false)"></div>
-				<div class="container"><img loading="lazy" alt="/sets\DRM-files\img\32.png" id="32" data-flag="@X" onclick="openSidebar('32',false)"></div>
-				<div class="container"><img loading="lazy" alt="/sets\DRM-files\img\56.png" id="56" data-flag="@X" onclick="openSidebar('56',false)"></div>
-				<div class="container"><img loading="lazy" alt="/sets\DRM-files\img\44.png" id="44" data-flag="@X" onclick="openSidebar('44',false)"></div>
-				<div class="container"><img loading="lazy" alt="/sets\DRM-files\img\37.png" id="37" data-flag="@X" onclick="openSidebar('37',false)"></div>
-				<div class="container"><img loading="lazy" alt="/sets\DRM-files\img\33.png" id="33" data-flag="@X" onclick="openSidebar('33',false)"></div>
-				<div class="container"><img loading="lazy" alt="/sets\DRM-files\img\22.png" id="22" data-flag="@X" onclick="openSidebar('22',false)"></div>
-				<div class="container"><img loading="lazy" alt="/sets\DRM-files\img\38.png" id="38" data-flag="@X" onclick="openSidebar('38',false)"></div>
-				<div class="container"><img loading="lazy" alt="/sets\DRM-files\img\54.png" id="54" data-flag="@X" onclick="openSidebar('54',false)"></div>
-				<div class="container"><img loading="lazy" alt="/sets\DRM-files\img\57.png" id="57" data-flag="@X" onclick="openSidebar('57',false)"></div>
-				<div class="container"><img loading="lazy" alt="/sets\DRM-files\img\20.png" id="20" data-flag="@X" onclick="openSidebar('20',false)"></div>
-				<div class="container"><img loading="lazy" alt="/sets\DRM-files\img\8.png" id="8" data-flag="@X" onclick="openSidebar('8',false)"></div>
-				<div class="container"><img loading="lazy" alt="/sets\DRM-files\img\4.png" id="4" data-flag="@X" onclick="openSidebar('4',false)"></div>
-				<div class="container"><img loading="lazy" alt="/sets\DRM-files\img\16.png" id="16" data-flag="@X" onclick="openSidebar('16',false)"></div>
-				<div class="container"><img loading="lazy" alt="/sets\DRM-files\img\26.png" id="26" data-flag="@X" onclick="openSidebar('26',false)"></div>
-				<div class="container"><img loading="lazy" alt="/sets\DRM-files\img\18.png" id="18" data-flag="@X" onclick="openSidebar('18',false)"></div>
-				<div class="container"><img loading="lazy" alt="/sets\DRM-files\img\1.png" id="1" data-flag="@X" onclick="openSidebar('1',false)"></div>
-				<div class="container"><img loading="lazy" alt="/sets\DRM-files\img\2.png" id="2" data-flag="@X" onclick="openSidebar('2',false)"></div>
-				<div class="container"><img loading="lazy" alt="/sets\DRM-files\img\13.png" id="13" data-flag="@X" onclick="openSidebar('13',false)"></div>
-				<div class="container"><img loading="lazy" alt="/img\e.png" id="e" data-flag="@E" onclick="openSidebar('e',false)"></div>
-				<div class="container"><img loading="lazy" alt="/img\er.png" id="er" data-flag="@E" onclick="openSidebar('er',false)"></div>
-				<div class="container"><img loading="lazy" alt="/img\er.png" id="er" data-flag="@E" onclick="openSidebar('er',false)"></div>
-				<div class="container"><img loading="lazy" alt="/img\er.png" id="er" data-flag="@E" onclick="openSidebar('er',false)"></div>
-				<div class="container"><img loading="lazy" alt="/img\er.png" id="er" data-flag="@E" onclick="openSidebar('er',false)"></div>
+					<div class="container"><img loading="lazy" alt="sets\DRM-files\img\175.png" id="DRM_175" data-flag="@X" onclick="openSidebar('DRM_175',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\DRM-files\img\250.png" id="DRM_250" data-flag="@X" onclick="openSidebar('DRM_250',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\DRM-files\img\110.png" id="DRM_110" data-flag="@X" onclick="openSidebar('DRM_110',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\DRM-files\img\75.png" id="DRM_75" data-flag="@X" onclick="openSidebar('DRM_75',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\DRM-files\img\193.png" id="DRM_193" data-flag="@X" onclick="openSidebar('DRM_193',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\DRM-files\img\202.png" id="DRM_202" data-flag="@X" onclick="openSidebar('DRM_202',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\DRM-files\img\277.png" id="DRM_277" data-flag="@X" onclick="openSidebar('DRM_277',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\DRM-files\img\279.png" id="DRM_279" data-flag="@X" onclick="openSidebar('DRM_279',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\DRM-files\img\113.png" id="DRM_113" data-flag="@X" onclick="openSidebar('DRM_113',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\DRM-files\img\173.png" id="DRM_173" data-flag="@X" onclick="openSidebar('DRM_173',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\DRM-files\img\243.png" id="DRM_243" data-flag="@X" onclick="openSidebar('DRM_243',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\DRM-files\img\184.png" id="DRM_184" data-flag="@X" onclick="openSidebar('DRM_184',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\DRM-files\img\256.png" id="DRM_256" data-flag="@X" onclick="openSidebar('DRM_256',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\DRM-files\img\258.png" id="DRM_258" data-flag="@X" onclick="openSidebar('DRM_258',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\DRM-files\img\263.png" id="DRM_263" data-flag="@X" onclick="openSidebar('DRM_263',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\DRM-files\img\281.png" id="DRM_281" data-flag="@X" onclick="openSidebar('DRM_281',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\DRM-files\img\142.png" id="DRM_142" data-flag="@X" onclick="openSidebar('DRM_142',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\DRM-files\img\280.png" id="DRM_280" data-flag="@X" onclick="openSidebar('DRM_280',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\DRM-files\img\257.png" id="DRM_257" data-flag="@X" onclick="openSidebar('DRM_257',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\DRM-files\img\252.png" id="DRM_252" data-flag="@X" onclick="openSidebar('DRM_252',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\DRM-files\img\276.png" id="DRM_276" data-flag="@X" onclick="openSidebar('DRM_276',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\DRM-files\img\119.png" id="DRM_119" data-flag="@X" onclick="openSidebar('DRM_119',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\DRM-files\img\251.png" id="DRM_251" data-flag="@X" onclick="openSidebar('DRM_251',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\DRM-files\img\283.png" id="DRM_283" data-flag="@X" onclick="openSidebar('DRM_283',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\DRM-files\img\106.png" id="DRM_106" data-flag="@X" onclick="openSidebar('DRM_106',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\DRM-files\img\206.png" id="DRM_206" data-flag="@X" onclick="openSidebar('DRM_206',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\DRM-files\img\284.png" id="DRM_284" data-flag="@X" onclick="openSidebar('DRM_284',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\DRM-files\img\190.png" id="DRM_190" data-flag="@X" onclick="openSidebar('DRM_190',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\DRM-files\img\162.png" id="DRM_162" data-flag="@X" onclick="openSidebar('DRM_162',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\DRM-files\img\274.png" id="DRM_274" data-flag="@X" onclick="openSidebar('DRM_274',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\DRM-files\img\80.png" id="DRM_80" data-flag="@X" onclick="openSidebar('DRM_80',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\DRM-files\img\78.png" id="DRM_78" data-flag="@X" onclick="openSidebar('DRM_78',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\DRM-files\img\223.png" id="DRM_223" data-flag="@X" onclick="openSidebar('DRM_223',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\DRM-files\img\145.png" id="DRM_145" data-flag="@X" onclick="openSidebar('DRM_145',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\DRM-files\img\292.png" id="DRM_292" data-flag="@X" onclick="openSidebar('DRM_292',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\DRM-files\img\65.png" id="DRM_65" data-flag="@X" onclick="openSidebar('DRM_65',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\DRM-files\img\43.png" id="DRM_43" data-flag="@X" onclick="openSidebar('DRM_43',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\DRM-files\img\153.png" id="DRM_153" data-flag="@X" onclick="openSidebar('DRM_153',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\DRM-files\img\123.png" id="DRM_123" data-flag="@X" onclick="openSidebar('DRM_123',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\DRM-files\img\73.png" id="DRM_73" data-flag="@X" onclick="openSidebar('DRM_73',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\DRM-files\img\59.png" id="DRM_59" data-flag="@X" onclick="openSidebar('DRM_59',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\DRM-files\img\34.png" id="DRM_34" data-flag="@X" onclick="openSidebar('DRM_34',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\DRM-files\img\137.png" id="DRM_137" data-flag="@X" onclick="openSidebar('DRM_137',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\DRM-files\img\90.png" id="DRM_90" data-flag="@X" onclick="openSidebar('DRM_90',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\DRM-files\img\285.png" id="DRM_285" data-flag="@X" onclick="openSidebar('DRM_285',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\DRM-files\img\9.png" id="DRM_9" data-flag="@X" onclick="openSidebar('DRM_9',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\DRM-files\img\3.png" id="DRM_3" data-flag="@X" onclick="openSidebar('DRM_3',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\DRM-files\img\118.png" id="DRM_118" data-flag="@X" onclick="openSidebar('DRM_118',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\DRM-files\img\47.png" id="DRM_47" data-flag="@X" onclick="openSidebar('DRM_47',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\DRM-files\img\201.png" id="DRM_201" data-flag="@X" onclick="openSidebar('DRM_201',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\DRM-files\img\264.png" id="DRM_264" data-flag="@X" onclick="openSidebar('DRM_264',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\DRM-files\img\262.png" id="DRM_262" data-flag="@X" onclick="openSidebar('DRM_262',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\DRM-files\img\249.png" id="DRM_249" data-flag="@X" onclick="openSidebar('DRM_249',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\DRM-files\img\141.png" id="DRM_141" data-flag="@X" onclick="openSidebar('DRM_141',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\DRM-files\img\229.png" id="DRM_229" data-flag="@X" onclick="openSidebar('DRM_229',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\DRM-files\img\228.png" id="DRM_228" data-flag="@X" onclick="openSidebar('DRM_228',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\DRM-files\img\6.png" id="DRM_6" data-flag="@X" onclick="openSidebar('DRM_6',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\DRM-files\img\239.png" id="DRM_239" data-flag="@X" onclick="openSidebar('DRM_239',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\DRM-files\img\208.png" id="DRM_208" data-flag="@X" onclick="openSidebar('DRM_208',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\DRM-files\img\226.png" id="DRM_226" data-flag="@X" onclick="openSidebar('DRM_226',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\DRM-files\img\220.png" id="DRM_220" data-flag="@X" onclick="openSidebar('DRM_220',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\DRM-files\img\218.png" id="DRM_218" data-flag="@X" onclick="openSidebar('DRM_218',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\DRM-files\img\233.png" id="DRM_233" data-flag="@X" onclick="openSidebar('DRM_233',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\DRM-files\img\245.png" id="DRM_245" data-flag="@X" onclick="openSidebar('DRM_245',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\DRM-files\img\210.png" id="DRM_210" data-flag="@X" onclick="openSidebar('DRM_210',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\DRM-files\img\172.png" id="DRM_172" data-flag="@X" onclick="openSidebar('DRM_172',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\DRM-files\img\217.png" id="DRM_217" data-flag="@X" onclick="openSidebar('DRM_217',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\DRM-files\img\195.png" id="DRM_195" data-flag="@X" onclick="openSidebar('DRM_195',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\DRM-files\img\171.png" id="DRM_171" data-flag="@X" onclick="openSidebar('DRM_171',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\DRM-files\img\187.png" id="DRM_187" data-flag="@X" onclick="openSidebar('DRM_187',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\DRM-files\img\156.png" id="DRM_156" data-flag="@X" onclick="openSidebar('DRM_156',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\DRM-files\img\211.png" id="DRM_211" data-flag="@X" onclick="openSidebar('DRM_211',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\DRM-files\img\164.png" id="DRM_164" data-flag="@X" onclick="openSidebar('DRM_164',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\DRM-files\img\192.png" id="DRM_192" data-flag="@X" onclick="openSidebar('DRM_192',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\DRM-files\img\169.png" id="DRM_169" data-flag="@X" onclick="openSidebar('DRM_169',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\DRM-files\img\125.png" id="DRM_125" data-flag="@X" onclick="openSidebar('DRM_125',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\DRM-files\img\199.png" id="DRM_199" data-flag="@X" onclick="openSidebar('DRM_199',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\DRM-files\img\124.png" id="DRM_124" data-flag="@X" onclick="openSidebar('DRM_124',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\DRM-files\img\160.png" id="DRM_160" data-flag="@X" onclick="openSidebar('DRM_160',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\DRM-files\img\163.png" id="DRM_163" data-flag="@X" onclick="openSidebar('DRM_163',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\DRM-files\img\103.png" id="DRM_103" data-flag="@X" onclick="openSidebar('DRM_103',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\DRM-files\img\155.png" id="DRM_155" data-flag="@X" onclick="openSidebar('DRM_155',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\DRM-files\img\93.png" id="DRM_93" data-flag="@X" onclick="openSidebar('DRM_93',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\DRM-files\img\115.png" id="DRM_115" data-flag="@X" onclick="openSidebar('DRM_115',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\DRM-files\img\96.png" id="DRM_96" data-flag="@X" onclick="openSidebar('DRM_96',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\DRM-files\img\85.png" id="DRM_85" data-flag="@X" onclick="openSidebar('DRM_85',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\DRM-files\img\105.png" id="DRM_105" data-flag="@X" onclick="openSidebar('DRM_105',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\DRM-files\img\72.png" id="DRM_72" data-flag="@X" onclick="openSidebar('DRM_72',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\DRM-files\img\112.png" id="DRM_112" data-flag="@X" onclick="openSidebar('DRM_112',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\DRM-files\img\92.png" id="DRM_92" data-flag="@X" onclick="openSidebar('DRM_92',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\DRM-files\img\79.png" id="DRM_79" data-flag="@X" onclick="openSidebar('DRM_79',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\DRM-files\img\99.png" id="DRM_99" data-flag="@X" onclick="openSidebar('DRM_99',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\DRM-files\img\66.png" id="DRM_66" data-flag="@X" onclick="openSidebar('DRM_66',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\DRM-files\img\143.png" id="DRM_143" data-flag="@X" onclick="openSidebar('DRM_143',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\DRM-files\img\62.png" id="DRM_62" data-flag="@X" onclick="openSidebar('DRM_62',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\DRM-files\img\70.png" id="DRM_70" data-flag="@X" onclick="openSidebar('DRM_70',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\DRM-files\img\81.png" id="DRM_81" data-flag="@X" onclick="openSidebar('DRM_81',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\DRM-files\img\30.png" id="DRM_30" data-flag="@X" onclick="openSidebar('DRM_30',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\DRM-files\img\86.png" id="DRM_86" data-flag="@X" onclick="openSidebar('DRM_86',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\DRM-files\img\48.png" id="DRM_48" data-flag="@X" onclick="openSidebar('DRM_48',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\DRM-files\img\67.png" id="DRM_67" data-flag="@X" onclick="openSidebar('DRM_67',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\DRM-files\img\58.png" id="DRM_58" data-flag="@X" onclick="openSidebar('DRM_58',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\DRM-files\img\24.png" id="DRM_24" data-flag="@X" onclick="openSidebar('DRM_24',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\DRM-files\img\68.png" id="DRM_68" data-flag="@X" onclick="openSidebar('DRM_68',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\DRM-files\img\29.png" id="DRM_29" data-flag="@X" onclick="openSidebar('DRM_29',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\DRM-files\img\52.png" id="DRM_52" data-flag="@X" onclick="openSidebar('DRM_52',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\DRM-files\img\135.png" id="DRM_135" data-flag="@X" onclick="openSidebar('DRM_135',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\DRM-files\img\21.png" id="DRM_21" data-flag="@X" onclick="openSidebar('DRM_21',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\DRM-files\img\31.png" id="DRM_31" data-flag="@X" onclick="openSidebar('DRM_31',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\DRM-files\img\10.png" id="DRM_10" data-flag="@X" onclick="openSidebar('DRM_10',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\DRM-files\img\49.png" id="DRM_49" data-flag="@X" onclick="openSidebar('DRM_49',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\DRM-files\img\45.png" id="DRM_45" data-flag="@X" onclick="openSidebar('DRM_45',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\DRM-files\img\17.png" id="DRM_17" data-flag="@X" onclick="openSidebar('DRM_17',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\DRM-files\img\11.png" id="DRM_11" data-flag="@X" onclick="openSidebar('DRM_11',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\DRM-files\img\46.png" id="DRM_46" data-flag="@X" onclick="openSidebar('DRM_46',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\DRM-files\img\265.png" id="DRM_265" data-flag="@X" onclick="openSidebar('DRM_265',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\DRM-files\img\189.png" id="DRM_189" data-flag="@X" onclick="openSidebar('DRM_189',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\DRM-files\img\216.png" id="DRM_216" data-flag="@X" onclick="openSidebar('DRM_216',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\DRM-files\img\241.png" id="DRM_241" data-flag="@X" onclick="openSidebar('DRM_241',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\DRM-files\img\244.png" id="DRM_244" data-flag="@X" onclick="openSidebar('DRM_244',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\DRM-files\img\253.png" id="DRM_253" data-flag="@X" onclick="openSidebar('DRM_253',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\DRM-files\img\165.png" id="DRM_165" data-flag="@X" onclick="openSidebar('DRM_165',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\DRM-files\img\209.png" id="DRM_209" data-flag="@X" onclick="openSidebar('DRM_209',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\DRM-files\img\236.png" id="DRM_236" data-flag="@X" onclick="openSidebar('DRM_236',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\DRM-files\img\204.png" id="DRM_204" data-flag="@X" onclick="openSidebar('DRM_204',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\DRM-files\img\222.png" id="DRM_222" data-flag="@X" onclick="openSidebar('DRM_222',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\DRM-files\img\129.png" id="DRM_129" data-flag="@X" onclick="openSidebar('DRM_129',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\DRM-files\img\198.png" id="DRM_198" data-flag="@X" onclick="openSidebar('DRM_198',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\DRM-files\img\227.png" id="DRM_227" data-flag="@X" onclick="openSidebar('DRM_227',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\DRM-files\img\237.png" id="DRM_237" data-flag="@X" onclick="openSidebar('DRM_237',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\DRM-files\img\178.png" id="DRM_178" data-flag="@X" onclick="openSidebar('DRM_178',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\DRM-files\img\117.png" id="DRM_117" data-flag="@X" onclick="openSidebar('DRM_117',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\DRM-files\img\183.png" id="DRM_183" data-flag="@X" onclick="openSidebar('DRM_183',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\DRM-files\img\212.png" id="DRM_212" data-flag="@X" onclick="openSidebar('DRM_212',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\DRM-files\img\200.png" id="DRM_200" data-flag="@X" onclick="openSidebar('DRM_200',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\DRM-files\img\71.png" id="DRM_71" data-flag="@X" onclick="openSidebar('DRM_71',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\DRM-files\img\109.png" id="DRM_109" data-flag="@X" onclick="openSidebar('DRM_109',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\DRM-files\img\234.png" id="DRM_234" data-flag="@X" onclick="openSidebar('DRM_234',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\DRM-files\img\181.png" id="DRM_181" data-flag="@X" onclick="openSidebar('DRM_181',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\DRM-files\img\197.png" id="DRM_197" data-flag="@X" onclick="openSidebar('DRM_197',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\DRM-files\img\139.png" id="DRM_139" data-flag="@X" onclick="openSidebar('DRM_139',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\DRM-files\img\104.png" id="DRM_104" data-flag="@X" onclick="openSidebar('DRM_104',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\DRM-files\img\168.png" id="DRM_168" data-flag="@X" onclick="openSidebar('DRM_168',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\DRM-files\img\179.png" id="DRM_179" data-flag="@X" onclick="openSidebar('DRM_179',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\DRM-files\img\188.png" id="DRM_188" data-flag="@X" onclick="openSidebar('DRM_188',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\DRM-files\img\76.png" id="DRM_76" data-flag="@X" onclick="openSidebar('DRM_76',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\DRM-files\img\84.png" id="DRM_84" data-flag="@X" onclick="openSidebar('DRM_84',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\DRM-files\img\159.png" id="DRM_159" data-flag="@X" onclick="openSidebar('DRM_159',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\DRM-files\img\177.png" id="DRM_177" data-flag="@X" onclick="openSidebar('DRM_177',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\DRM-files\img\167.png" id="DRM_167" data-flag="@X" onclick="openSidebar('DRM_167',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\DRM-files\img\50.png" id="DRM_50" data-flag="@X" onclick="openSidebar('DRM_50',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\DRM-files\img\82.png" id="DRM_82" data-flag="@X" onclick="openSidebar('DRM_82',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\DRM-files\img\131.png" id="DRM_131" data-flag="@X" onclick="openSidebar('DRM_131',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\DRM-files\img\144.png" id="DRM_144" data-flag="@X" onclick="openSidebar('DRM_144',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\DRM-files\img\116.png" id="DRM_116" data-flag="@X" onclick="openSidebar('DRM_116',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\DRM-files\img\41.png" id="DRM_41" data-flag="@X" onclick="openSidebar('DRM_41',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\DRM-files\img\39.png" id="DRM_39" data-flag="@X" onclick="openSidebar('DRM_39',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\DRM-files\img\100.png" id="DRM_100" data-flag="@X" onclick="openSidebar('DRM_100',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\DRM-files\img\64.png" id="DRM_64" data-flag="@X" onclick="openSidebar('DRM_64',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\DRM-files\img\108.png" id="DRM_108" data-flag="@X" onclick="openSidebar('DRM_108',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\DRM-files\img\40.png" id="DRM_40" data-flag="@X" onclick="openSidebar('DRM_40',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\DRM-files\img\32.png" id="DRM_32" data-flag="@X" onclick="openSidebar('DRM_32',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\DRM-files\img\56.png" id="DRM_56" data-flag="@X" onclick="openSidebar('DRM_56',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\DRM-files\img\44.png" id="DRM_44" data-flag="@X" onclick="openSidebar('DRM_44',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\DRM-files\img\37.png" id="DRM_37" data-flag="@X" onclick="openSidebar('DRM_37',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\DRM-files\img\33.png" id="DRM_33" data-flag="@X" onclick="openSidebar('DRM_33',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\DRM-files\img\22.png" id="DRM_22" data-flag="@X" onclick="openSidebar('DRM_22',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\DRM-files\img\38.png" id="DRM_38" data-flag="@X" onclick="openSidebar('DRM_38',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\DRM-files\img\54.png" id="DRM_54" data-flag="@X" onclick="openSidebar('DRM_54',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\DRM-files\img\57.png" id="DRM_57" data-flag="@X" onclick="openSidebar('DRM_57',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\DRM-files\img\20.png" id="DRM_20" data-flag="@X" onclick="openSidebar('DRM_20',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\DRM-files\img\8.png" id="DRM_8" data-flag="@X" onclick="openSidebar('DRM_8',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\DRM-files\img\4.png" id="DRM_4" data-flag="@X" onclick="openSidebar('DRM_4',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\DRM-files\img\16.png" id="DRM_16" data-flag="@X" onclick="openSidebar('DRM_16',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\DRM-files\img\26.png" id="DRM_26" data-flag="@X" onclick="openSidebar('DRM_26',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\DRM-files\img\18.png" id="DRM_18" data-flag="@X" onclick="openSidebar('DRM_18',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\DRM-files\img\1.png" id="DRM_1" data-flag="@X" onclick="openSidebar('DRM_1',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\DRM-files\img\2.png" id="DRM_2" data-flag="@X" onclick="openSidebar('DRM_2',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\DRM-files\img\13.png" id="DRM_13" data-flag="@X" onclick="openSidebar('DRM_13',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\e.png" id="DRM_e" data-flag="@E" onclick="openSidebar('DRM_e',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\er.png" id="DRM_er" data-flag="@E" onclick="openSidebar('DRM_er',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\er.png" id="DRM_er" data-flag="@E" onclick="openSidebar('DRM_er',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\er.png" id="DRM_er" data-flag="@E" onclick="openSidebar('DRM_er',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\er.png" id="DRM_er" data-flag="@E" onclick="openSidebar('DRM_er',false)"></div>
 				<div id="gold" class="anchor"></div>
-				<div class="container"><img loading="lazy" alt="/sets\DRM-files\img\290.png" id="290" data-flag="@X" onclick="openSidebar('290',false)"></div>
-				<div class="container"><img loading="lazy" alt="/sets\DRM-files\img\25.png" id="25" data-flag="@X" onclick="openSidebar('25',false)"></div>
-				<div class="container"><img loading="lazy" alt="/sets\DRM-files\img\148.png" id="148" data-flag="@X" onclick="openSidebar('148',false)"></div>
-				<div class="container"><img loading="lazy" alt="/sets\DRM-files\img\288.png" id="288" data-flag="@X" onclick="openSidebar('288',false)"></div>
-				<div class="container"><img loading="lazy" alt="/sets\DRM-files\img\130.png" id="130" data-flag="@X" onclick="openSidebar('130',false)"></div>
-				<div class="container"><img loading="lazy" alt="/sets\DRM-files\img\275.png" id="275" data-flag="@X" onclick="openSidebar('275',false)"></div>
-				<div class="container"><img loading="lazy" alt="/sets\DRM-files\img\23.png" id="23" data-flag="@X" onclick="openSidebar('23',false)"></div>
-				<div class="container"><img loading="lazy" alt="/sets\DRM-files\img\114.png" id="114" data-flag="@X" onclick="openSidebar('114',false)"></div>
-				<div class="container"><img loading="lazy" alt="/sets\DRM-files\img\203.png" id="203" data-flag="@X" onclick="openSidebar('203',false)"></div>
-				<div class="container"><img loading="lazy" alt="/sets\DRM-files\img\287.png" id="287" data-flag="@X" onclick="openSidebar('287',false)"></div>
-				<div class="container"><img loading="lazy" alt="/sets\DRM-files\img\107.png" id="107" data-flag="@X" onclick="openSidebar('107',false)"></div>
-				<div class="container"><img loading="lazy" alt="/sets\DRM-files\img\196.png" id="196" data-flag="@X" onclick="openSidebar('196',false)"></div>
-				<div class="container"><img loading="lazy" alt="/sets\DRM-files\img\94.png" id="94" data-flag="@X" onclick="openSidebar('94',false)"></div>
-				<div class="container"><img loading="lazy" alt="/sets\DRM-files\img\161.png" id="161" data-flag="@X" onclick="openSidebar('161',false)"></div>
-				<div class="container"><img loading="lazy" alt="/sets\DRM-files\img\247.png" id="247" data-flag="@X" onclick="openSidebar('247',false)"></div>
-				<div class="container"><img loading="lazy" alt="/sets\DRM-files\img\61.png" id="61" data-flag="@X" onclick="openSidebar('61',false)"></div>
-				<div class="container"><img loading="lazy" alt="/sets\DRM-files\img\176.png" id="176" data-flag="@X" onclick="openSidebar('176',false)"></div>
-				<div class="container"><img loading="lazy" alt="/sets\DRM-files\img\74.png" id="74" data-flag="@X" onclick="openSidebar('74',false)"></div>
-				<div class="container"><img loading="lazy" alt="/sets\DRM-files\img\242.png" id="242" data-flag="@X" onclick="openSidebar('242',false)"></div>
-				<div class="container"><img loading="lazy" alt="/sets\DRM-files\img\60.png" id="60" data-flag="@X" onclick="openSidebar('60',false)"></div>
-				<div class="container"><img loading="lazy" alt="/sets\DRM-files\img\27.png" id="27" data-flag="@X" onclick="openSidebar('27',false)"></div>
-				<div class="container"><img loading="lazy" alt="/sets\DRM-files\img\219.png" id="219" data-flag="@X" onclick="openSidebar('219',false)"></div>
-				<div class="container"><img loading="lazy" alt="/sets\DRM-files\img\53.png" id="53" data-flag="@X" onclick="openSidebar('53',false)"></div>
-				<div class="container"><img loading="lazy" alt="/sets\DRM-files\img\5.png" id="5" data-flag="@X" onclick="openSidebar('5',false)"></div>
-				<div class="container"><img loading="lazy" alt="/sets\DRM-files\img\225.png" id="225" data-flag="@X" onclick="openSidebar('225',false)"></div>
-				<div class="container"><img loading="lazy" alt="/img\er.png" id="er" data-flag="@E" onclick="openSidebar('er',false)"></div>
-				<div class="container"><img loading="lazy" alt="/img\er.png" id="er" data-flag="@E" onclick="openSidebar('er',false)"></div>
-				<div class="container"><img loading="lazy" alt="/img\er.png" id="er" data-flag="@E" onclick="openSidebar('er',false)"></div>
-				<div class="container"><img loading="lazy" alt="/img\er.png" id="er" data-flag="@E" onclick="openSidebar('er',false)"></div>
-				<div class="container"><img loading="lazy" alt="/img\er.png" id="er" data-flag="@E" onclick="openSidebar('er',false)"></div>
-				<div class="container"><img loading="lazy" alt="/sets\DRM-files\img\248.png" id="248" data-flag="@X" onclick="openSidebar('248',false)"></div>
-				<div class="container"><img loading="lazy" alt="/sets\DRM-files\img\289.png" id="289" data-flag="@X" onclick="openSidebar('289',false)"></div>
-				<div class="container"><img loading="lazy" alt="/sets\DRM-files\img\254.png" id="254" data-flag="@X" onclick="openSidebar('254',false)"></div>
-				<div class="container"><img loading="lazy" alt="/sets\DRM-files\img\246.png" id="246" data-flag="@X" onclick="openSidebar('246',false)"></div>
-				<div class="container"><img loading="lazy" alt="/sets\DRM-files\img\63.png" id="63" data-flag="@X" onclick="openSidebar('63',false)"></div>
-				<div class="container"><img loading="lazy" alt="/sets\DRM-files\img\232.png" id="232" data-flag="@X" onclick="openSidebar('232',false)"></div>
-				<div class="container"><img loading="lazy" alt="/sets\DRM-files\img\88.png" id="88" data-flag="@X" onclick="openSidebar('88',false)"></div>
-				<div class="container"><img loading="lazy" alt="/sets\DRM-files\img\278.png" id="278" data-flag="@X" onclick="openSidebar('278',false)"></div>
-				<div class="container"><img loading="lazy" alt="/sets\DRM-files\img\120.png" id="120" data-flag="@X" onclick="openSidebar('120',false)"></div>
-				<div class="container"><img loading="lazy" alt="/sets\DRM-files\img\0.png" id="0" data-flag="@X" onclick="openSidebar('0',false)"></div>
-				<div class="container"><img loading="lazy" alt="/sets\DRM-files\img\261.png" id="261" data-flag="@X" onclick="openSidebar('261',false)"></div>
-				<div class="container"><img loading="lazy" alt="/sets\DRM-files\img\186.png" id="186" data-flag="@X" onclick="openSidebar('186',false)"></div>
-				<div class="container"><img loading="lazy" alt="/sets\DRM-files\img\174.png" id="174" data-flag="@X" onclick="openSidebar('174',false)"></div>
-				<div class="container"><img loading="lazy" alt="/sets\DRM-files\img\140.png" id="140" data-flag="@X" onclick="openSidebar('140',false)"></div>
-				<div class="container"><img loading="lazy" alt="/sets\DRM-files\img\240.png" id="240" data-flag="@X" onclick="openSidebar('240',false)"></div>
-				<div class="container"><img loading="lazy" alt="/sets\DRM-files\img\77.png" id="77" data-flag="@X" onclick="openSidebar('77',false)"></div>
-				<div class="container"><img loading="lazy" alt="/sets\DRM-files\img\133.png" id="133" data-flag="@X" onclick="openSidebar('133',false)"></div>
-				<div class="container"><img loading="lazy" alt="/sets\DRM-files\img\185.png" id="185" data-flag="@X" onclick="openSidebar('185',false)"></div>
-				<div class="container"><img loading="lazy" alt="/sets\DRM-files\img\91.png" id="91" data-flag="@X" onclick="openSidebar('91',false)"></div>
-				<div class="container"><img loading="lazy" alt="/sets\DRM-files\img\102.png" id="102" data-flag="@X" onclick="openSidebar('102',false)"></div>
-				<div class="container"><img loading="lazy" alt="/sets\DRM-files\img\83.png" id="83" data-flag="@X" onclick="openSidebar('83',false)"></div>
-				<div class="container"><img loading="lazy" alt="/sets\DRM-files\img\207.png" id="207" data-flag="@X" onclick="openSidebar('207',false)"></div>
-				<div class="container"><img loading="lazy" alt="/sets\DRM-files\img\111.png" id="111" data-flag="@X" onclick="openSidebar('111',false)"></div>
-				<div class="container"><img loading="lazy" alt="/sets\DRM-files\img\132.png" id="132" data-flag="@X" onclick="openSidebar('132',false)"></div>
-				<div class="container"><img loading="lazy" alt="/sets\DRM-files\img\7.png" id="7" data-flag="@X" onclick="openSidebar('7',false)"></div>
-				<div class="container"><img loading="lazy" alt="/img\er.png" id="er" data-flag="@E" onclick="openSidebar('er',false)"></div>
-				<div class="container"><img loading="lazy" alt="/img\er.png" id="er" data-flag="@E" onclick="openSidebar('er',false)"></div>
-				<div class="container"><img loading="lazy" alt="/img\er.png" id="er" data-flag="@E" onclick="openSidebar('er',false)"></div>
-				<div class="container"><img loading="lazy" alt="/img\er.png" id="er" data-flag="@E" onclick="openSidebar('er',false)"></div>
-				<div class="container"><img loading="lazy" alt="/img\er.png" id="er" data-flag="@E" onclick="openSidebar('er',false)"></div>
-				<div class="container"><img loading="lazy" alt="/sets\DRM-files\img\152.png" id="152" data-flag="@X" onclick="openSidebar('152',false)"></div>
-				<div class="container"><img loading="lazy" alt="/sets\DRM-files\img\14.png" id="14" data-flag="@X" onclick="openSidebar('14',false)"></div>
-				<div class="container"><img loading="lazy" alt="/sets\DRM-files\img\255.png" id="255" data-flag="@X" onclick="openSidebar('255',false)"></div>
-				<div class="container"><img loading="lazy" alt="/img\e.png" id="e" data-flag="@E" onclick="openSidebar('e',false)"></div>
-				<div class="container"><img loading="lazy" alt="/img\e.png" id="e" data-flag="@E" onclick="openSidebar('e',false)"></div>
-				<div class="container"><img loading="lazy" alt="/img\er.png" id="er" data-flag="@E" onclick="openSidebar('er',false)"></div>
-				<div class="container"><img loading="lazy" alt="/img\er.png" id="er" data-flag="@E" onclick="openSidebar('er',false)"></div>
-				<div class="container"><img loading="lazy" alt="/img\er.png" id="er" data-flag="@E" onclick="openSidebar('er',false)"></div>
-				<div class="container"><img loading="lazy" alt="/img\er.png" id="er" data-flag="@E" onclick="openSidebar('er',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\DRM-files\img\290.png" id="DRM_290" data-flag="@X" onclick="openSidebar('DRM_290',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\DRM-files\img\25.png" id="DRM_25" data-flag="@X" onclick="openSidebar('DRM_25',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\DRM-files\img\148.png" id="DRM_148" data-flag="@X" onclick="openSidebar('DRM_148',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\DRM-files\img\288.png" id="DRM_288" data-flag="@X" onclick="openSidebar('DRM_288',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\DRM-files\img\130.png" id="DRM_130" data-flag="@X" onclick="openSidebar('DRM_130',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\DRM-files\img\275.png" id="DRM_275" data-flag="@X" onclick="openSidebar('DRM_275',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\DRM-files\img\23.png" id="DRM_23" data-flag="@X" onclick="openSidebar('DRM_23',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\DRM-files\img\114.png" id="DRM_114" data-flag="@X" onclick="openSidebar('DRM_114',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\DRM-files\img\203.png" id="DRM_203" data-flag="@X" onclick="openSidebar('DRM_203',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\DRM-files\img\287.png" id="DRM_287" data-flag="@X" onclick="openSidebar('DRM_287',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\DRM-files\img\107.png" id="DRM_107" data-flag="@X" onclick="openSidebar('DRM_107',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\DRM-files\img\196.png" id="DRM_196" data-flag="@X" onclick="openSidebar('DRM_196',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\DRM-files\img\94.png" id="DRM_94" data-flag="@X" onclick="openSidebar('DRM_94',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\DRM-files\img\161.png" id="DRM_161" data-flag="@X" onclick="openSidebar('DRM_161',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\DRM-files\img\247.png" id="DRM_247" data-flag="@X" onclick="openSidebar('DRM_247',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\DRM-files\img\61.png" id="DRM_61" data-flag="@X" onclick="openSidebar('DRM_61',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\DRM-files\img\176.png" id="DRM_176" data-flag="@X" onclick="openSidebar('DRM_176',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\DRM-files\img\74.png" id="DRM_74" data-flag="@X" onclick="openSidebar('DRM_74',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\DRM-files\img\242.png" id="DRM_242" data-flag="@X" onclick="openSidebar('DRM_242',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\DRM-files\img\60.png" id="DRM_60" data-flag="@X" onclick="openSidebar('DRM_60',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\DRM-files\img\27.png" id="DRM_27" data-flag="@X" onclick="openSidebar('DRM_27',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\DRM-files\img\219.png" id="DRM_219" data-flag="@X" onclick="openSidebar('DRM_219',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\DRM-files\img\53.png" id="DRM_53" data-flag="@X" onclick="openSidebar('DRM_53',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\DRM-files\img\5.png" id="DRM_5" data-flag="@X" onclick="openSidebar('DRM_5',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\DRM-files\img\225.png" id="DRM_225" data-flag="@X" onclick="openSidebar('DRM_225',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\er.png" id="DRM_er" data-flag="@E" onclick="openSidebar('DRM_er',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\er.png" id="DRM_er" data-flag="@E" onclick="openSidebar('DRM_er',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\er.png" id="DRM_er" data-flag="@E" onclick="openSidebar('DRM_er',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\er.png" id="DRM_er" data-flag="@E" onclick="openSidebar('DRM_er',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\er.png" id="DRM_er" data-flag="@E" onclick="openSidebar('DRM_er',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\DRM-files\img\248.png" id="DRM_248" data-flag="@X" onclick="openSidebar('DRM_248',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\DRM-files\img\289.png" id="DRM_289" data-flag="@X" onclick="openSidebar('DRM_289',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\DRM-files\img\254.png" id="DRM_254" data-flag="@X" onclick="openSidebar('DRM_254',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\DRM-files\img\246.png" id="DRM_246" data-flag="@X" onclick="openSidebar('DRM_246',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\DRM-files\img\63.png" id="DRM_63" data-flag="@X" onclick="openSidebar('DRM_63',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\DRM-files\img\232.png" id="DRM_232" data-flag="@X" onclick="openSidebar('DRM_232',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\DRM-files\img\88.png" id="DRM_88" data-flag="@X" onclick="openSidebar('DRM_88',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\DRM-files\img\278.png" id="DRM_278" data-flag="@X" onclick="openSidebar('DRM_278',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\DRM-files\img\120.png" id="DRM_120" data-flag="@X" onclick="openSidebar('DRM_120',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\DRM-files\img\0.png" id="DRM_0" data-flag="@X" onclick="openSidebar('DRM_0',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\DRM-files\img\261.png" id="DRM_261" data-flag="@X" onclick="openSidebar('DRM_261',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\DRM-files\img\186.png" id="DRM_186" data-flag="@X" onclick="openSidebar('DRM_186',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\DRM-files\img\174.png" id="DRM_174" data-flag="@X" onclick="openSidebar('DRM_174',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\DRM-files\img\140.png" id="DRM_140" data-flag="@X" onclick="openSidebar('DRM_140',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\DRM-files\img\240.png" id="DRM_240" data-flag="@X" onclick="openSidebar('DRM_240',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\DRM-files\img\77.png" id="DRM_77" data-flag="@X" onclick="openSidebar('DRM_77',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\DRM-files\img\133.png" id="DRM_133" data-flag="@X" onclick="openSidebar('DRM_133',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\DRM-files\img\185.png" id="DRM_185" data-flag="@X" onclick="openSidebar('DRM_185',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\DRM-files\img\91.png" id="DRM_91" data-flag="@X" onclick="openSidebar('DRM_91',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\DRM-files\img\102.png" id="DRM_102" data-flag="@X" onclick="openSidebar('DRM_102',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\DRM-files\img\83.png" id="DRM_83" data-flag="@X" onclick="openSidebar('DRM_83',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\DRM-files\img\207.png" id="DRM_207" data-flag="@X" onclick="openSidebar('DRM_207',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\DRM-files\img\111.png" id="DRM_111" data-flag="@X" onclick="openSidebar('DRM_111',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\DRM-files\img\132.png" id="DRM_132" data-flag="@X" onclick="openSidebar('DRM_132',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\DRM-files\img\7.png" id="DRM_7" data-flag="@X" onclick="openSidebar('DRM_7',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\er.png" id="DRM_er" data-flag="@E" onclick="openSidebar('DRM_er',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\er.png" id="DRM_er" data-flag="@E" onclick="openSidebar('DRM_er',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\er.png" id="DRM_er" data-flag="@E" onclick="openSidebar('DRM_er',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\er.png" id="DRM_er" data-flag="@E" onclick="openSidebar('DRM_er',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\er.png" id="DRM_er" data-flag="@E" onclick="openSidebar('DRM_er',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\DRM-files\img\152.png" id="DRM_152" data-flag="@X" onclick="openSidebar('DRM_152',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\DRM-files\img\14.png" id="DRM_14" data-flag="@X" onclick="openSidebar('DRM_14',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\DRM-files\img\255.png" id="DRM_255" data-flag="@X" onclick="openSidebar('DRM_255',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\e.png" id="DRM_e" data-flag="@E" onclick="openSidebar('DRM_e',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\e.png" id="DRM_e" data-flag="@E" onclick="openSidebar('DRM_e',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\er.png" id="DRM_er" data-flag="@E" onclick="openSidebar('DRM_er',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\er.png" id="DRM_er" data-flag="@E" onclick="openSidebar('DRM_er',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\er.png" id="DRM_er" data-flag="@E" onclick="openSidebar('DRM_er',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\er.png" id="DRM_er" data-flag="@E" onclick="openSidebar('DRM_er',false)"></div>
 				<div id="colorless" class="anchor"></div>
-				<div class="container"><img loading="lazy" alt="/sets\DRM-files\img\151.png" id="151" data-flag="@X" onclick="openSidebar('151',false)"></div>
-				<div class="container"><img loading="lazy" alt="/sets\DRM-files\img\36.png" id="36" data-flag="@X" onclick="openSidebar('36',false)"></div>
-				<div class="container"><img loading="lazy" alt="/sets\DRM-files\img\259.png" id="259" data-flag="@X" onclick="openSidebar('259',false)"></div>
-				<div class="container"><img loading="lazy" alt="/sets\DRM-files\img\55.png" id="55" data-flag="@X" onclick="openSidebar('55',false)"></div>
-				<div class="container"><img loading="lazy" alt="/sets\DRM-files\img\95.png" id="95" data-flag="@X" onclick="openSidebar('95',false)"></div>
-				<div class="container"><img loading="lazy" alt="/sets\DRM-files\img\286.png" id="286" data-flag="@X" onclick="openSidebar('286',false)"></div>
-				<div class="container"><img loading="lazy" alt="/sets\DRM-files\img\238.png" id="238" data-flag="@X" onclick="openSidebar('238',false)"></div>
-				<div class="container"><img loading="lazy" alt="/sets\DRM-files\img\205.png" id="205" data-flag="@X" onclick="openSidebar('205',false)"></div>
-				<div class="container"><img loading="lazy" alt="/sets\DRM-files\img\127.png" id="127" data-flag="@X" onclick="openSidebar('127',false)"></div>
-				<div class="container"><img loading="lazy" alt="/sets\DRM-files\img\121.png" id="121" data-flag="@X" onclick="openSidebar('121',false)"></div>
-				<div class="container"><img loading="lazy" alt="/sets\DRM-files\img\150.png" id="150" data-flag="@X" onclick="openSidebar('150',false)"></div>
-				<div class="container"><img loading="lazy" alt="/sets\DRM-files\img\215.png" id="215" data-flag="@X" onclick="openSidebar('215',false)"></div>
-				<div class="container"><img loading="lazy" alt="/sets\DRM-files\img\128.png" id="128" data-flag="@X" onclick="openSidebar('128',false)"></div>
-				<div class="container"><img loading="lazy" alt="/sets\DRM-files\img\126.png" id="126" data-flag="@X" onclick="openSidebar('126',false)"></div>
-				<div class="container"><img loading="lazy" alt="/img\e.png" id="e" data-flag="@E" onclick="openSidebar('e',false)"></div>
-				<div class="container"><img loading="lazy" alt="/img\er.png" id="er" data-flag="@E" onclick="openSidebar('er',false)"></div>
-				<div class="container"><img loading="lazy" alt="/img\er.png" id="er" data-flag="@E" onclick="openSidebar('er',false)"></div>
-				<div class="container"><img loading="lazy" alt="/img\er.png" id="er" data-flag="@E" onclick="openSidebar('er',false)"></div>
-				<div class="container"><img loading="lazy" alt="/img\er.png" id="er" data-flag="@E" onclick="openSidebar('er',false)"></div>
-				<div class="container"><img loading="lazy" alt="/img\er.png" id="er" data-flag="@E" onclick="openSidebar('er',false)"></div>
-				<div class="container"><img loading="lazy" alt="/sets\DRM-files\img\89.png" id="89" data-flag="@X" onclick="openSidebar('89',false)"></div>
-				<div class="container"><img loading="lazy" alt="/sets\DRM-files\img\134.png" id="134" data-flag="@X" onclick="openSidebar('134',false)"></div>
-				<div class="container"><img loading="lazy" alt="/sets\DRM-files\img\235.png" id="235" data-flag="@X" onclick="openSidebar('235',false)"></div>
-				<div class="container"><img loading="lazy" alt="/sets\DRM-files\img\19.png" id="19" data-flag="@X" onclick="openSidebar('19',false)"></div>
-				<div class="container"><img loading="lazy" alt="/sets\DRM-files\img\12.png" id="12" data-flag="@X" onclick="openSidebar('12',false)"></div>
-				<div class="container"><img loading="lazy" alt="/img\er.png" id="er" data-flag="@E" onclick="openSidebar('er',false)"></div>
-				<div class="container"><img loading="lazy" alt="/img\er.png" id="er" data-flag="@E" onclick="openSidebar('er',false)"></div>
-				<div class="container"><img loading="lazy" alt="/img\er.png" id="er" data-flag="@E" onclick="openSidebar('er',false)"></div>
-				<div class="container"><img loading="lazy" alt="/img\er.png" id="er" data-flag="@E" onclick="openSidebar('er',false)"></div>
-				<div class="container"><img loading="lazy" alt="/img\er.png" id="er" data-flag="@E" onclick="openSidebar('er',false)"></div>
-				<div class="container"><img loading="lazy" alt="/sets\DRM-files\img\231.png" id="231" data-flag="@X" onclick="openSidebar('231',false)"></div>
-				<div class="container"><img loading="lazy" alt="/sets\DRM-files\img\101.png" id="101" data-flag="@X" onclick="openSidebar('101',false)"></div>
-				<div class="container"><img loading="lazy" alt="/sets\DRM-files\img\149.png" id="149" data-flag="@X" onclick="openSidebar('149',false)"></div>
-				<div class="container"><img loading="lazy" alt="/sets\DRM-files\img\260.png" id="260" data-flag="@X" onclick="openSidebar('260',false)"></div>
-				<div class="container"><img loading="lazy" alt="/sets\DRM-files\img\154.png" id="154" data-flag="@X" onclick="openSidebar('154',false)"></div>
-				<div class="container"><img loading="lazy" alt="/img\er.png" id="er" data-flag="@E" onclick="openSidebar('er',false)"></div>
-				<div class="container"><img loading="lazy" alt="/img\er.png" id="er" data-flag="@E" onclick="openSidebar('er',false)"></div>
-				<div class="container"><img loading="lazy" alt="/img\er.png" id="er" data-flag="@E" onclick="openSidebar('er',false)"></div>
-				<div class="container"><img loading="lazy" alt="/img\er.png" id="er" data-flag="@E" onclick="openSidebar('er',false)"></div>
-				<div class="container"><img loading="lazy" alt="/img\er.png" id="er" data-flag="@E" onclick="openSidebar('er',false)"></div>
-				<div class="container"><img loading="lazy" alt="/sets\DRM-files\img\221.png" id="221" data-flag="@X" onclick="openSidebar('221',false)"></div>
-				<div class="container"><img loading="lazy" alt="/sets\DRM-files\img\170.png" id="170" data-flag="@X" onclick="openSidebar('170',false)"></div>
-				<div class="container"><img loading="lazy" alt="/sets\DRM-files\img\69.png" id="69" data-flag="@X" onclick="openSidebar('69',false)"></div>
-				<div class="container"><img loading="lazy" alt="/sets\DRM-files\img\166.png" id="166" data-flag="@X" onclick="openSidebar('166',false)"></div>
-				<div class="container"><img loading="lazy" alt="/sets\DRM-files\img\28.png" id="28" data-flag="@X" onclick="openSidebar('28',false)"></div>
-				<div class="container"><img loading="lazy" alt="/img\er.png" id="er" data-flag="@E" onclick="openSidebar('er',false)"></div>
-				<div class="container"><img loading="lazy" alt="/img\er.png" id="er" data-flag="@E" onclick="openSidebar('er',false)"></div>
-				<div class="container"><img loading="lazy" alt="/img\er.png" id="er" data-flag="@E" onclick="openSidebar('er',false)"></div>
-				<div class="container"><img loading="lazy" alt="/img\er.png" id="er" data-flag="@E" onclick="openSidebar('er',false)"></div>
-				<div class="container"><img loading="lazy" alt="/img\er.png" id="er" data-flag="@E" onclick="openSidebar('er',false)"></div>
-				<div class="container"><img loading="lazy" alt="/sets\DRM-files\img\269.png" id="269" data-flag="@X" onclick="openSidebar('269',false)"></div>
-				<div class="container"><img loading="lazy" alt="/sets\DRM-files\img\270.png" id="270" data-flag="@X" onclick="openSidebar('270',false)"></div>
-				<div class="container"><img loading="lazy" alt="/sets\DRM-files\img\271.png" id="271" data-flag="@X" onclick="openSidebar('271',false)"></div>
-				<div class="container"><img loading="lazy" alt="/sets\DRM-files\img\272.png" id="272" data-flag="@X" onclick="openSidebar('272',false)"></div>
-				<div class="container"><img loading="lazy" alt="/sets\DRM-files\img\273.png" id="273" data-flag="@X" onclick="openSidebar('273',false)"></div>
-				<div class="container"><img loading="lazy" alt="/img\er.png" id="er" data-flag="@E" onclick="openSidebar('er',false)"></div>
-				<div class="container"><img loading="lazy" alt="/img\er.png" id="er" data-flag="@E" onclick="openSidebar('er',false)"></div>
-				<div class="container"><img loading="lazy" alt="/img\er.png" id="er" data-flag="@E" onclick="openSidebar('er',false)"></div>
-				<div class="container"><img loading="lazy" alt="/img\er.png" id="er" data-flag="@E" onclick="openSidebar('er',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\DRM-files\img\151.png" id="DRM_151" data-flag="@X" onclick="openSidebar('DRM_151',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\DRM-files\img\36.png" id="DRM_36" data-flag="@X" onclick="openSidebar('DRM_36',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\DRM-files\img\259.png" id="DRM_259" data-flag="@X" onclick="openSidebar('DRM_259',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\DRM-files\img\55.png" id="DRM_55" data-flag="@X" onclick="openSidebar('DRM_55',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\DRM-files\img\95.png" id="DRM_95" data-flag="@X" onclick="openSidebar('DRM_95',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\DRM-files\img\286.png" id="DRM_286" data-flag="@X" onclick="openSidebar('DRM_286',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\DRM-files\img\238.png" id="DRM_238" data-flag="@X" onclick="openSidebar('DRM_238',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\DRM-files\img\205.png" id="DRM_205" data-flag="@X" onclick="openSidebar('DRM_205',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\DRM-files\img\127.png" id="DRM_127" data-flag="@X" onclick="openSidebar('DRM_127',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\DRM-files\img\121.png" id="DRM_121" data-flag="@X" onclick="openSidebar('DRM_121',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\DRM-files\img\150.png" id="DRM_150" data-flag="@X" onclick="openSidebar('DRM_150',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\DRM-files\img\215.png" id="DRM_215" data-flag="@X" onclick="openSidebar('DRM_215',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\DRM-files\img\128.png" id="DRM_128" data-flag="@X" onclick="openSidebar('DRM_128',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\DRM-files\img\126.png" id="DRM_126" data-flag="@X" onclick="openSidebar('DRM_126',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\e.png" id="DRM_e" data-flag="@E" onclick="openSidebar('DRM_e',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\er.png" id="DRM_er" data-flag="@E" onclick="openSidebar('DRM_er',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\er.png" id="DRM_er" data-flag="@E" onclick="openSidebar('DRM_er',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\er.png" id="DRM_er" data-flag="@E" onclick="openSidebar('DRM_er',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\er.png" id="DRM_er" data-flag="@E" onclick="openSidebar('DRM_er',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\er.png" id="DRM_er" data-flag="@E" onclick="openSidebar('DRM_er',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\DRM-files\img\89.png" id="DRM_89" data-flag="@X" onclick="openSidebar('DRM_89',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\DRM-files\img\134.png" id="DRM_134" data-flag="@X" onclick="openSidebar('DRM_134',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\DRM-files\img\235.png" id="DRM_235" data-flag="@X" onclick="openSidebar('DRM_235',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\DRM-files\img\19.png" id="DRM_19" data-flag="@X" onclick="openSidebar('DRM_19',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\DRM-files\img\12.png" id="DRM_12" data-flag="@X" onclick="openSidebar('DRM_12',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\er.png" id="DRM_er" data-flag="@E" onclick="openSidebar('DRM_er',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\er.png" id="DRM_er" data-flag="@E" onclick="openSidebar('DRM_er',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\er.png" id="DRM_er" data-flag="@E" onclick="openSidebar('DRM_er',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\er.png" id="DRM_er" data-flag="@E" onclick="openSidebar('DRM_er',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\er.png" id="DRM_er" data-flag="@E" onclick="openSidebar('DRM_er',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\DRM-files\img\231.png" id="DRM_231" data-flag="@X" onclick="openSidebar('DRM_231',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\DRM-files\img\101.png" id="DRM_101" data-flag="@X" onclick="openSidebar('DRM_101',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\DRM-files\img\149.png" id="DRM_149" data-flag="@X" onclick="openSidebar('DRM_149',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\DRM-files\img\260.png" id="DRM_260" data-flag="@X" onclick="openSidebar('DRM_260',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\DRM-files\img\154.png" id="DRM_154" data-flag="@X" onclick="openSidebar('DRM_154',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\er.png" id="DRM_er" data-flag="@E" onclick="openSidebar('DRM_er',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\er.png" id="DRM_er" data-flag="@E" onclick="openSidebar('DRM_er',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\er.png" id="DRM_er" data-flag="@E" onclick="openSidebar('DRM_er',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\er.png" id="DRM_er" data-flag="@E" onclick="openSidebar('DRM_er',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\er.png" id="DRM_er" data-flag="@E" onclick="openSidebar('DRM_er',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\DRM-files\img\221.png" id="DRM_221" data-flag="@X" onclick="openSidebar('DRM_221',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\DRM-files\img\170.png" id="DRM_170" data-flag="@X" onclick="openSidebar('DRM_170',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\DRM-files\img\69.png" id="DRM_69" data-flag="@X" onclick="openSidebar('DRM_69',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\DRM-files\img\166.png" id="DRM_166" data-flag="@X" onclick="openSidebar('DRM_166',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\DRM-files\img\28.png" id="DRM_28" data-flag="@X" onclick="openSidebar('DRM_28',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\er.png" id="DRM_er" data-flag="@E" onclick="openSidebar('DRM_er',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\er.png" id="DRM_er" data-flag="@E" onclick="openSidebar('DRM_er',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\er.png" id="DRM_er" data-flag="@E" onclick="openSidebar('DRM_er',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\er.png" id="DRM_er" data-flag="@E" onclick="openSidebar('DRM_er',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\er.png" id="DRM_er" data-flag="@E" onclick="openSidebar('DRM_er',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\DRM-files\img\269.png" id="DRM_269" data-flag="@X" onclick="openSidebar('DRM_269',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\DRM-files\img\270.png" id="DRM_270" data-flag="@X" onclick="openSidebar('DRM_270',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\DRM-files\img\271.png" id="DRM_271" data-flag="@X" onclick="openSidebar('DRM_271',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\DRM-files\img\272.png" id="DRM_272" data-flag="@X" onclick="openSidebar('DRM_272',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\DRM-files\img\273.png" id="DRM_273" data-flag="@X" onclick="openSidebar('DRM_273',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\er.png" id="DRM_er" data-flag="@E" onclick="openSidebar('DRM_er',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\er.png" id="DRM_er" data-flag="@E" onclick="openSidebar('DRM_er',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\er.png" id="DRM_er" data-flag="@E" onclick="openSidebar('DRM_er',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\er.png" id="DRM_er" data-flag="@E" onclick="openSidebar('DRM_er',false)"></div>
 				<div id="promo" class="anchor"></div>
-				<div class="container"><img loading="lazy" alt="/sets\DRM-files\img\293.png" id="293" data-flag="@X" onclick="openSidebar('293',false)"></div>
-				<div class="container"><img loading="lazy" alt="/sets\DRM-files\img\294.png" id="294" data-flag="@X" onclick="openSidebar('294',false)"></div>
-				<div class="container"><img loading="lazy" alt="/img\e.png" id="e" data-flag="@E" onclick="openSidebar('e',false)"></div>
-				<div class="container"><img loading="lazy" alt="/img\e.png" id="e" data-flag="@E" onclick="openSidebar('e',false)"></div>
-				<div class="container"><img loading="lazy" alt="/img\e.png" id="e" data-flag="@E" onclick="openSidebar('e',false)"></div>
-				<div class="container"><img loading="lazy" alt="/img\er.png" id="er" data-flag="@E" onclick="openSidebar('er',false)"></div>
-				<div class="container"><img loading="lazy" alt="/img\er.png" id="er" data-flag="@E" onclick="openSidebar('er',false)"></div>
-				<div class="container"><img loading="lazy" alt="/img\er.png" id="er" data-flag="@E" onclick="openSidebar('er',false)"></div>
-				<div class="container"><img loading="lazy" alt="/img\er.png" id="er" data-flag="@E" onclick="openSidebar('er',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\DRM-files\img\294.png" id="DRM_294" data-flag="@X" onclick="openSidebar('DRM_294',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\DRM-files\img\293.png" id="DRM_293" data-flag="@X" onclick="openSidebar('DRM_293',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\e.png" id="DRM_e" data-flag="@E" onclick="openSidebar('DRM_e',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\e.png" id="DRM_e" data-flag="@E" onclick="openSidebar('DRM_e',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\e.png" id="DRM_e" data-flag="@E" onclick="openSidebar('DRM_e',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\er.png" id="DRM_er" data-flag="@E" onclick="openSidebar('DRM_er',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\er.png" id="DRM_er" data-flag="@E" onclick="openSidebar('DRM_er',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\er.png" id="DRM_er" data-flag="@E" onclick="openSidebar('DRM_er',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\er.png" id="DRM_er" data-flag="@E" onclick="openSidebar('DRM_er',false)"></div>
 				<div id="token" class="anchor"></div>
-				<div class="container"><img loading="lazy" alt="/sets\DRM-files\img\230.png" id="230" data-flag="@X" onclick="openSidebar('230',false)"></div>
-				<div class="container"><img loading="lazy" alt="/sets\DRM-files\img\214.png" id="214" data-flag="@X" onclick="openSidebar('214',false)"></div>
-				<div class="container"><img loading="lazy" alt="/sets\DRM-files\img\213.png" id="213" data-flag="@X" onclick="openSidebar('213',false)"></div>
-				<div class="container"><img loading="lazy" alt="/sets\DRM-files\img\268.png" id="268" data-flag="@X" onclick="openSidebar('268',false)"></div>
-				<div class="container"><img loading="lazy" alt="/sets\DRM-files\img\267.png" id="267" data-flag="@X" onclick="openSidebar('267',false)"></div>
-				<div class="container"><img loading="lazy" alt="/sets\DRM-files\img\136.png" id="136" data-flag="@X" onclick="openSidebar('136',false)"></div>
-				<div class="container"><img loading="lazy" alt="/sets\DRM-files\img\51.png" id="51" data-flag="@X" onclick="openSidebar('51',false)"></div>
-				<div class="container"><img loading="lazy" alt="/sets\DRM-files\img\194.png" id="194" data-flag="@X" onclick="openSidebar('194',false)"></div>
-				<div class="container"><img loading="lazy" alt="/sets\DRM-files\img\146.png" id="146" data-flag="@X" onclick="openSidebar('146',false)"></div>
-				<div class="container"><img loading="lazy" alt="/sets\DRM-files\img\138.png" id="138" data-flag="@X" onclick="openSidebar('138',false)"></div>
-				<div class="container"><img loading="lazy" alt="/sets\DRM-files\img\157.png" id="157" data-flag="@X" onclick="openSidebar('157',false)"></div>
-				<div class="container"><img loading="lazy" alt="/sets\DRM-files\img\158.png" id="158" data-flag="@X" onclick="openSidebar('158',false)"></div>
-				<div class="container"><img loading="lazy" alt="/sets\DRM-files\img\224.png" id="224" data-flag="@X" onclick="openSidebar('224',false)"></div>
-				<div class="container"><img loading="lazy" alt="/sets\DRM-files\img\97.png" id="97" data-flag="@X" onclick="openSidebar('97',false)"></div>
-				<div class="container"><img loading="lazy" alt="/img\e.png" id="e" data-flag="@E" onclick="openSidebar('e',false)"></div>
-				<div class="container"><img loading="lazy" alt="/img\er.png" id="er" data-flag="@E" onclick="openSidebar('er',false)"></div>
-				<div class="container"><img loading="lazy" alt="/img\er.png" id="er" data-flag="@E" onclick="openSidebar('er',false)"></div>
-				<div class="container"><img loading="lazy" alt="/img\er.png" id="er" data-flag="@E" onclick="openSidebar('er',false)"></div>
-				<div class="container"><img loading="lazy" alt="/img\er.png" id="er" data-flag="@E" onclick="openSidebar('er',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\DRM-files\img\230.png" id="DRM_230" data-flag="@X" onclick="openSidebar('DRM_230',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\DRM-files\img\214.png" id="DRM_214" data-flag="@X" onclick="openSidebar('DRM_214',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\DRM-files\img\213.png" id="DRM_213" data-flag="@X" onclick="openSidebar('DRM_213',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\DRM-files\img\268.png" id="DRM_268" data-flag="@X" onclick="openSidebar('DRM_268',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\DRM-files\img\267.png" id="DRM_267" data-flag="@X" onclick="openSidebar('DRM_267',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\DRM-files\img\136.png" id="DRM_136" data-flag="@X" onclick="openSidebar('DRM_136',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\DRM-files\img\51.png" id="DRM_51" data-flag="@X" onclick="openSidebar('DRM_51',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\DRM-files\img\194.png" id="DRM_194" data-flag="@X" onclick="openSidebar('DRM_194',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\DRM-files\img\146.png" id="DRM_146" data-flag="@X" onclick="openSidebar('DRM_146',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\DRM-files\img\138.png" id="DRM_138" data-flag="@X" onclick="openSidebar('DRM_138',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\DRM-files\img\157.png" id="DRM_157" data-flag="@X" onclick="openSidebar('DRM_157',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\DRM-files\img\158.png" id="DRM_158" data-flag="@X" onclick="openSidebar('DRM_158',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\DRM-files\img\224.png" id="DRM_224" data-flag="@X" onclick="openSidebar('DRM_224',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\DRM-files\img\97.png" id="DRM_97" data-flag="@X" onclick="openSidebar('DRM_97',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\e.png" id="DRM_e" data-flag="@E" onclick="openSidebar('DRM_e',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\er.png" id="DRM_er" data-flag="@E" onclick="openSidebar('DRM_er',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\er.png" id="DRM_er" data-flag="@E" onclick="openSidebar('DRM_er',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\er.png" id="DRM_er" data-flag="@E" onclick="openSidebar('DRM_er',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\er.png" id="DRM_er" data-flag="@E" onclick="openSidebar('DRM_er',false)"></div>
 				<div id="conjure" class="anchor"></div>
-				<div class="container"><img loading="lazy" alt="/sets\DRM-files\img\15.png" id="15" data-flag="@X" onclick="openSidebar('15',false)"></div>
-				<div class="container"><img loading="lazy" alt="/sets\DRM-files\img\35.png" id="35" data-flag="@X" onclick="openSidebar('35',false)"></div>
-				<div class="container"><img loading="lazy" alt="/sets\DRM-files\img\42.png" id="42" data-flag="@X" onclick="openSidebar('42',false)"></div>
-				<div class="container"><img loading="lazy" alt="/sets\DRM-files\img\87.png" id="87" data-flag="@X" onclick="openSidebar('87',false)"></div>
-				<div class="container"><img loading="lazy" alt="/sets\DRM-files\img\98.png" id="98" data-flag="@X" onclick="openSidebar('98',false)"></div>
-				<div class="container"><img loading="lazy" alt="/sets\DRM-files\img\122.png" id="122" data-flag="@X" onclick="openSidebar('122',false)"></div>
-				<div class="container"><img loading="lazy" alt="/sets\DRM-files\img\147.png" id="147" data-flag="@X" onclick="openSidebar('147',false)"></div>
-				<div class="container"><img loading="lazy" alt="/sets\DRM-files\img\180.png" id="180" data-flag="@X" onclick="openSidebar('180',false)"></div>
-				<div class="container"><img loading="lazy" alt="/sets\DRM-files\img\182.png" id="182" data-flag="@X" onclick="openSidebar('182',false)"></div>
-				<div class="container"><img loading="lazy" alt="/sets\DRM-files\img\191.png" id="191" data-flag="@X" onclick="openSidebar('191',false)"></div>
-				<div class="container"><img loading="lazy" alt="/sets\DRM-files\img\266.png" id="266" data-flag="@X" onclick="openSidebar('266',false)"></div>
-				<div class="container"><img loading="lazy" alt="/sets\DRM-files\img\282.png" id="282" data-flag="@X" onclick="openSidebar('282',false)"></div>
-				<div class="container"><img loading="lazy" alt="/sets\DRM-files\img\291.png" id="291" data-flag="@X" onclick="openSidebar('291',false)"></div>
-				<div class="container"><img loading="lazy" alt="/img\e.png" id="e" data-flag="@E" onclick="openSidebar('e',false)"></div>
-				<div class="container"><img loading="lazy" alt="/img\e.png" id="e" data-flag="@E" onclick="openSidebar('e',false)"></div>
-				<div class="container"><img loading="lazy" alt="/img\er.png" id="er" data-flag="@E" onclick="openSidebar('er',false)"></div>
-				<div class="container"><img loading="lazy" alt="/img\er.png" id="er" data-flag="@E" onclick="openSidebar('er',false)"></div>
-				<div class="container"><img loading="lazy" alt="/img\er.png" id="er" data-flag="@E" onclick="openSidebar('er',false)"></div>
-				<div class="container"><img loading="lazy" alt="/img\er.png" id="er" data-flag="@E" onclick="openSidebar('er',false)"></div>
-				<div class="container"><img loading="lazy" alt="/img\er.png" id="er" data-flag="@E" onclick="openSidebar('er',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\DRM-files\img\15.png" id="DRM_15" data-flag="@X" onclick="openSidebar('DRM_15',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\DRM-files\img\35.png" id="DRM_35" data-flag="@X" onclick="openSidebar('DRM_35',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\DRM-files\img\42.png" id="DRM_42" data-flag="@X" onclick="openSidebar('DRM_42',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\DRM-files\img\87.png" id="DRM_87" data-flag="@X" onclick="openSidebar('DRM_87',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\DRM-files\img\98.png" id="DRM_98" data-flag="@X" onclick="openSidebar('DRM_98',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\DRM-files\img\122.png" id="DRM_122" data-flag="@X" onclick="openSidebar('DRM_122',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\DRM-files\img\147.png" id="DRM_147" data-flag="@X" onclick="openSidebar('DRM_147',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\DRM-files\img\180.png" id="DRM_180" data-flag="@X" onclick="openSidebar('DRM_180',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\DRM-files\img\182.png" id="DRM_182" data-flag="@X" onclick="openSidebar('DRM_182',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\DRM-files\img\191.png" id="DRM_191" data-flag="@X" onclick="openSidebar('DRM_191',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\DRM-files\img\266.png" id="DRM_266" data-flag="@X" onclick="openSidebar('DRM_266',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\DRM-files\img\282.png" id="DRM_282" data-flag="@X" onclick="openSidebar('DRM_282',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\DRM-files\img\291.png" id="DRM_291" data-flag="@X" onclick="openSidebar('DRM_291',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\e.png" id="DRM_e" data-flag="@E" onclick="openSidebar('DRM_e',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\e.png" id="DRM_e" data-flag="@E" onclick="openSidebar('DRM_e',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\er.png" id="DRM_er" data-flag="@E" onclick="openSidebar('DRM_er',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\er.png" id="DRM_er" data-flag="@E" onclick="openSidebar('DRM_er',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\er.png" id="DRM_er" data-flag="@E" onclick="openSidebar('DRM_er',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\er.png" id="DRM_er" data-flag="@E" onclick="openSidebar('DRM_er',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\er.png" id="DRM_er" data-flag="@E" onclick="openSidebar('DRM_er',false)"></div>
 	</div>
 	</div>
 	<div class="sidebar" id="sidebar">
 		<div class="sidebar-container">
-			<img id="sidebar_img" class="sidebar-img" src="/img/er.png">
+			<img id="sidebar_img" class="sidebar-img">
 			<img id="sidebar_h_img" class="sidebar-h-img">
 			<button class="flip-btn" id="sidebar-flip-btn" onclick="imgFlip('sidebar_img')"></button>
 		</div>
@@ -588,19 +627,117 @@
 		let specialchars = "";
 
 	document.addEventListener('DOMContentLoaded', async function() {
-		await fetch('/lists/all-cards.json')
+		await fetch(rootPath + '/lists/all-cards.json')
 					.then(response => response.json())
 					.then(json => {
 						card_list = json;
 				}).catch(error => console.error('Error:', error));
 
-				await fetch('/resources/replacechars.txt')
+				await fetch(rootPath + '/resources/replacechars.txt')
 					.then(response => response.text())
 					.then(text => {
 						specialchars = text; 
 				}).catch(error => console.error('Error:', error));
 
 				card_list_arrayified = card_list.cards;
+
+				let all_tags = new Set();
+				card_list_arrayified.forEach(card => {
+					if (card.card_name) {
+						card.card_name = card.card_name.replace(/[\r\n]+/g, '').trim();
+					}
+					if (card.card_name2) {
+						card.card_name2 = card.card_name2.replace(/[\r\n]+/g, '').trim();
+					}
+					if (card.notes) {
+						const tagMatches = card.notes.matchAll(/!tag(?:<\w+>)?\s+([^\s\n\b]+)/g);
+						for (const match of tagMatches) {
+							all_tags.add(match[1].toLowerCase());
+						}
+					}
+				});
+
+				const searchInput = document.getElementById("search");
+				const tagDropdown = document.getElementById("tag-dropdown");
+
+				// Create a mirror element for position calculation
+				const mirror = document.createElement("div");
+				Object.assign(mirror.style, {
+					position: "absolute",
+					visibility: "hidden",
+					whiteSpace: "pre",
+					font: getComputedStyle(searchInput).font,
+					padding: "0", // No padding for pure text measurement
+					border: "none",
+					boxSizing: "content-box"
+				});
+				document.body.appendChild(mirror);
+
+				if (searchInput && tagDropdown) {
+					tagDropdown.style.width = "auto";
+					tagDropdown.style.minWidth = "75px";
+					tagDropdown.style.maxWidth = "300px";
+					tagDropdown.style.maxHeight = "200px";
+					tagDropdown.style.overflowY = "auto";
+
+					const updateDropdown = function() {
+						const value = searchInput.value;
+						const cursorPosition = searchInput.selectionStart;
+						
+						// Find the tag: prefix immediately preceding the cursor
+						const lastTagIndex = value.substring(0, cursorPosition).lastIndexOf("tag:");
+						
+						if (lastTagIndex !== -1) {
+							const queryStart = lastTagIndex + 4;
+							const query = value.substring(queryStart, cursorPosition);
+							
+							if (!query.includes(" ")) {
+								const filteredTags = Array.from(all_tags).filter(tag => tag.toLowerCase().startsWith(query.toLowerCase())).sort();
+								if (filteredTags.length > 0) {
+									tagDropdown.innerHTML = "";
+									filteredTags.forEach(tag => {
+										const div = document.createElement("div");
+										div.innerText = tag;
+										div.style.padding = "5px 10px";
+										div.style.cursor = "pointer";
+										div.style.whiteSpace = "nowrap";
+										div.onmouseover = () => div.style.background = "#f0f0f0";
+										div.onmouseout = () => div.style.background = "white";
+										div.onclick = () => {
+											const newValue = value.substring(0, queryStart) + tag + " " + value.substring(cursorPosition);
+											searchInput.value = newValue;
+											tagDropdown.style.display = "none";
+											searchInput.focus();
+											const newCursorPos = queryStart + tag.length + 1;
+											searchInput.setSelectionRange(newCursorPos, newCursorPos);
+										};
+										tagDropdown.appendChild(div);
+									});
+
+									// Calculate position
+									mirror.textContent = value.substring(0, lastTagIndex + 4);
+									const textWidth = mirror.getBoundingClientRect().width;
+									const inputPaddingLeft = parseFloat(getComputedStyle(searchInput).paddingLeft) || 0;
+									
+									tagDropdown.style.left = Math.min(textWidth + inputPaddingLeft, searchInput.offsetWidth - tagDropdown.offsetWidth) + "px";
+									tagDropdown.style.display = "block";
+									return;
+								}
+							}
+						}
+						tagDropdown.style.display = "none";
+					};
+
+					searchInput.addEventListener("input", updateDropdown);
+					searchInput.addEventListener("click", updateDropdown);
+					searchInput.addEventListener("keyup", updateDropdown);
+
+					document.addEventListener("click", function(e) {
+						if (e.target !== searchInput && e.target !== tagDropdown) {
+							tagDropdown.style.display = "none";
+						}
+					});
+				}
 
 		preloadImgs = document.getElementsByClassName('preload-hidden');
 
@@ -635,13 +772,16 @@
 			const flag = img.getAttribute('data-flag');
 
 			if (flag === '@N') {
-				img.src = '/img/card_back.png';
+				img.src = rootPath + '/img/card_back.png';
 				img.removeAttribute("onclick");
 				img.style.cursor = 'default';
 			}
 			else
 			{
-				img.src = img.alt;
+				img.src = rootPath + '/' + img.alt;
+				if (img.dataset.alt_src) {
+					img.dataset.alt_src = rootPath + '/' + img.dataset.alt_src;
+				}
 
 				if (flag === '@E') {
 					img.removeAttribute("onclick");
@@ -795,16 +935,16 @@
 	});
 
 	function search() {
-		const url = new URL('search', window.location.origin);
+		const url = new URL(rootPath + '/search', window.location.href.split('?')[0].split('/').slice(0, -1).join('/') + '/');
 		url.searchParams.append('search', document.getElementById("search").value);
-		window.location.href = url;
+		window.location.href = url.pathname + url.search;
 	}
 
 		function randomCard() {
 				let i = Math.floor(Math.random() * (card_list_arrayified.length + 1));
 				let random_card = card_list_arrayified[i];
 
-				const url = new URL('card', window.location.origin);
+				const url = new URL(rootPath + '/card', window.location.href.split('?')[0].split('/').slice(0, -1).join('/') + '/');
 				const params = {
 					set: random_card.set,
 					num: random_card.number,
@@ -814,7 +954,7 @@
 					url.searchParams.append(key, params[key]);
 				}
 
-				window.location.href = url;
+				window.location.href = url.pathname + url.search;
 			}
 	</script>
 </body>
