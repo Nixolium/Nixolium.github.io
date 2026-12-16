@@ -1,0 +1,956 @@
+﻿[CustomCards]
+	[
+		{
+			"name": "Jeska, End of an Era",
+			"rarity": "mythic",
+			"mana_cost": "{4}{R}{R}",
+			"type": "Legendary Planeswalker — Jeska",
+			"collector_number": "22",
+			"image_uris": {
+				"en": "https://nixolium.github.io/sets/MND-files/img/0.png"
+			}
+		},
+		{
+			"name": "Karn, Horizon Architect",
+			"rarity": "mythic",
+			"mana_cost": "{4}",
+			"type": "Legendary Planeswalker — Karn",
+			"collector_number": "1",
+			"image_uris": {
+				"en": "https://nixolium.github.io/sets/MND-files/img/1.png"
+			}
+		},
+		{
+			"name": "Freyalise, Sylvan Protector",
+			"rarity": "mythic",
+			"mana_cost": "{1}{G}{G}",
+			"type": "Legendary Planeswalker — Freyalise",
+			"collector_number": "27",
+			"image_uris": {
+				"en": "https://nixolium.github.io/sets/MND-files/img/2.png"
+			}
+		},
+		{
+			"name": "Windgrace, Keeper of Urborg",
+			"rarity": "rare",
+			"mana_cost": "{2}{R}{G}",
+			"type": "Legendary Planeswalker — Windgrace",
+			"collector_number": "46",
+			"image_uris": {
+				"en": "https://nixolium.github.io/sets/MND-files/img/3.png"
+			}
+		},
+		{
+			"name": "Leshrac Nightwalker",
+			"rarity": "rare",
+			"mana_cost": "{B}{B}{B}",
+			"type": "Legendary Planeswalker — Leshrac",
+			"collector_number": "17",
+			"image_uris": {
+				"en": "https://nixolium.github.io/sets/MND-files/img/4.png"
+			}
+		},
+		{
+			"name": "Nicol Bolas, the Malevolent",
+			"rarity": "mythic",
+			"mana_cost": "{5}{U}{B}{R}",
+			"type": "Legendary Planeswalker — Bolas",
+			"collector_number": "38",
+			"image_uris": {
+				"en": "https://nixolium.github.io/sets/MND-files/img/5.png"
+			}
+		},
+		{
+			"name": "Venser, Planeswalker",
+			"rarity": "mythic",
+			"mana_cost": "{5}{W}{U}",
+			"type": "Legendary Planeswalker — Venser",
+			"collector_number": "44",
+			"image_uris": {
+				"en": "https://nixolium.github.io/sets/MND-files/img/6.png"
+			}
+		},
+		{
+			"name": "Myojin of Night's Reach",
+			"rarity": "rare",
+			"mana_cost": "{5}{B}{B}{B}",
+			"type": "Legendary Creature — Spirit",
+			"collector_number": "18",
+			"image_uris": {
+				"en": "https://nixolium.github.io/sets/MND-files/img/7.png"
+			}
+		},
+		{
+			"name": "Mask of Night's Reach",
+			"rarity": "rare",
+			"mana_cost": "{4}",
+			"type": "Legendary Artifact",
+			"collector_number": "48",
+			"image_uris": {
+				"en": "https://nixolium.github.io/sets/MND-files/img/8.png"
+			}
+		},
+		{
+			"name": "Kakuriyo Spirit Realm",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Land",
+			"collector_number": "57",
+			"image_uris": {
+				"en": "https://nixolium.github.io/sets/MND-files/img/9.png"
+			}
+		},
+		{
+			"name": "Shiv, Furnace of Creation",
+			"rarity": "mythic",
+			"mana_cost": "",
+			"type": "Legendary Land",
+			"collector_number": "64",
+			"image_uris": {
+				"en": "https://nixolium.github.io/sets/MND-files/img/10.png"
+			}
+		},
+		{
+			"name": "Zhalfir, the Lost World",
+			"rarity": "rare",
+			"mana_cost": "",
+			"type": "Legendary Land",
+			"collector_number": "71",
+			"image_uris": {
+				"en": "https://nixolium.github.io/sets/MND-files/img/11.png"
+			}
+		},
+		{
+			"name": "Alterverse Phyrexia",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Land",
+			"collector_number": "52",
+			"image_uris": {
+				"en": "https://nixolium.github.io/sets/MND-files/img/12.png"
+			}
+		},
+		{
+			"name": "Primordial Dead Zone",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Land",
+			"collector_number": "62",
+			"image_uris": {
+				"en": "https://nixolium.github.io/sets/MND-files/img/13.png"
+			}
+		},
+		{
+			"name": "Inkwell Sliver",
+			"rarity": "common",
+			"mana_cost": "{3}{G}",
+			"type": "Creature — Sliver",
+			"collector_number": "29",
+			"image_uris": {
+				"en": "https://nixolium.github.io/sets/MND-files/img/14.png"
+			}
+		},
+		{
+			"name": "Galerider Sliver",
+			"rarity": "common",
+			"mana_cost": "{U}",
+			"type": "Creature — Sliver",
+			"collector_number": "9",
+			"image_uris": {
+				"en": "https://nixolium.github.io/sets/MND-files/img/15.png"
+			}
+		},
+		{
+			"name": "Fleshbane Sliver",
+			"rarity": "common",
+			"mana_cost": "{2}{B}",
+			"type": "Creature — Sliver",
+			"collector_number": "15",
+			"image_uris": {
+				"en": "https://nixolium.github.io/sets/MND-files/img/16.png"
+			}
+		},
+		{
+			"name": "Sentinel Sliver",
+			"rarity": "common",
+			"mana_cost": "{1}{W}",
+			"type": "Creature — Sliver",
+			"collector_number": "5",
+			"image_uris": {
+				"en": "https://nixolium.github.io/sets/MND-files/img/17.png"
+			}
+		},
+		{
+			"name": "Striking Sliver",
+			"rarity": "uncommon",
+			"mana_cost": "{R}",
+			"type": "Creature — Sliver",
+			"collector_number": "25",
+			"image_uris": {
+				"en": "https://nixolium.github.io/sets/MND-files/img/18.png"
+			}
+		},
+		{
+			"name": "Herald of the Aurora",
+			"rarity": "rare",
+			"mana_cost": "{2}{G}",
+			"type": "Creature — Shapeshifter",
+			"collector_number": "28",
+			"image_uris": {
+				"en": "https://nixolium.github.io/sets/MND-files/img/19.png"
+			}
+		},
+		{
+			"name": "Rustblaze Sliver",
+			"rarity": "uncommon",
+			"mana_cost": "{R}{W}",
+			"type": "Creature — Sliver",
+			"collector_number": "41",
+			"image_uris": {
+				"en": "https://nixolium.github.io/sets/MND-files/img/20.png"
+			}
+		},
+		{
+			"name": "Spine Sliver",
+			"rarity": "uncommon",
+			"mana_cost": "{3}{W}",
+			"type": "Creature — Sliver",
+			"collector_number": "7",
+			"image_uris": {
+				"en": "https://nixolium.github.io/sets/MND-files/img/21.png"
+			}
+		},
+		{
+			"name": "Dunebreak Sliver",
+			"rarity": "common",
+			"mana_cost": "{1}{R}",
+			"type": "Creature — Sliver",
+			"collector_number": "21",
+			"image_uris": {
+				"en": "https://nixolium.github.io/sets/MND-files/img/22.png"
+			}
+		},
+		{
+			"name": "Radiant's Empty Cathedral",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Land",
+			"collector_number": "63",
+			"image_uris": {
+				"en": "https://nixolium.github.io/sets/MND-files/img/23.png"
+			}
+		},
+		{
+			"name": "Mirran Solar Crucible",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Land",
+			"collector_number": "61",
+			"image_uris": {
+				"en": "https://nixolium.github.io/sets/MND-files/img/24.png"
+			}
+		},
+		{
+			"name": "Agyrem Soul Shrine",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Land",
+			"collector_number": "51",
+			"image_uris": {
+				"en": "https://nixolium.github.io/sets/MND-files/img/25.png"
+			}
+		},
+		{
+			"name": "Skyshroud Sanctuary",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Land",
+			"collector_number": "66",
+			"image_uris": {
+				"en": "https://nixolium.github.io/sets/MND-files/img/26.png"
+			}
+		},
+		{
+			"name": "Madaran Battlescars",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Land",
+			"collector_number": "60",
+			"image_uris": {
+				"en": "https://nixolium.github.io/sets/MND-files/img/27.png"
+			}
+		},
+		{
+			"name": "A Spot of Pleasantness",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Land",
+			"collector_number": "67",
+			"image_uris": {
+				"en": "https://nixolium.github.io/sets/MND-files/img/28.png"
+			}
+		},
+		{
+			"name": "Lady Mari, Isolationist",
+			"rarity": "rare",
+			"mana_cost": "{1}{W}",
+			"type": "Legendary Planeswalker — Mari",
+			"collector_number": "4",
+			"image_uris": {
+				"en": "https://nixolium.github.io/sets/MND-files/img/29.png"
+			}
+		},
+		{
+			"name": "Wandering Spirits",
+			"rarity": "uncommon",
+			"mana_cost": "{U}{B}",
+			"type": "Sorcery",
+			"collector_number": "45",
+			"image_uris": {
+				"en": "https://nixolium.github.io/sets/MND-files/img/30.png"
+			}
+		},
+		{
+			"name": "Shiroyuki of Xerex",
+			"rarity": "rare",
+			"mana_cost": "{1}{G}{U}",
+			"type": "Legendary Creature — Human Wizard",
+			"collector_number": "42",
+			"image_uris": {
+				"en": "https://nixolium.github.io/sets/MND-files/img/31.png"
+			}
+		},
+		{
+			"name": "Rift Adept",
+			"rarity": "uncommon",
+			"mana_cost": "{1}{U}{B}",
+			"type": "Creature — Elf Wizard",
+			"collector_number": "40",
+			"image_uris": {
+				"en": "https://nixolium.github.io/sets/MND-files/img/32.png"
+			}
+		},
+		{
+			"name": "Radha, Unbroken",
+			"rarity": "rare",
+			"mana_cost": "{1}{R}{G}",
+			"type": "Creature — Elf Warrior",
+			"collector_number": "39",
+			"image_uris": {
+				"en": "https://nixolium.github.io/sets/MND-files/img/33.png"
+			}
+		},
+		{
+			"name": "The Great Mending",
+			"rarity": "mythic",
+			"mana_cost": "{X}{R}{G}",
+			"type": "Legendary Sorcery",
+			"collector_number": "36",
+			"image_uris": {
+				"en": "https://nixolium.github.io/sets/MND-files/img/34.png"
+			}
+		},
+		{
+			"name": "Hui, Last of the Edemi",
+			"rarity": "rare",
+			"mana_cost": "{2}{W}",
+			"type": "Legendary Creature — Human Warrior",
+			"collector_number": "2",
+			"image_uris": {
+				"en": "https://nixolium.github.io/sets/MND-files/img/35.png"
+			}
+		},
+		{
+			"name": "Artificer Guy (will rename)",
+			"rarity": "common",
+			"mana_cost": "{1}{U}",
+			"type": "Creature — Human Artificer",
+			"collector_number": "8",
+			"image_uris": {
+				"en": "https://nixolium.github.io/sets/MND-files/img/36.png"
+			}
+		},
+		{
+			"name": "Sylvangoyf",
+			"rarity": "rare",
+			"mana_cost": "{2}{G}",
+			"type": "Creature — Lhurgoyf",
+			"collector_number": "34",
+			"image_uris": {
+				"en": "https://nixolium.github.io/sets/MND-files/img/37.png"
+			}
+		},
+		{
+			"name": "Nethermire Damnation",
+			"rarity": "rare",
+			"mana_cost": "{B}",
+			"type": "Enchantment",
+			"collector_number": "19",
+			"image_uris": {
+				"en": "https://nixolium.github.io/sets/MND-files/img/38.png"
+			}
+		},
+		{
+			"name": "Karplusian Burgeoning",
+			"rarity": "rare",
+			"mana_cost": "{G}",
+			"type": "Enchantment",
+			"collector_number": "30",
+			"image_uris": {
+				"en": "https://nixolium.github.io/sets/MND-files/img/39.png"
+			}
+		},
+		{
+			"name": "Madaran Wish",
+			"rarity": "rare",
+			"mana_cost": "{R}",
+			"type": "Enchantment",
+			"collector_number": "23",
+			"image_uris": {
+				"en": "https://nixolium.github.io/sets/MND-files/img/40.png"
+			}
+		},
+		{
+			"name": "Zhalfirin Recall",
+			"rarity": "rare",
+			"mana_cost": "{U}",
+			"type": "Enchantment",
+			"collector_number": "13",
+			"image_uris": {
+				"en": "https://nixolium.github.io/sets/MND-files/img/41.png"
+			}
+		},
+		{
+			"name": "Shivan Wrath",
+			"rarity": "common",
+			"mana_cost": "{3}{R}",
+			"type": "Sorcery",
+			"collector_number": "24",
+			"image_uris": {
+				"en": "https://nixolium.github.io/sets/MND-files/img/42.png"
+			}
+		},
+		{
+			"name": "Serran Prayer",
+			"rarity": "rare",
+			"mana_cost": "{W}",
+			"type": "Enchantment",
+			"collector_number": "6",
+			"image_uris": {
+				"en": "https://nixolium.github.io/sets/MND-files/img/43.png"
+			}
+		},
+		{
+			"name": "Infernal Rebirth",
+			"rarity": "common",
+			"mana_cost": "{3}{B}",
+			"type": "Instant",
+			"collector_number": "16",
+			"image_uris": {
+				"en": "https://nixolium.github.io/sets/MND-files/img/44.png"
+			}
+		},
+		{
+			"name": "Rootwater Elk",
+			"rarity": "common",
+			"mana_cost": "{4}{G}{G}",
+			"type": "Creature — Beast",
+			"collector_number": "33",
+			"image_uris": {
+				"en": "https://nixolium.github.io/sets/MND-files/img/45.png"
+			}
+		},
+		{
+			"name": "Everdark Goldmeadow",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Land",
+			"collector_number": "56",
+			"image_uris": {
+				"en": "https://nixolium.github.io/sets/MND-files/img/46.png"
+			}
+		},
+		{
+			"name": "Phyrexian Sanctifier",
+			"rarity": "common",
+			"mana_cost": "{2}{B}",
+			"type": "Artifact Creature — Phyrexian Cleric",
+			"collector_number": "20",
+			"image_uris": {
+				"en": "https://nixolium.github.io/sets/MND-files/img/47.png"
+			}
+		},
+		{
+			"name": "Altar Rites",
+			"rarity": "common",
+			"mana_cost": "{B}",
+			"type": "Instant",
+			"collector_number": "14",
+			"image_uris": {
+				"en": "https://nixolium.github.io/sets/MND-files/img/48.png"
+			}
+		},
+		{
+			"name": "Rampant Growth",
+			"rarity": "common",
+			"mana_cost": "{1}{G}",
+			"type": "Sorcery",
+			"collector_number": "32",
+			"image_uris": {
+				"en": "https://nixolium.github.io/sets/MND-files/img/49.png"
+			}
+		},
+		{
+			"name": "Argothian Harbinger",
+			"rarity": "rare",
+			"mana_cost": "{3}{G}{G}",
+			"type": "Creature — Elemental Avatar",
+			"collector_number": "26",
+			"image_uris": {
+				"en": "https://nixolium.github.io/sets/MND-files/img/50.png"
+			}
+		},
+		{
+			"name": "Teferi, Reality Mender",
+			"rarity": "mythic",
+			"mana_cost": "{3}{U}{U}",
+			"type": "Legendary Planeswalker — Teferi",
+			"collector_number": "12",
+			"image_uris": {
+				"en": "https://nixolium.github.io/sets/MND-files/img/51.png"
+			}
+		},
+		{
+			"name": "Phyrexian Replicator",
+			"rarity": "mythic",
+			"mana_cost": "{U}{U}{U}{U}",
+			"type": "Creature — Phyrexian Horror",
+			"collector_number": "10",
+			"image_uris": {
+				"en": "https://nixolium.github.io/sets/MND-files/img/52.png"
+			}
+		},
+		{
+			"name": "Planar Phasing",
+			"rarity": "rare",
+			"mana_cost": "{2}{U}{U}",
+			"type": "Sorcery",
+			"collector_number": "11",
+			"image_uris": {
+				"en": "https://nixolium.github.io/sets/MND-files/img/53.png"
+			}
+		},
+		{
+			"name": "Jhoira, Shivan Navigator",
+			"rarity": "rare",
+			"mana_cost": "{1}{U}{R}",
+			"type": "Legendary Creature — Human Artificer",
+			"collector_number": "37",
+			"image_uris": {
+				"en": "https://nixolium.github.io/sets/MND-files/img/54.png"
+			}
+		},
+		{
+			"name": "Jodah, Arcane Benefactor",
+			"rarity": "rare",
+			"mana_cost": "{3}{W}",
+			"type": "Legendary Creature — Human Wizard",
+			"collector_number": "3",
+			"image_uris": {
+				"en": "https://nixolium.github.io/sets/MND-files/img/55.png"
+			}
+		},
+		{
+			"name": "Rampant Growth",
+			"rarity": "common",
+			"mana_cost": "{1}{G}",
+			"type": "Sorcery",
+			"collector_number": "31",
+			"image_uris": {
+				"en": "https://nixolium.github.io/sets/MND-files/img/56.png"
+			}
+		},
+		{
+			"name": "Urborg Ascendant",
+			"rarity": "uncommon",
+			"mana_cost": "{2}{W}{B}",
+			"type": "Creature — Zombie Wizard",
+			"collector_number": "43",
+			"image_uris": {
+				"en": "https://nixolium.github.io/sets/MND-files/img/57.png"
+			}
+		},
+		{
+			"name": "White Lotus",
+			"rarity": "mythic",
+			"mana_cost": "{3}",
+			"type": "Artifact",
+			"collector_number": "49",
+			"image_uris": {
+				"en": "https://nixolium.github.io/sets/MND-files/img/58.png"
+			}
+		},
+		{
+			"name": "Ivory Tower",
+			"rarity": "uncommon",
+			"mana_cost": "{1}",
+			"type": "Artifact",
+			"collector_number": "47",
+			"image_uris": {
+				"en": "https://nixolium.github.io/sets/MND-files/img/59.png"
+			}
+		},
+		{
+			"name": "Ancient Thallid",
+			"rarity": "uncommon",
+			"mana_cost": "{1}{B}{G}",
+			"type": "Creature — Fungus",
+			"collector_number": "35",
+			"image_uris": {
+				"en": "https://nixolium.github.io/sets/MND-files/img/60.png"
+			}
+		},
+		{
+			"name": "Adarkar Wastes",
+			"rarity": "uncommon",
+			"mana_cost": "",
+			"type": "Land",
+			"collector_number": "50",
+			"image_uris": {
+				"en": "https://nixolium.github.io/sets/MND-files/img/61.png"
+			}
+		},
+		{
+			"name": "Brushland",
+			"rarity": "uncommon",
+			"mana_cost": "",
+			"type": "Land",
+			"collector_number": "54",
+			"image_uris": {
+				"en": "https://nixolium.github.io/sets/MND-files/img/62.png"
+			}
+		},
+		{
+			"name": "Sulfurous Springs",
+			"rarity": "uncommon",
+			"mana_cost": "",
+			"type": "Land",
+			"collector_number": "68",
+			"image_uris": {
+				"en": "https://nixolium.github.io/sets/MND-files/img/63.png"
+			}
+		},
+		{
+			"name": "Karplusan Forest",
+			"rarity": "uncommon",
+			"mana_cost": "",
+			"type": "Land",
+			"collector_number": "58",
+			"image_uris": {
+				"en": "https://nixolium.github.io/sets/MND-files/img/64.png"
+			}
+		},
+		{
+			"name": "Underground River",
+			"rarity": "uncommon",
+			"mana_cost": "",
+			"type": "Land",
+			"collector_number": "69",
+			"image_uris": {
+				"en": "https://nixolium.github.io/sets/MND-files/img/65.png"
+			}
+		},
+		{
+			"name": "Caves of Koilos",
+			"rarity": "uncommon",
+			"mana_cost": "",
+			"type": "Land",
+			"collector_number": "55",
+			"image_uris": {
+				"en": "https://nixolium.github.io/sets/MND-files/img/66.png"
+			}
+		},
+		{
+			"name": "Yavimaya Coast",
+			"rarity": "uncommon",
+			"mana_cost": "",
+			"type": "Land",
+			"collector_number": "70",
+			"image_uris": {
+				"en": "https://nixolium.github.io/sets/MND-files/img/67.png"
+			}
+		},
+		{
+			"name": "Battlefield Forge",
+			"rarity": "uncommon",
+			"mana_cost": "",
+			"type": "Land",
+			"collector_number": "53",
+			"image_uris": {
+				"en": "https://nixolium.github.io/sets/MND-files/img/68.png"
+			}
+		},
+		{
+			"name": "Llanowar Wastes",
+			"rarity": "uncommon",
+			"mana_cost": "",
+			"type": "Land",
+			"collector_number": "59",
+			"image_uris": {
+				"en": "https://nixolium.github.io/sets/MND-files/img/69.png"
+			}
+		},
+		{
+			"name": "Shivan Reef",
+			"rarity": "uncommon",
+			"mana_cost": "",
+			"type": "Land",
+			"collector_number": "65",
+			"image_uris": {
+				"en": "https://nixolium.github.io/sets/MND-files/img/70.png"
+			}
+		}
+	]
+
+[rare(1)]
+	1 Jeska, End of an Era
+	1 Karn, Horizon Architect
+	1 Freyalise, Sylvan Protector
+	2 Windgrace, Keeper of Urborg
+	2 Leshrac Nightwalker
+	1 Nicol Bolas, the Malevolent
+	1 Venser, Planeswalker
+	2 Myojin of Night's Reach
+	2 Mask of Night's Reach
+	1 Shiv, Furnace of Creation
+	2 Zhalfir, the Lost World
+	2 Herald of the Aurora
+	2 Lady Mari, Isolationist
+	2 Shiroyuki of Xerex
+	2 Radha, Unbroken
+	1 The Great Mending
+	2 Hui, Last of the Edemi
+	2 Sylvangoyf
+	2 Nethermire Damnation
+	2 Karplusian Burgeoning
+	2 Madaran Wish
+	2 Zhalfirin Recall
+	2 Serran Prayer
+	2 Argothian Harbinger
+	1 Teferi, Reality Mender
+	1 Phyrexian Replicator
+	2 Planar Phasing
+	2 Jhoira, Shivan Navigator
+	2 Jodah, Arcane Benefactor
+	1 White Lotus
+[uncommon(3)]
+	4 Striking Sliver
+	4 Rustblaze Sliver
+	4 Spine Sliver
+	4 Wandering Spirits
+	4 Rift Adept
+	4 Urborg Ascendant
+	4 Ivory Tower
+	4 Ancient Thallid
+	4 Adarkar Wastes
+	4 Brushland
+	4 Sulfurous Springs
+	4 Karplusan Forest
+	4 Underground River
+	4 Caves of Koilos
+	4 Yavimaya Coast
+	4 Battlefield Forge
+	4 Llanowar Wastes
+	4 Shivan Reef
+[common(6)]
+	8 Kakuriyo Spirit Realm
+	8 Alterverse Phyrexia
+	8 Primordial Dead Zone
+	8 Inkwell Sliver
+	8 Galerider Sliver
+	8 Fleshbane Sliver
+	8 Sentinel Sliver
+	8 Dunebreak Sliver
+	8 Radiant's Empty Cathedral
+	8 Mirran Solar Crucible
+	8 Agyrem Soul Shrine
+	8 Skyshroud Sanctuary
+	8 Madaran Battlescars
+	8 A Spot of Pleasantness
+	8 Artificer Guy (will rename)
+	8 Shivan Wrath
+	8 Infernal Rebirth
+	8 Rootwater Elk
+	8 Everdark Goldmeadow
+	8 Phyrexian Sanctifier
+	8 Altar Rites
+	8 Rampant Growth
+	8 Rampant Growth
+[common | masterpiece(1)]
+	8 Kakuriyo Spirit Realm
+	8 Alterverse Phyrexia
+	8 Primordial Dead Zone
+	8 Inkwell Sliver
+	8 Galerider Sliver
+	8 Fleshbane Sliver
+	8 Sentinel Sliver
+	8 Dunebreak Sliver
+	8 Radiant's Empty Cathedral
+	8 Mirran Solar Crucible
+	8 Agyrem Soul Shrine
+	8 Skyshroud Sanctuary
+	8 Madaran Battlescars
+	8 A Spot of Pleasantness
+	8 Artificer Guy (will rename)
+	8 Shivan Wrath
+	8 Infernal Rebirth
+	8 Rootwater Elk
+	8 Everdark Goldmeadow
+	8 Phyrexian Sanctifier
+	8 Altar Rites
+	8 Rampant Growth
+	8 Rampant Growth
+[foil(1)]
+	1 Jeska, End of an Era
+	1 Karn, Horizon Architect
+	1 Freyalise, Sylvan Protector
+	2 Windgrace, Keeper of Urborg
+	2 Leshrac Nightwalker
+	1 Nicol Bolas, the Malevolent
+	1 Venser, Planeswalker
+	2 Myojin of Night's Reach
+	2 Mask of Night's Reach
+	12 Kakuriyo Spirit Realm
+	1 Shiv, Furnace of Creation
+	2 Zhalfir, the Lost World
+	12 Alterverse Phyrexia
+	12 Primordial Dead Zone
+	12 Inkwell Sliver
+	12 Galerider Sliver
+	12 Fleshbane Sliver
+	12 Sentinel Sliver
+	6 Striking Sliver
+	2 Herald of the Aurora
+	6 Rustblaze Sliver
+	6 Spine Sliver
+	12 Dunebreak Sliver
+	12 Radiant's Empty Cathedral
+	12 Mirran Solar Crucible
+	12 Agyrem Soul Shrine
+	12 Skyshroud Sanctuary
+	12 Madaran Battlescars
+	12 A Spot of Pleasantness
+	2 Lady Mari, Isolationist
+	6 Wandering Spirits
+	2 Shiroyuki of Xerex
+	6 Rift Adept
+	2 Radha, Unbroken
+	1 The Great Mending
+	2 Hui, Last of the Edemi
+	12 Artificer Guy (will rename)
+	2 Sylvangoyf
+	2 Nethermire Damnation
+	2 Karplusian Burgeoning
+	2 Madaran Wish
+	2 Zhalfirin Recall
+	12 Shivan Wrath
+	2 Serran Prayer
+	12 Infernal Rebirth
+	12 Rootwater Elk
+	12 Everdark Goldmeadow
+	12 Phyrexian Sanctifier
+	12 Altar Rites
+	12 Rampant Growth
+	2 Argothian Harbinger
+	1 Teferi, Reality Mender
+	1 Phyrexian Replicator
+	2 Planar Phasing
+	2 Jhoira, Shivan Navigator
+	2 Jodah, Arcane Benefactor
+	12 Rampant Growth
+	6 Urborg Ascendant
+	1 White Lotus
+	6 Ivory Tower
+	6 Ancient Thallid
+	6 Adarkar Wastes
+	6 Brushland
+	6 Sulfurous Springs
+	6 Karplusan Forest
+	6 Underground River
+	6 Caves of Koilos
+	6 Yavimaya Coast
+	6 Battlefield Forge
+	6 Llanowar Wastes
+	6 Shivan Reef
+[wildcard(1)]
+	4 Jeska, End of an Era
+	4 Karn, Horizon Architect
+	4 Freyalise, Sylvan Protector
+	7 Windgrace, Keeper of Urborg
+	7 Leshrac Nightwalker
+	4 Nicol Bolas, the Malevolent
+	4 Venser, Planeswalker
+	7 Myojin of Night's Reach
+	7 Mask of Night's Reach
+	6 Kakuriyo Spirit Realm
+	4 Shiv, Furnace of Creation
+	7 Zhalfir, the Lost World
+	6 Alterverse Phyrexia
+	6 Primordial Dead Zone
+	6 Inkwell Sliver
+	6 Galerider Sliver
+	6 Fleshbane Sliver
+	6 Sentinel Sliver
+	15 Striking Sliver
+	7 Herald of the Aurora
+	15 Rustblaze Sliver
+	15 Spine Sliver
+	6 Dunebreak Sliver
+	6 Radiant's Empty Cathedral
+	6 Mirran Solar Crucible
+	6 Agyrem Soul Shrine
+	6 Skyshroud Sanctuary
+	6 Madaran Battlescars
+	6 A Spot of Pleasantness
+	7 Lady Mari, Isolationist
+	15 Wandering Spirits
+	7 Shiroyuki of Xerex
+	15 Rift Adept
+	7 Radha, Unbroken
+	4 The Great Mending
+	7 Hui, Last of the Edemi
+	6 Artificer Guy (will rename)
+	7 Sylvangoyf
+	7 Nethermire Damnation
+	7 Karplusian Burgeoning
+	7 Madaran Wish
+	7 Zhalfirin Recall
+	6 Shivan Wrath
+	7 Serran Prayer
+	6 Infernal Rebirth
+	6 Rootwater Elk
+	6 Everdark Goldmeadow
+	6 Phyrexian Sanctifier
+	6 Altar Rites
+	6 Rampant Growth
+	7 Argothian Harbinger
+	4 Teferi, Reality Mender
+	4 Phyrexian Replicator
+	7 Planar Phasing
+	7 Jhoira, Shivan Navigator
+	7 Jodah, Arcane Benefactor
+	6 Rampant Growth
+	15 Urborg Ascendant
+	4 White Lotus
+	15 Ivory Tower
+	15 Ancient Thallid
+	15 Adarkar Wastes
+	15 Brushland
+	15 Sulfurous Springs
+	15 Karplusan Forest
+	15 Underground River
+	15 Caves of Koilos
+	15 Yavimaya Coast
+	15 Battlefield Forge
+	15 Llanowar Wastes
+	15 Shivan Reef

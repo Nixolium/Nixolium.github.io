@@ -1,4 +1,24 @@
-﻿VERSION 29 CHANGELOG
+﻿VERSION 30 CHANGELOG
+====================
+
+Thoughts_Conjured added.
+Repose_Conjured added.
+Fight_Conjured added.
+Empower_Conjured added.
+Lightning Bolt_Conjured added.
+Demonic Tutor_Conjured added.
+Mox Sapphire_Conjured added.
+
+Thoughts removed.
+Repose removed.
+Fight removed.
+Empower removed.
+Lightning Bolt removed.
+Demonic Tutor removed.
+Mox Sapphire removed.
+
+
+VERSION 29 CHANGELOG
 ====================
 
 

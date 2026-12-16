@@ -1448,16 +1448,16 @@
     },
     "a->gold",
     {
-        "card_name": "Navia, Lady of Amethyne",
-        "number": 0,
-        "shape": "planeswalker",
+        "card_name": "Enriss, City Director",
+        "number": 190,
+        "shape": "normal",
         "set": "DRM",
         "rotated": false,
-        "position": "290"
+        "position": "275"
     },
     {
         "card_name": "Vielle, Aekyan Antihero",
-        "number": 220,
+        "number": 221,
         "shape": "planeswalker",
         "set": "DRM",
         "rotated": false,
@@ -1488,16 +1488,16 @@
         "position": "130"
     },
     {
-        "card_name": "Enriss, City Director",
-        "number": 190,
-        "shape": "normal",
+        "card_name": "Navia, Lady of Amethyne",
+        "number": 203,
+        "shape": "planeswalker",
         "set": "DRM",
         "rotated": false,
-        "position": "275"
+        "position": "290"
     },
     {
         "card_name": "Vielle, the Talentless",
-        "number": 221,
+        "number": 222,
         "shape": "normal",
         "set": "DRM",
         "rotated": false,
@@ -1505,7 +1505,7 @@
     },
     {
         "card_name": "Nyreza, Conflicted Self",
-        "number": 204,
+        "number": 205,
         "shape": "normal",
         "set": "DRM",
         "rotated": false,
@@ -1521,7 +1521,7 @@
     },
     {
         "card_name": "Urban Reckoner",
-        "number": 219,
+        "number": 220,
         "shape": "normal",
         "set": "DRM",
         "rotated": false,
@@ -1529,7 +1529,7 @@
     },
     {
         "card_name": "Out of Reach",
-        "number": 205,
+        "number": 206,
         "shape": "normal",
         "set": "DRM",
         "rotated": false,
@@ -1545,7 +1545,7 @@
     },
     {
         "card_name": "Prancing Carnality",
-        "number": 207,
+        "number": 208,
         "shape": "normal",
         "set": "DRM",
         "rotated": false,
@@ -1569,7 +1569,7 @@
     },
     {
         "card_name": "Skyrise Saint",
-        "number": 216,
+        "number": 217,
         "shape": "normal",
         "set": "DRM",
         "rotated": false,
@@ -1577,7 +1577,7 @@
     },
     {
         "card_name": "Psionic Sentinel",
-        "number": 209,
+        "number": 210,
         "shape": "normal",
         "set": "DRM",
         "rotated": false,
@@ -1585,7 +1585,7 @@
     },
     {
         "card_name": "Scarlet's Apprentice",
-        "number": 213,
+        "number": 214,
         "shape": "normal",
         "set": "DRM",
         "rotated": false,
@@ -1593,7 +1593,7 @@
     },
     {
         "card_name": "Wailing Bull",
-        "number": 222,
+        "number": 223,
         "shape": "normal",
         "set": "DRM",
         "rotated": false,
@@ -1601,7 +1601,7 @@
     },
     {
         "card_name": "Sleeping Sword Saint",
-        "number": 217,
+        "number": 218,
         "shape": "normal",
         "set": "DRM",
         "rotated": false,
@@ -1609,7 +1609,7 @@
     },
     {
         "card_name": "Urban Ascendant",
-        "number": 232,
+        "number": 233,
         "shape": "normal",
         "set": "DRM",
         "rotated": false,
@@ -1617,7 +1617,7 @@
     },
     {
         "card_name": "Cursed Pianist",
-        "number": 226,
+        "number": 227,
         "shape": "normal",
         "set": "DRM",
         "rotated": false,
@@ -1625,7 +1625,7 @@
     },
     {
         "card_name": "Soulstore Boxes",
-        "number": 231,
+        "number": 232,
         "shape": "normal",
         "set": "DRM",
         "rotated": false,
@@ -1633,7 +1633,7 @@
     },
     {
         "card_name": "Worn Motorbike",
-        "number": 234,
+        "number": 235,
         "shape": "normal",
         "set": "DRM",
         "rotated": false,
@@ -1641,7 +1641,7 @@
     },
     {
         "card_name": "Crowned Advisor",
-        "number": 225,
+        "number": 226,
         "shape": "normal",
         "set": "DRM",
         "rotated": false,
@@ -1696,7 +1696,7 @@
     },
     {
         "card_name": "Shiroyuki, Eon Princess",
-        "number": 215,
+        "number": 216,
         "shape": "planeswalker",
         "set": "DRM",
         "rotated": false,
@@ -1712,7 +1712,7 @@
     },
     {
         "card_name": "Rend the Waking World",
-        "number": 210,
+        "number": 211,
         "shape": "normal",
         "set": "DRM",
         "rotated": false,
@@ -1720,7 +1720,7 @@
     },
     {
         "card_name": "Search the Ruins",
-        "number": 214,
+        "number": 215,
         "shape": "normal",
         "set": "DRM",
         "rotated": false,
@@ -1728,7 +1728,7 @@
     },
     {
         "card_name": "Nightbreaker",
-        "number": 203,
+        "number": 204,
         "shape": "normal",
         "set": "DRM",
         "rotated": false,
@@ -1736,7 +1736,7 @@
     },
     {
         "card_name": "Zenith Mage",
-        "number": 224,
+        "number": 225,
         "shape": "normal",
         "set": "DRM",
         "rotated": false,
@@ -1784,7 +1784,7 @@
     },
     {
         "card_name": "Saulvinia Favorite",
-        "number": 212,
+        "number": 213,
         "shape": "normal",
         "set": "DRM",
         "rotated": false,
@@ -1800,7 +1800,7 @@
     },
     {
         "card_name": "Stranger Things",
-        "number": 218,
+        "number": 219,
         "shape": "normal",
         "set": "DRM",
         "rotated": false,
@@ -1808,7 +1808,7 @@
     },
     {
         "card_name": "Prototype Chassis",
-        "number": 208,
+        "number": 209,
         "shape": "normal",
         "set": "DRM",
         "rotated": false,
@@ -1816,7 +1816,7 @@
     },
     {
         "card_name": "Paradise Shaper",
-        "number": 206,
+        "number": 207,
         "shape": "normal",
         "set": "DRM",
         "rotated": false,
@@ -1824,7 +1824,7 @@
     },
     {
         "card_name": "Retired Executioner",
-        "number": 230,
+        "number": 231,
         "shape": "normal",
         "set": "DRM",
         "rotated": false,
@@ -1832,7 +1832,7 @@
     },
     {
         "card_name": "Drama Extrodinaire",
-        "number": 227,
+        "number": 228,
         "shape": "normal",
         "set": "DRM",
         "rotated": false,
@@ -1840,7 +1840,7 @@
     },
     {
         "card_name": "One More Try",
-        "number": 229,
+        "number": 230,
         "shape": "normal",
         "set": "DRM",
         "rotated": false,
@@ -1848,7 +1848,7 @@
     },
     {
         "card_name": "Lunar Cruise",
-        "number": 228,
+        "number": 229,
         "shape": "normal",
         "set": "DRM",
         "rotated": false,
@@ -1856,7 +1856,7 @@
     },
     {
         "card_name": "Witch Companion",
-        "number": 233,
+        "number": 234,
         "shape": "normal",
         "set": "DRM",
         "rotated": false,
@@ -1887,7 +1887,7 @@
     },
     {
         "card_name": "Watch This Awesome Move",
-        "number": 223,
+        "number": 224,
         "shape": "normal",
         "set": "DRM",
         "rotated": false,
@@ -1930,7 +1930,7 @@
     },
     {
         "card_name": "The Witchsource Lyre",
-        "number": 245,
+        "number": 246,
         "shape": "normal",
         "set": "DRM",
         "rotated": false,
@@ -1938,7 +1938,7 @@
     },
     {
         "card_name": "Animated Anachronist",
-        "number": 235,
+        "number": 236,
         "shape": "normal",
         "set": "DRM",
         "rotated": false,
@@ -1946,7 +1946,7 @@
     },
     {
         "card_name": "Lantern of Memories",
-        "number": 239,
+        "number": 240,
         "shape": "normal",
         "set": "DRM",
         "rotated": false,
@@ -1954,7 +1954,7 @@
     },
     {
         "card_name": "Portal to Black Void",
-        "number": 244,
+        "number": 245,
         "shape": "normal",
         "set": "DRM",
         "rotated": false,
@@ -1962,7 +1962,7 @@
     },
     {
         "card_name": "Wretched Spine Sword",
-        "number": 246,
+        "number": 247,
         "shape": "normal",
         "set": "DRM",
         "rotated": false,
@@ -1970,7 +1970,7 @@
     },
     {
         "card_name": "Careening Car",
-        "number": 236,
+        "number": 237,
         "shape": "normal",
         "set": "DRM",
         "rotated": false,
@@ -1978,7 +1978,7 @@
     },
     {
         "card_name": "Dream",
-        "number": 238,
+        "number": 239,
         "shape": "normal",
         "set": "DRM",
         "rotated": false,
@@ -1986,7 +1986,7 @@
     },
     {
         "card_name": "Mascot Flag",
-        "number": 241,
+        "number": 242,
         "shape": "normal",
         "set": "DRM",
         "rotated": false,
@@ -1994,7 +1994,7 @@
     },
     {
         "card_name": "Myriad Mirror",
-        "number": 243,
+        "number": 244,
         "shape": "normal",
         "set": "DRM",
         "rotated": false,
@@ -2010,7 +2010,7 @@
     },
     {
         "card_name": "Demonic Conductor",
-        "number": 237,
+        "number": 238,
         "shape": "normal",
         "set": "DRM",
         "rotated": false,
@@ -2018,7 +2018,7 @@
     },
     {
         "card_name": "Mana Core",
-        "number": 240,
+        "number": 241,
         "shape": "normal",
         "set": "DRM",
         "rotated": false,
@@ -2026,7 +2026,7 @@
     },
     {
         "card_name": "Mechanical Seraph",
-        "number": 242,
+        "number": 243,
         "shape": "normal",
         "set": "DRM",
         "rotated": false,
@@ -2052,7 +2052,7 @@
     },
     {
         "card_name": "Reflective Reverie",
-        "number": 261,
+        "number": 262,
         "shape": "normal",
         "set": "DRM",
         "rotated": false,
@@ -2060,7 +2060,7 @@
     },
     {
         "card_name": "Lonely Reverie",
-        "number": 257,
+        "number": 258,
         "shape": "normal",
         "set": "DRM",
         "rotated": false,
@@ -2068,7 +2068,7 @@
     },
     {
         "card_name": "Clockwork Reverie",
-        "number": 250,
+        "number": 251,
         "shape": "normal",
         "set": "DRM",
         "rotated": false,
@@ -2076,7 +2076,7 @@
     },
     {
         "card_name": "Volcanic Reverie",
-        "number": 264,
+        "number": 265,
         "shape": "normal",
         "set": "DRM",
         "rotated": false,
@@ -2084,7 +2084,7 @@
     },
     {
         "card_name": "Wayward Reverie",
-        "number": 265,
+        "number": 266,
         "shape": "normal",
         "set": "DRM",
         "rotated": false,
@@ -2107,7 +2107,7 @@
     },
     {
         "card_name": "Consecrated Reverie",
-        "number": 251,
+        "number": 252,
         "shape": "normal",
         "set": "DRM",
         "rotated": false,
@@ -2115,7 +2115,7 @@
     },
     {
         "card_name": "Paradox Reverie",
-        "number": 259,
+        "number": 260,
         "shape": "normal",
         "set": "DRM",
         "rotated": false,
@@ -2123,7 +2123,7 @@
     },
     {
         "card_name": "Invasive Reverie",
-        "number": 255,
+        "number": 256,
         "shape": "normal",
         "set": "DRM",
         "rotated": false,
@@ -2131,7 +2131,7 @@
     },
     {
         "card_name": "Ancient Reverie",
-        "number": 248,
+        "number": 249,
         "shape": "normal",
         "set": "DRM",
         "rotated": false,
@@ -2139,7 +2139,7 @@
     },
     {
         "card_name": "Idyllic Reverie",
-        "number": 254,
+        "number": 255,
         "shape": "normal",
         "set": "DRM",
         "rotated": false,
@@ -2162,7 +2162,7 @@
     },
     {
         "card_name": "Anomalous Region",
-        "number": 249,
+        "number": 250,
         "shape": "normal",
         "set": "DRM",
         "rotated": false,
@@ -2170,7 +2170,7 @@
     },
     {
         "card_name": "Halcyon Road",
-        "number": 253,
+        "number": 254,
         "shape": "normal",
         "set": "DRM",
         "rotated": false,
@@ -2178,7 +2178,7 @@
     },
     {
         "card_name": "Ringing Sanctuary",
-        "number": 211,
+        "number": 212,
         "shape": "normal",
         "set": "DRM",
         "rotated": false,
@@ -2186,7 +2186,7 @@
     },
     {
         "card_name": "Accursed Cavern",
-        "number": 247,
+        "number": 248,
         "shape": "normal",
         "set": "DRM",
         "rotated": false,
@@ -2194,7 +2194,7 @@
     },
     {
         "card_name": "Upturned Landscape",
-        "number": 263,
+        "number": 264,
         "shape": "normal",
         "set": "DRM",
         "rotated": false,
@@ -2217,7 +2217,7 @@
     },
     {
         "card_name": "Island",
-        "number": 256,
+        "number": 257,
         "shape": "normal",
         "set": "DRM",
         "rotated": false,
@@ -2225,7 +2225,7 @@
     },
     {
         "card_name": "Mountain",
-        "number": 258,
+        "number": 259,
         "shape": "normal",
         "set": "DRM",
         "rotated": false,
@@ -2233,7 +2233,7 @@
     },
     {
         "card_name": "Swamp",
-        "number": 262,
+        "number": 263,
         "shape": "normal",
         "set": "DRM",
         "rotated": false,
@@ -2241,7 +2241,7 @@
     },
     {
         "card_name": "Plains",
-        "number": 260,
+        "number": 261,
         "shape": "normal",
         "set": "DRM",
         "rotated": false,
@@ -2249,7 +2249,7 @@
     },
     {
         "card_name": "Forest",
-        "number": 252,
+        "number": 253,
         "shape": "normal",
         "set": "DRM",
         "rotated": false,
@@ -2270,7 +2270,7 @@
     "a->promo",
     {
         "card_name": "Dreamer Gold Resonance_Promo",
-        "number": 279,
+        "number": 280,
         "shape": "normal",
         "set": "DRM",
         "rotated": false,
@@ -2278,7 +2278,7 @@
     },
     {
         "card_name": "Magical Ensemble_Promo",
-        "number": 280,
+        "number": 281,
         "shape": "normal",
         "set": "DRM",
         "rotated": false,
@@ -2436,15 +2436,15 @@
     "a->conjure",
     {
         "card_name": "Wastes_Conjured",
-        "number": 278,
+        "number": 279,
         "shape": "normal",
         "set": "DRM",
         "rotated": false,
         "position": "15"
     },
     {
-        "card_name": "Thoughts",
-        "number": 268,
+        "card_name": "Thoughts_Conjured",
+        "number": 269,
         "shape": "normal",
         "set": "DRM",
         "rotated": false,
@@ -2452,15 +2452,15 @@
     },
     {
         "card_name": "Swamp_Conjured",
-        "number": 277,
+        "number": 278,
         "shape": "normal",
         "set": "DRM",
         "rotated": false,
         "position": "42"
     },
     {
-        "card_name": "Repose",
-        "number": 267,
+        "card_name": "Repose_Conjured",
+        "number": 268,
         "shape": "normal",
         "set": "DRM",
         "rotated": false,
@@ -2468,7 +2468,7 @@
     },
     {
         "card_name": "Plains_Conjured",
-        "number": 276,
+        "number": 277,
         "shape": "normal",
         "set": "DRM",
         "rotated": false,
@@ -2476,7 +2476,7 @@
     },
     {
         "card_name": "Mountain_Conjured",
-        "number": 275,
+        "number": 276,
         "shape": "normal",
         "set": "DRM",
         "rotated": false,
@@ -2484,7 +2484,7 @@
     },
     {
         "card_name": "Island_Conjured",
-        "number": 274,
+        "number": 275,
         "shape": "normal",
         "set": "DRM",
         "rotated": false,
@@ -2492,47 +2492,47 @@
     },
     {
         "card_name": "Forest_Conjured",
-        "number": 273,
+        "number": 274,
         "shape": "normal",
         "set": "DRM",
         "rotated": false,
         "position": "180"
     },
     {
-        "card_name": "Fight",
-        "number": 271,
+        "card_name": "Fight_Conjured",
+        "number": 272,
         "shape": "normal",
         "set": "DRM",
         "rotated": false,
         "position": "182"
     },
     {
-        "card_name": "Empower",
-        "number": 266,
+        "card_name": "Empower_Conjured",
+        "number": 267,
         "shape": "normal",
         "set": "DRM",
         "rotated": false,
         "position": "191"
     },
     {
-        "card_name": "Lightning Bolt",
-        "number": 270,
+        "card_name": "Lightning Bolt_Conjured",
+        "number": 271,
         "shape": "normal",
         "set": "DRM",
         "rotated": false,
         "position": "266"
     },
     {
-        "card_name": "Demonic Tutor",
-        "number": 269,
+        "card_name": "Demonic Tutor_Conjured",
+        "number": 270,
         "shape": "normal",
         "set": "DRM",
         "rotated": false,
         "position": "282"
     },
     {
-        "card_name": "Mox Sapphire",
-        "number": 272,
+        "card_name": "Mox Sapphire_Conjured",
+        "number": 273,
         "shape": "normal",
         "set": "DRM",
         "rotated": false,
