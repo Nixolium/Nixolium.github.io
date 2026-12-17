@@ -5,7 +5,7 @@
 			"rarity": "mythic",
 			"mana_cost": "{4}{R}{R}",
 			"type": "Legendary Planeswalker — Jeska",
-			"collector_number": "22",
+			"collector_number": "25",
 			"image_uris": {
 				"en": "https://nixolium.github.io/sets/MND-files/img/0.png"
 			}
@@ -25,7 +25,7 @@
 			"rarity": "mythic",
 			"mana_cost": "{1}{G}{G}",
 			"type": "Legendary Planeswalker — Freyalise",
-			"collector_number": "27",
+			"collector_number": "32",
 			"image_uris": {
 				"en": "https://nixolium.github.io/sets/MND-files/img/2.png"
 			}
@@ -35,7 +35,7 @@
 			"rarity": "rare",
 			"mana_cost": "{2}{R}{G}",
 			"type": "Legendary Planeswalker — Windgrace",
-			"collector_number": "46",
+			"collector_number": "59",
 			"image_uris": {
 				"en": "https://nixolium.github.io/sets/MND-files/img/3.png"
 			}
@@ -45,7 +45,7 @@
 			"rarity": "rare",
 			"mana_cost": "{B}{B}{B}",
 			"type": "Legendary Planeswalker — Leshrac",
-			"collector_number": "17",
+			"collector_number": "19",
 			"image_uris": {
 				"en": "https://nixolium.github.io/sets/MND-files/img/4.png"
 			}
@@ -55,7 +55,7 @@
 			"rarity": "mythic",
 			"mana_cost": "{5}{U}{B}{R}",
 			"type": "Legendary Planeswalker — Bolas",
-			"collector_number": "38",
+			"collector_number": "45",
 			"image_uris": {
 				"en": "https://nixolium.github.io/sets/MND-files/img/5.png"
 			}
@@ -65,7 +65,7 @@
 			"rarity": "mythic",
 			"mana_cost": "{5}{W}{U}",
 			"type": "Legendary Planeswalker — Venser",
-			"collector_number": "44",
+			"collector_number": "56",
 			"image_uris": {
 				"en": "https://nixolium.github.io/sets/MND-files/img/6.png"
 			}
@@ -75,7 +75,7 @@
 			"rarity": "rare",
 			"mana_cost": "{5}{B}{B}{B}",
 			"type": "Legendary Creature — Spirit",
-			"collector_number": "18",
+			"collector_number": "20",
 			"image_uris": {
 				"en": "https://nixolium.github.io/sets/MND-files/img/7.png"
 			}
@@ -85,7 +85,7 @@
 			"rarity": "rare",
 			"mana_cost": "{4}",
 			"type": "Legendary Artifact",
-			"collector_number": "48",
+			"collector_number": "61",
 			"image_uris": {
 				"en": "https://nixolium.github.io/sets/MND-files/img/8.png"
 			}
@@ -95,7 +95,7 @@
 			"rarity": "common",
 			"mana_cost": "",
 			"type": "Land",
-			"collector_number": "57",
+			"collector_number": "70",
 			"image_uris": {
 				"en": "https://nixolium.github.io/sets/MND-files/img/9.png"
 			}
@@ -105,7 +105,7 @@
 			"rarity": "mythic",
 			"mana_cost": "",
 			"type": "Legendary Land",
-			"collector_number": "64",
+			"collector_number": "77",
 			"image_uris": {
 				"en": "https://nixolium.github.io/sets/MND-files/img/10.png"
 			}
@@ -115,7 +115,7 @@
 			"rarity": "rare",
 			"mana_cost": "",
 			"type": "Legendary Land",
-			"collector_number": "71",
+			"collector_number": "84",
 			"image_uris": {
 				"en": "https://nixolium.github.io/sets/MND-files/img/11.png"
 			}
@@ -125,7 +125,7 @@
 			"rarity": "common",
 			"mana_cost": "",
 			"type": "Land",
-			"collector_number": "52",
+			"collector_number": "65",
 			"image_uris": {
 				"en": "https://nixolium.github.io/sets/MND-files/img/12.png"
 			}
@@ -135,7 +135,7 @@
 			"rarity": "common",
 			"mana_cost": "",
 			"type": "Land",
-			"collector_number": "62",
+			"collector_number": "75",
 			"image_uris": {
 				"en": "https://nixolium.github.io/sets/MND-files/img/13.png"
 			}
@@ -145,7 +145,7 @@
 			"rarity": "common",
 			"mana_cost": "{3}{G}",
 			"type": "Creature — Sliver",
-			"collector_number": "29",
+			"collector_number": "33",
 			"image_uris": {
 				"en": "https://nixolium.github.io/sets/MND-files/img/14.png"
 			}
@@ -155,7 +155,7 @@
 			"rarity": "common",
 			"mana_cost": "{U}",
 			"type": "Creature — Sliver",
-			"collector_number": "9",
+			"collector_number": "11",
 			"image_uris": {
 				"en": "https://nixolium.github.io/sets/MND-files/img/15.png"
 			}
@@ -165,7 +165,7 @@
 			"rarity": "common",
 			"mana_cost": "{2}{B}",
 			"type": "Creature — Sliver",
-			"collector_number": "15",
+			"collector_number": "17",
 			"image_uris": {
 				"en": "https://nixolium.github.io/sets/MND-files/img/16.png"
 			}
@@ -175,7 +175,7 @@
 			"rarity": "common",
 			"mana_cost": "{1}{W}",
 			"type": "Creature — Sliver",
-			"collector_number": "5",
+			"collector_number": "7",
 			"image_uris": {
 				"en": "https://nixolium.github.io/sets/MND-files/img/17.png"
 			}
@@ -185,7 +185,7 @@
 			"rarity": "uncommon",
 			"mana_cost": "{R}",
 			"type": "Creature — Sliver",
-			"collector_number": "25",
+			"collector_number": "28",
 			"image_uris": {
 				"en": "https://nixolium.github.io/sets/MND-files/img/18.png"
 			}
@@ -193,9 +193,9 @@
 		{
 			"name": "Herald of the Aurora",
 			"rarity": "rare",
-			"mana_cost": "{2}{G}",
+			"mana_cost": "{2}{W}",
 			"type": "Creature — Shapeshifter",
-			"collector_number": "28",
+			"collector_number": "3",
 			"image_uris": {
 				"en": "https://nixolium.github.io/sets/MND-files/img/19.png"
 			}
@@ -205,7 +205,7 @@
 			"rarity": "uncommon",
 			"mana_cost": "{R}{W}",
 			"type": "Creature — Sliver",
-			"collector_number": "41",
+			"collector_number": "49",
 			"image_uris": {
 				"en": "https://nixolium.github.io/sets/MND-files/img/20.png"
 			}
@@ -215,7 +215,7 @@
 			"rarity": "uncommon",
 			"mana_cost": "{3}{W}",
 			"type": "Creature — Sliver",
-			"collector_number": "7",
+			"collector_number": "9",
 			"image_uris": {
 				"en": "https://nixolium.github.io/sets/MND-files/img/21.png"
 			}
@@ -225,7 +225,7 @@
 			"rarity": "common",
 			"mana_cost": "{1}{R}",
 			"type": "Creature — Sliver",
-			"collector_number": "21",
+			"collector_number": "23",
 			"image_uris": {
 				"en": "https://nixolium.github.io/sets/MND-files/img/22.png"
 			}
@@ -235,7 +235,7 @@
 			"rarity": "common",
 			"mana_cost": "",
 			"type": "Land",
-			"collector_number": "63",
+			"collector_number": "76",
 			"image_uris": {
 				"en": "https://nixolium.github.io/sets/MND-files/img/23.png"
 			}
@@ -245,7 +245,7 @@
 			"rarity": "common",
 			"mana_cost": "",
 			"type": "Land",
-			"collector_number": "61",
+			"collector_number": "74",
 			"image_uris": {
 				"en": "https://nixolium.github.io/sets/MND-files/img/24.png"
 			}
@@ -255,7 +255,7 @@
 			"rarity": "common",
 			"mana_cost": "",
 			"type": "Land",
-			"collector_number": "51",
+			"collector_number": "64",
 			"image_uris": {
 				"en": "https://nixolium.github.io/sets/MND-files/img/25.png"
 			}
@@ -265,7 +265,7 @@
 			"rarity": "common",
 			"mana_cost": "",
 			"type": "Land",
-			"collector_number": "66",
+			"collector_number": "79",
 			"image_uris": {
 				"en": "https://nixolium.github.io/sets/MND-files/img/26.png"
 			}
@@ -275,7 +275,7 @@
 			"rarity": "common",
 			"mana_cost": "",
 			"type": "Land",
-			"collector_number": "60",
+			"collector_number": "73",
 			"image_uris": {
 				"en": "https://nixolium.github.io/sets/MND-files/img/27.png"
 			}
@@ -285,7 +285,7 @@
 			"rarity": "common",
 			"mana_cost": "",
 			"type": "Land",
-			"collector_number": "67",
+			"collector_number": "80",
 			"image_uris": {
 				"en": "https://nixolium.github.io/sets/MND-files/img/28.png"
 			}
@@ -295,17 +295,17 @@
 			"rarity": "rare",
 			"mana_cost": "{1}{W}",
 			"type": "Legendary Planeswalker — Mari",
-			"collector_number": "4",
+			"collector_number": "6",
 			"image_uris": {
 				"en": "https://nixolium.github.io/sets/MND-files/img/29.png"
 			}
 		},
 		{
-			"name": "Wandering Spirits",
+			"name": "Wandering Guardians",
 			"rarity": "uncommon",
 			"mana_cost": "{U}{B}",
 			"type": "Sorcery",
-			"collector_number": "45",
+			"collector_number": "58",
 			"image_uris": {
 				"en": "https://nixolium.github.io/sets/MND-files/img/30.png"
 			}
@@ -315,17 +315,17 @@
 			"rarity": "rare",
 			"mana_cost": "{1}{G}{U}",
 			"type": "Legendary Creature — Human Wizard",
-			"collector_number": "42",
+			"collector_number": "50",
 			"image_uris": {
 				"en": "https://nixolium.github.io/sets/MND-files/img/31.png"
 			}
 		},
 		{
-			"name": "Rift Adept",
+			"name": "Tideweaver Adept",
 			"rarity": "uncommon",
 			"mana_cost": "{1}{U}{B}",
-			"type": "Creature — Elf Wizard",
-			"collector_number": "40",
+			"type": "Creature — Merfolk Wizard",
+			"collector_number": "54",
 			"image_uris": {
 				"en": "https://nixolium.github.io/sets/MND-files/img/32.png"
 			}
@@ -335,7 +335,7 @@
 			"rarity": "rare",
 			"mana_cost": "{1}{R}{G}",
 			"type": "Creature — Elf Warrior",
-			"collector_number": "39",
+			"collector_number": "47",
 			"image_uris": {
 				"en": "https://nixolium.github.io/sets/MND-files/img/33.png"
 			}
@@ -345,7 +345,7 @@
 			"rarity": "mythic",
 			"mana_cost": "{X}{R}{G}",
 			"type": "Legendary Sorcery",
-			"collector_number": "36",
+			"collector_number": "42",
 			"image_uris": {
 				"en": "https://nixolium.github.io/sets/MND-files/img/34.png"
 			}
@@ -355,17 +355,17 @@
 			"rarity": "rare",
 			"mana_cost": "{2}{W}",
 			"type": "Legendary Creature — Human Warrior",
-			"collector_number": "2",
+			"collector_number": "4",
 			"image_uris": {
 				"en": "https://nixolium.github.io/sets/MND-files/img/35.png"
 			}
 		},
 		{
-			"name": "Artificer Guy (will rename)",
+			"name": "Academy Thief",
 			"rarity": "common",
 			"mana_cost": "{1}{U}",
-			"type": "Creature — Human Artificer",
-			"collector_number": "8",
+			"type": "Creature — Dwarf Artificer",
+			"collector_number": "10",
 			"image_uris": {
 				"en": "https://nixolium.github.io/sets/MND-files/img/36.png"
 			}
@@ -375,7 +375,7 @@
 			"rarity": "rare",
 			"mana_cost": "{2}{G}",
 			"type": "Creature — Lhurgoyf",
-			"collector_number": "34",
+			"collector_number": "37",
 			"image_uris": {
 				"en": "https://nixolium.github.io/sets/MND-files/img/37.png"
 			}
@@ -385,7 +385,7 @@
 			"rarity": "rare",
 			"mana_cost": "{B}",
 			"type": "Enchantment",
-			"collector_number": "19",
+			"collector_number": "21",
 			"image_uris": {
 				"en": "https://nixolium.github.io/sets/MND-files/img/38.png"
 			}
@@ -395,7 +395,7 @@
 			"rarity": "rare",
 			"mana_cost": "{G}",
 			"type": "Enchantment",
-			"collector_number": "30",
+			"collector_number": "34",
 			"image_uris": {
 				"en": "https://nixolium.github.io/sets/MND-files/img/39.png"
 			}
@@ -405,7 +405,7 @@
 			"rarity": "rare",
 			"mana_cost": "{R}",
 			"type": "Enchantment",
-			"collector_number": "23",
+			"collector_number": "26",
 			"image_uris": {
 				"en": "https://nixolium.github.io/sets/MND-files/img/40.png"
 			}
@@ -415,7 +415,7 @@
 			"rarity": "rare",
 			"mana_cost": "{U}",
 			"type": "Enchantment",
-			"collector_number": "13",
+			"collector_number": "15",
 			"image_uris": {
 				"en": "https://nixolium.github.io/sets/MND-files/img/41.png"
 			}
@@ -425,7 +425,7 @@
 			"rarity": "common",
 			"mana_cost": "{3}{R}",
 			"type": "Sorcery",
-			"collector_number": "24",
+			"collector_number": "27",
 			"image_uris": {
 				"en": "https://nixolium.github.io/sets/MND-files/img/42.png"
 			}
@@ -435,7 +435,7 @@
 			"rarity": "rare",
 			"mana_cost": "{W}",
 			"type": "Enchantment",
-			"collector_number": "6",
+			"collector_number": "8",
 			"image_uris": {
 				"en": "https://nixolium.github.io/sets/MND-files/img/43.png"
 			}
@@ -445,7 +445,7 @@
 			"rarity": "common",
 			"mana_cost": "{3}{B}",
 			"type": "Instant",
-			"collector_number": "16",
+			"collector_number": "18",
 			"image_uris": {
 				"en": "https://nixolium.github.io/sets/MND-files/img/44.png"
 			}
@@ -455,7 +455,7 @@
 			"rarity": "common",
 			"mana_cost": "{4}{G}{G}",
 			"type": "Creature — Beast",
-			"collector_number": "33",
+			"collector_number": "36",
 			"image_uris": {
 				"en": "https://nixolium.github.io/sets/MND-files/img/45.png"
 			}
@@ -465,7 +465,7 @@
 			"rarity": "common",
 			"mana_cost": "",
 			"type": "Land",
-			"collector_number": "56",
+			"collector_number": "69",
 			"image_uris": {
 				"en": "https://nixolium.github.io/sets/MND-files/img/46.png"
 			}
@@ -475,7 +475,7 @@
 			"rarity": "common",
 			"mana_cost": "{2}{B}",
 			"type": "Artifact Creature — Phyrexian Cleric",
-			"collector_number": "20",
+			"collector_number": "22",
 			"image_uris": {
 				"en": "https://nixolium.github.io/sets/MND-files/img/47.png"
 			}
@@ -485,7 +485,7 @@
 			"rarity": "common",
 			"mana_cost": "{B}",
 			"type": "Instant",
-			"collector_number": "14",
+			"collector_number": "16",
 			"image_uris": {
 				"en": "https://nixolium.github.io/sets/MND-files/img/48.png"
 			}
@@ -495,7 +495,7 @@
 			"rarity": "common",
 			"mana_cost": "{1}{G}",
 			"type": "Sorcery",
-			"collector_number": "32",
+			"collector_number": "35",
 			"image_uris": {
 				"en": "https://nixolium.github.io/sets/MND-files/img/49.png"
 			}
@@ -505,7 +505,7 @@
 			"rarity": "rare",
 			"mana_cost": "{3}{G}{G}",
 			"type": "Creature — Elemental Avatar",
-			"collector_number": "26",
+			"collector_number": "30",
 			"image_uris": {
 				"en": "https://nixolium.github.io/sets/MND-files/img/50.png"
 			}
@@ -515,7 +515,7 @@
 			"rarity": "mythic",
 			"mana_cost": "{3}{U}{U}",
 			"type": "Legendary Planeswalker — Teferi",
-			"collector_number": "12",
+			"collector_number": "14",
 			"image_uris": {
 				"en": "https://nixolium.github.io/sets/MND-files/img/51.png"
 			}
@@ -525,7 +525,7 @@
 			"rarity": "mythic",
 			"mana_cost": "{U}{U}{U}{U}",
 			"type": "Creature — Phyrexian Horror",
-			"collector_number": "10",
+			"collector_number": "12",
 			"image_uris": {
 				"en": "https://nixolium.github.io/sets/MND-files/img/52.png"
 			}
@@ -535,7 +535,7 @@
 			"rarity": "rare",
 			"mana_cost": "{2}{U}{U}",
 			"type": "Sorcery",
-			"collector_number": "11",
+			"collector_number": "13",
 			"image_uris": {
 				"en": "https://nixolium.github.io/sets/MND-files/img/53.png"
 			}
@@ -545,7 +545,7 @@
 			"rarity": "rare",
 			"mana_cost": "{1}{U}{R}",
 			"type": "Legendary Creature — Human Artificer",
-			"collector_number": "37",
+			"collector_number": "43",
 			"image_uris": {
 				"en": "https://nixolium.github.io/sets/MND-files/img/54.png"
 			}
@@ -555,29 +555,19 @@
 			"rarity": "rare",
 			"mana_cost": "{3}{W}",
 			"type": "Legendary Creature — Human Wizard",
-			"collector_number": "3",
+			"collector_number": "5",
 			"image_uris": {
 				"en": "https://nixolium.github.io/sets/MND-files/img/55.png"
 			}
 		},
 		{
-			"name": "Rampant Growth",
-			"rarity": "common",
-			"mana_cost": "{1}{G}",
-			"type": "Sorcery",
-			"collector_number": "31",
-			"image_uris": {
-				"en": "https://nixolium.github.io/sets/MND-files/img/56.png"
-			}
-		},
-		{
-			"name": "Urborg Ascendant",
+			"name": "Vhelnish Necromancer",
 			"rarity": "uncommon",
 			"mana_cost": "{2}{W}{B}",
 			"type": "Creature — Zombie Wizard",
-			"collector_number": "43",
+			"collector_number": "57",
 			"image_uris": {
-				"en": "https://nixolium.github.io/sets/MND-files/img/57.png"
+				"en": "https://nixolium.github.io/sets/MND-files/img/56.png"
 			}
 		},
 		{
@@ -585,9 +575,9 @@
 			"rarity": "mythic",
 			"mana_cost": "{3}",
 			"type": "Artifact",
-			"collector_number": "49",
+			"collector_number": "62",
 			"image_uris": {
-				"en": "https://nixolium.github.io/sets/MND-files/img/58.png"
+				"en": "https://nixolium.github.io/sets/MND-files/img/57.png"
 			}
 		},
 		{
@@ -595,9 +585,9 @@
 			"rarity": "uncommon",
 			"mana_cost": "{1}",
 			"type": "Artifact",
-			"collector_number": "47",
+			"collector_number": "60",
 			"image_uris": {
-				"en": "https://nixolium.github.io/sets/MND-files/img/59.png"
+				"en": "https://nixolium.github.io/sets/MND-files/img/58.png"
 			}
 		},
 		{
@@ -605,9 +595,9 @@
 			"rarity": "uncommon",
 			"mana_cost": "{1}{B}{G}",
 			"type": "Creature — Fungus",
-			"collector_number": "35",
+			"collector_number": "38",
 			"image_uris": {
-				"en": "https://nixolium.github.io/sets/MND-files/img/60.png"
+				"en": "https://nixolium.github.io/sets/MND-files/img/59.png"
 			}
 		},
 		{
@@ -615,9 +605,9 @@
 			"rarity": "uncommon",
 			"mana_cost": "",
 			"type": "Land",
-			"collector_number": "50",
+			"collector_number": "63",
 			"image_uris": {
-				"en": "https://nixolium.github.io/sets/MND-files/img/61.png"
+				"en": "https://nixolium.github.io/sets/MND-files/img/60.png"
 			}
 		},
 		{
@@ -625,9 +615,9 @@
 			"rarity": "uncommon",
 			"mana_cost": "",
 			"type": "Land",
-			"collector_number": "54",
+			"collector_number": "67",
 			"image_uris": {
-				"en": "https://nixolium.github.io/sets/MND-files/img/62.png"
+				"en": "https://nixolium.github.io/sets/MND-files/img/61.png"
 			}
 		},
 		{
@@ -635,9 +625,9 @@
 			"rarity": "uncommon",
 			"mana_cost": "",
 			"type": "Land",
-			"collector_number": "68",
+			"collector_number": "81",
 			"image_uris": {
-				"en": "https://nixolium.github.io/sets/MND-files/img/63.png"
+				"en": "https://nixolium.github.io/sets/MND-files/img/62.png"
 			}
 		},
 		{
@@ -645,9 +635,9 @@
 			"rarity": "uncommon",
 			"mana_cost": "",
 			"type": "Land",
-			"collector_number": "58",
+			"collector_number": "71",
 			"image_uris": {
-				"en": "https://nixolium.github.io/sets/MND-files/img/64.png"
+				"en": "https://nixolium.github.io/sets/MND-files/img/63.png"
 			}
 		},
 		{
@@ -655,9 +645,9 @@
 			"rarity": "uncommon",
 			"mana_cost": "",
 			"type": "Land",
-			"collector_number": "69",
+			"collector_number": "82",
 			"image_uris": {
-				"en": "https://nixolium.github.io/sets/MND-files/img/65.png"
+				"en": "https://nixolium.github.io/sets/MND-files/img/64.png"
 			}
 		},
 		{
@@ -665,9 +655,9 @@
 			"rarity": "uncommon",
 			"mana_cost": "",
 			"type": "Land",
-			"collector_number": "55",
+			"collector_number": "68",
 			"image_uris": {
-				"en": "https://nixolium.github.io/sets/MND-files/img/66.png"
+				"en": "https://nixolium.github.io/sets/MND-files/img/65.png"
 			}
 		},
 		{
@@ -675,9 +665,9 @@
 			"rarity": "uncommon",
 			"mana_cost": "",
 			"type": "Land",
-			"collector_number": "70",
+			"collector_number": "83",
 			"image_uris": {
-				"en": "https://nixolium.github.io/sets/MND-files/img/67.png"
+				"en": "https://nixolium.github.io/sets/MND-files/img/66.png"
 			}
 		},
 		{
@@ -685,9 +675,9 @@
 			"rarity": "uncommon",
 			"mana_cost": "",
 			"type": "Land",
-			"collector_number": "53",
+			"collector_number": "66",
 			"image_uris": {
-				"en": "https://nixolium.github.io/sets/MND-files/img/68.png"
+				"en": "https://nixolium.github.io/sets/MND-files/img/67.png"
 			}
 		},
 		{
@@ -695,9 +685,9 @@
 			"rarity": "uncommon",
 			"mana_cost": "",
 			"type": "Land",
-			"collector_number": "59",
+			"collector_number": "72",
 			"image_uris": {
-				"en": "https://nixolium.github.io/sets/MND-files/img/69.png"
+				"en": "https://nixolium.github.io/sets/MND-files/img/68.png"
 			}
 		},
 		{
@@ -705,9 +695,159 @@
 			"rarity": "uncommon",
 			"mana_cost": "",
 			"type": "Land",
-			"collector_number": "65",
+			"collector_number": "78",
+			"image_uris": {
+				"en": "https://nixolium.github.io/sets/MND-files/img/69.png"
+			}
+		},
+		{
+			"name": "Marit Lage, the Slumbering",
+			"rarity": "special",
+			"mana_cost": "{3}{B}",
+			"type": "Legendary Enchantment Creature — Avatar",
+			"collector_number": "85",
 			"image_uris": {
 				"en": "https://nixolium.github.io/sets/MND-files/img/70.png"
+			}
+		},
+		{
+			"name": "Goblin Gemtaker",
+			"rarity": "uncommon",
+			"mana_cost": "{B}{R}",
+			"type": "Creature — Goblin Noble",
+			"collector_number": "41",
+			"image_uris": {
+				"en": "https://nixolium.github.io/sets/MND-files/img/71.png"
+			}
+		},
+		{
+			"name": "Tolarian Innovator",
+			"rarity": "uncommon",
+			"mana_cost": "{2}{U}{R}",
+			"type": "Creature — Human Artificer",
+			"collector_number": "55",
+			"image_uris": {
+				"en": "https://nixolium.github.io/sets/MND-files/img/72.png"
+			}
+		},
+		{
+			"name": "Rootwater Elemental",
+			"rarity": "uncommon",
+			"mana_cost": "{3}{G}{U}",
+			"type": "Creature — Elemental",
+			"collector_number": "48",
+			"image_uris": {
+				"en": "https://nixolium.github.io/sets/MND-files/img/73.png"
+			}
+		},
+		{
+			"name": "Lat-Nam Seer",
+			"rarity": "uncommon",
+			"mana_cost": "{2}{W}{U}",
+			"type": "Creature — Spirit",
+			"collector_number": "44",
+			"image_uris": {
+				"en": "https://nixolium.github.io/sets/MND-files/img/74.png"
+			}
+		},
+		{
+			"name": "Bonded Branchwalker",
+			"rarity": "uncommon",
+			"mana_cost": "{1}{G}{W}",
+			"type": "Creature — Elf Druid",
+			"collector_number": "40",
+			"image_uris": {
+				"en": "https://nixolium.github.io/sets/MND-files/img/75.png"
+			}
+		},
+		{
+			"name": "Shivan Hellkite",
+			"rarity": "uncommon",
+			"mana_cost": "{4}{R}{G}",
+			"type": "Creature — Dragon",
+			"collector_number": "51",
+			"image_uris": {
+				"en": "https://nixolium.github.io/sets/MND-files/img/76.png"
+			}
+		},
+		{
+			"name": "Talruum Fervor",
+			"rarity": "uncommon",
+			"mana_cost": "{3}{B}{R}",
+			"type": "Enchantment",
+			"collector_number": "53",
+			"image_uris": {
+				"en": "https://nixolium.github.io/sets/MND-files/img/77.png"
+			}
+		},
+		{
+			"name": "Greht, the Odds Defier",
+			"rarity": "uncommon",
+			"mana_cost": "{2}{R}",
+			"type": "Legendary Creature — Goblin Artificer",
+			"collector_number": "24",
+			"image_uris": {
+				"en": "https://nixolium.github.io/sets/MND-files/img/78.png"
+			}
+		},
+		{
+			"name": "Corus, the Sandswimmer",
+			"rarity": "uncommon",
+			"mana_cost": "{2}{G}{G}",
+			"type": "Legendary Creature — Lizard Scout",
+			"collector_number": "31",
+			"image_uris": {
+				"en": "https://nixolium.github.io/sets/MND-files/img/79.png"
+			}
+		},
+		{
+			"name": "Capashen Initiate",
+			"rarity": "common",
+			"mana_cost": "{1}{W}",
+			"type": "Creature — Human Knight",
+			"collector_number": "2",
+			"image_uris": {
+				"en": "https://nixolium.github.io/sets/MND-files/img/80.png"
+			}
+		},
+		{
+			"name": "Benalia Ruiner",
+			"rarity": "uncommon",
+			"mana_cost": "{3}{R}{W}",
+			"type": "Creature — Shapeshifter",
+			"collector_number": "39",
+			"image_uris": {
+				"en": "https://nixolium.github.io/sets/MND-files/img/81.png"
+			}
+		},
+		{
+			"name": "Skeletal Skulker",
+			"rarity": "uncommon",
+			"mana_cost": "{2}{B}{G}",
+			"type": "Creature — Zombie Thallid",
+			"collector_number": "52",
+			"image_uris": {
+				"en": "https://nixolium.github.io/sets/MND-files/img/82.png"
+			}
+		},
+		{
+			"name": "Voltaic Vessel",
+			"rarity": "common",
+			"mana_cost": "{R}",
+			"type": "Artifact",
+			"collector_number": "29",
+			"image_uris": {
+				"en": "https://nixolium.github.io/sets/MND-files/img/83.png"
+			}
+		},
+		{
+			"name": "Opportune Moment",
+			"rarity": "uncommon",
+			"mana_cost": "{1}{W}{U}",
+			"type": "Instant",
+			"collector_number": "46",
+			"image_uris": {
+				"en": "https://nixolium.github.io/sets/MND-files/img/84.png"
 			}
 		}
 	]
@@ -747,9 +887,9 @@
 	4 Striking Sliver
 	4 Rustblaze Sliver
 	4 Spine Sliver
-	4 Wandering Spirits
-	4 Rift Adept
-	4 Urborg Ascendant
+	4 Wandering Guardians
+	4 Tideweaver Adept
+	4 Vhelnish Necromancer
 	4 Ivory Tower
 	4 Ancient Thallid
 	4 Adarkar Wastes
@@ -762,6 +902,18 @@
 	4 Battlefield Forge
 	4 Llanowar Wastes
 	4 Shivan Reef
+	4 Goblin Gemtaker
+	4 Tolarian Innovator
+	4 Rootwater Elemental
+	4 Lat-Nam Seer
+	4 Bonded Branchwalker
+	4 Shivan Hellkite
+	4 Talruum Fervor
+	4 Greht, the Odds Defier
+	4 Corus, the Sandswimmer
+	4 Benalia Ruiner
+	4 Skeletal Skulker
+	4 Opportune Moment
 [common(6)]
 	8 Kakuriyo Spirit Realm
 	8 Alterverse Phyrexia
@@ -777,7 +929,7 @@
 	8 Skyshroud Sanctuary
 	8 Madaran Battlescars
 	8 A Spot of Pleasantness
-	8 Artificer Guy (will rename)
+	8 Academy Thief
 	8 Shivan Wrath
 	8 Infernal Rebirth
 	8 Rootwater Elk
@@ -785,7 +937,8 @@
 	8 Phyrexian Sanctifier
 	8 Altar Rites
 	8 Rampant Growth
-	8 Rampant Growth
+	8 Capashen Initiate
+	8 Voltaic Vessel
 [common | masterpiece(1)]
 	8 Kakuriyo Spirit Realm
 	8 Alterverse Phyrexia
@@ -801,7 +954,7 @@
 	8 Skyshroud Sanctuary
 	8 Madaran Battlescars
 	8 A Spot of Pleasantness
-	8 Artificer Guy (will rename)
+	8 Academy Thief
 	8 Shivan Wrath
 	8 Infernal Rebirth
 	8 Rootwater Elk
@@ -809,7 +962,8 @@
 	8 Phyrexian Sanctifier
 	8 Altar Rites
 	8 Rampant Growth
-	8 Rampant Growth
+	8 Capashen Initiate
+	8 Voltaic Vessel
 [foil(1)]
 	1 Jeska, End of an Era
 	1 Karn, Horizon Architect
@@ -841,13 +995,13 @@
 	12 Madaran Battlescars
 	12 A Spot of Pleasantness
 	2 Lady Mari, Isolationist
-	6 Wandering Spirits
+	6 Wandering Guardians
 	2 Shiroyuki of Xerex
-	6 Rift Adept
+	6 Tideweaver Adept
 	2 Radha, Unbroken
 	1 The Great Mending
 	2 Hui, Last of the Edemi
-	12 Artificer Guy (will rename)
+	12 Academy Thief
 	2 Sylvangoyf
 	2 Nethermire Damnation
 	2 Karplusian Burgeoning
@@ -867,8 +1021,7 @@
 	2 Planar Phasing
 	2 Jhoira, Shivan Navigator
 	2 Jodah, Arcane Benefactor
-	12 Rampant Growth
-	6 Urborg Ascendant
+	6 Vhelnish Necromancer
 	1 White Lotus
 	6 Ivory Tower
 	6 Ancient Thallid
@@ -882,6 +1035,20 @@
 	6 Battlefield Forge
 	6 Llanowar Wastes
 	6 Shivan Reef
+	6 Goblin Gemtaker
+	6 Tolarian Innovator
+	6 Rootwater Elemental
+	6 Lat-Nam Seer
+	6 Bonded Branchwalker
+	6 Shivan Hellkite
+	6 Talruum Fervor
+	6 Greht, the Odds Defier
+	6 Corus, the Sandswimmer
+	12 Capashen Initiate
+	6 Benalia Ruiner
+	6 Skeletal Skulker
+	12 Voltaic Vessel
+	6 Opportune Moment
 [wildcard(1)]
 	4 Jeska, End of an Era
 	4 Karn, Horizon Architect
@@ -913,13 +1080,13 @@
 	6 Madaran Battlescars
 	6 A Spot of Pleasantness
 	7 Lady Mari, Isolationist
-	15 Wandering Spirits
+	15 Wandering Guardians
 	7 Shiroyuki of Xerex
-	15 Rift Adept
+	15 Tideweaver Adept
 	7 Radha, Unbroken
 	4 The Great Mending
 	7 Hui, Last of the Edemi
-	6 Artificer Guy (will rename)
+	6 Academy Thief
 	7 Sylvangoyf
 	7 Nethermire Damnation
 	7 Karplusian Burgeoning
@@ -939,8 +1106,7 @@
 	7 Planar Phasing
 	7 Jhoira, Shivan Navigator
 	7 Jodah, Arcane Benefactor
-	6 Rampant Growth
-	15 Urborg Ascendant
+	15 Vhelnish Necromancer
 	4 White Lotus
 	15 Ivory Tower
 	15 Ancient Thallid
@@ -954,3 +1120,17 @@
 	15 Battlefield Forge
 	15 Llanowar Wastes
 	15 Shivan Reef
+	15 Goblin Gemtaker
+	15 Tolarian Innovator
+	15 Rootwater Elemental
+	15 Lat-Nam Seer
+	15 Bonded Branchwalker
+	15 Shivan Hellkite
+	15 Talruum Fervor
+	15 Greht, the Odds Defier
+	15 Corus, the Sandswimmer
+	6 Capashen Initiate
+	15 Benalia Ruiner
+	15 Skeletal Skulker
+	6 Voltaic Vessel
+	15 Opportune Moment

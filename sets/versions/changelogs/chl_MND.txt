@@ -1,4 +1,84 @@
-﻿VERSION 1 CHANGELOG
+﻿VERSION 2 CHANGELOG
+====================
+
+Wandering Guardians added.
+Tideweaver Adept added.
+Academy Thief added.
+Vhelnish Necromancer added.
+Marit Lage, the Slumbering added.
+Goblin Gemtaker added.
+Tolarian Innovator added.
+Rootwater Elemental added.
+Lat-Nam Seer added.
+Bonded Branchwalker added.
+Shivan Hellkite added.
+Talruum Fervor added.
+Greht, the Odds Defier added.
+Corus, the Sandswimmer added.
+Capashen Initiate added.
+Benalia Ruiner added.
+Skeletal Skulker added.
+Voltaic Vessel added.
+Opportune Moment added.
+
+Wandering Spirits removed.
+Rift Adept removed.
+Artificer Guy (will rename) removed.
+Rampant Growth removed.
+Urborg Ascendant removed.
+
+Windgrace, Keeper of Urborg
+rules_text: Burn bright 2 [i]({0}: Put two loyalty counters on Windgrace. Sacrifice her next end step. Activate only as a sorcery and only once.)[/i]
+[+1]: Reveal the top four cards of your library. Put all land cards revealed this way into your hand and the rest into your graveyard.
+[-2]: Discard a card. When you do, Windgrace, Keeper of Urborg deals 5 damage to up to one target creature or planeswalker.
+[-5]: Return all land cards from your graveyard to the battlefield tapped. => Burn bright 2 [i]({0}: Put two loyalty counters on Windgrace. Sacrifice her next end step. Activate only as a sorcery and only once.)[/i]
+[+1]: Reveal the top four cards of your library. Put all land cards revealed this way into your hand and the rest into your graveyard.
+[-2]: You may discard a land card. When you do, Windgrace deals 5 damage to up to one target creature or planeswalker.
+[-5]: Return all land cards from your graveyard to the battlefield tapped.
+special_text: Burn bright 2 [i]({0}: Put two loyalty counters on Windgrace. Sacrifice her next end step. Activate only as a sorcery and only once.)[/i]
+[+1]: Reveal the top four cards of your library. Put all land cards revealed this way into your hand and the rest into your graveyard.
+[-2]: Discard a card. When you do, Windgrace, Keeper of Urborg deals 5 damage to up to one target creature or planeswalker.
+[-5]: Return all land cards from your graveyard to the battlefield tapped. => Burn bright 2 [i]({0}: Put two loyalty counters on Windgrace. Sacrifice her next end step. Activate only as a sorcery and only once.)[/i]
+[+1]: Reveal the top four cards of your library. Put all land cards revealed this way into your hand and the rest into your graveyard.
+[-2]: You may discard a land card. When you do, Windgrace deals 5 damage to up to one target creature or planeswalker.
+[-5]: Return all land cards from your graveyard to the battlefield tapped.
+
+Zhalfir, the Lost World
+rules_text: {T}: Add {C}.
+{1}, {T}, Discard a land card: Draw a card. => Land cards in your hand have cycling {2}. [i]({2}, Discard this card: Draw a card.)[/i]
+{T}: Add {C}.
+
+Herald of the Aurora
+cost: {2}{G} => {2}{W}
+
+A Spot of Pleasantness
+
+Infernal Rebirth
+artist: Istrandar => Tristan Bideau
+
+Phyrexian Sanctifier
+rules_text: Burn bright 1 [i]({0}: Put a +1/+1 counters on this creature. Sacrifice it next end step. Activate only as a sorcery and only once.)[/i]
+When Phyrexian Sanctifier dies, you draw a card and lose 1 life. => Burn bright 1 [i]({0}: Put a +1/+1 counter on this creature. Sacrifice it next end step. Activate only as a sorcery and only once.)[/i]
+When Phyrexian Sanctifier dies, you draw a card and lose 1 life.
+
+Teferi, Reality Mender
+rules_text: Burn bright 3 [i]({0}: Put a loyalty counter on Teferi. Sacrifice him next end step. Activate only as a sorcery and only once.)[/i]
+[+2]: Displace up to one target artifact, enchantment, or creature. [i](Exile it. While it's exiled, its owner may cast it for {2} rather than its mana cost.)[/i]
+[-3]: Tap up to three target lands. Put a stun counter on each of them.
+[-7]: Draw three cards. => Burn bright 3 [i]({0}: Put a loyalty counter on Teferi. Sacrifice him next end step. Activate only as a sorcery and only once.)[/i]
+[+2]: Displace up to one target nonland permanent. [i](Exile it. While it's exiled, its owner may cast it for {2} rather than its mana cost.)[/i]
+[-3]: Tap up to three target lands. Put a stun counter on each of them.
+[-7]: Draw three cards.
+special_text: Burn bright 3 [i]({0}: Put a loyalty counter on Teferi. Sacrifice him next end step. Activate only as a sorcery and only once.)[/i]
+[+2]: Displace up to one target artifact, enchantment, or creature. [i](Exile it. While it's exiled, its owner may cast it for {2} rather than its mana cost.)[/i]
+[-3]: Tap up to three target lands. Put a stun counter on each of them.
+[-7]: Draw three cards. => Burn bright 3 [i]({0}: Put a loyalty counter on Teferi. Sacrifice him next end step. Activate only as a sorcery and only once.)[/i]
+[+2]: Displace up to one target nonland permanent. [i](Exile it. While it's exiled, its owner may cast it for {2} rather than its mana cost.)[/i]
+[-3]: Tap up to three target lands. Put a stun counter on each of them.
+[-7]: Draw three cards.
+
+
+VERSION 1 CHANGELOG
 ====================
 
 First version published.
