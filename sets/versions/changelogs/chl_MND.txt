@@ -1,4 +1,63 @@
-﻿VERSION 2 CHANGELOG
+﻿VERSION 3 CHANGELOG
+====================
+
+Vesuva, Isle of Reflections added.
+Madaran Talon Gates added.
+Molten Wrath added.
+Jhoira, the Navigator added.
+Fall Elemental added.
+Fleshturn added.
+Wayfinding Automaton added.
+Skyshroud Elf added.
+Hellmire Demon added.
+Seek the Dreamer added.
+Reduce to Naught added.
+Llanowar Blossoms added.
+Urza's Legacy added.
+For Benalia! added.
+Crypt Protector added.
+Serra Angel added.
+Curious Wayfarer added.
+Zur the Mad added.
+Karn's Factory added.
+Otaria Collapse added.
+Otaria Doomsky added.
+
+Zhalfir, the Lost World removed.
+Madaran Battlescars removed.
+Shivan Wrath removed.
+Jhoira, Shivan Navigator removed.
+Skeletal Skulker removed.
+
+Freyalise, Sylvan Protector
+artist: Ricardo Padierne Silvera (probably need to change art) => Ricardo Padierne Silvera
+
+Tideweaver Adept
+rules_text: [i]Paradox[/i] — Whenever you cast a spell from outside your hand, Tideweaver Adept deals 2 damage to each opponent. You gain 2 life.
+{5}: Displace another target nonland permanent. Activate only as a sorcery. [i](Exile it. While it's exiled, its owner may cast it for {2} rather than its mana cost.)[/i] => Whenever you cast a spell from outside your hand, Tideweaver Adept deals 2 damage to each opponent. You gain 2 life.
+{5}: Displace another target nonland permanent. Activate only as a sorcery. [i](Exile it. While it's exiled, its owner may cast it for {2} rather than its mana cost.)[/i]
+
+Rootwater Elk
+rules_text: Trample
+When Rootwater Elk enters, you gain 3 life.
+Basic landcycling {2} [i]({2}, Discard this card: Search your library for a basic land card, reveal it, put it into your hand, then shuffle.)[/i] => [i]Wanderlust X[/i] — When Rootwater Elk enters, you gain X life, where X is the number of differently named lands you control.
+Basic landcycling {2} [i]({2}, Discard this card: Search your library for a basic land card, reveal it, put it into your hand, then shuffle.)[/i]
+
+Marit Lage, the Slumbering
+
+Shivan Hellkite
+artist: Kevin McKenna => Anato Finnstark
+
+Greht, the Odds Defier
+rules_text: As long as you control a creature named Corus, the Sandswimmer, Greht has flying and haste.
+When Greht, the Odds Defier enters, draw a card, then discard a card. => As long as you control a creature named Corus, the Sandswimmer, Greht has flying and haste.
+When Greht, the Odds Defier enters, discard a card, then draw a card.
+
+Voltaic Vessel
+type: Artifact => Artifact — Bauble
+
+
+VERSION 2 CHANGELOG
 ====================
 
 Wandering Guardians added.
