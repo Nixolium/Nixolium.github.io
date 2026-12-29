@@ -1,4 +1,167 @@
-﻿VERSION 3 CHANGELOG
+﻿VERSION 4 CHANGELOG
+====================
+
+Otaria Damnation added.
+Jodah, Caster of Legend added.
+Ferocious Hellkite added.
+Skyshroud Scout added.
+Brothers' Workshop added.
+Jodah's Mirror added.
+Shadow of the Weaver King added.
+The Horizon Gate added.
+
+Nethermire Damnation removed.
+Jodah, Arcane Benefactor removed.
+White Lotus removed.
+Shivan Hellkite removed.
+Skyshroud Elf removed.
+Karn's Factory removed.
+Otaria Collapse removed.
+
+Jeska, End of an Era
+rules_text: Burn bright 3 [i]({0}: Put three loyalty counters on Jeska. Sacrifice her next end step. Activate only as a sorcery and only once.)[/i]
+[+2]: Add {R}{R}{R}. Exile the top three cards of your library. You may play them this turn.
+[-3]: Jeska deals 5 damage to target creature or planeswalker. If a creature dealt damage this way would die this turn, exile it instead.
+[-7]: Take an extra turn after this one. At the beginning of that turn's end step, you lose the game. => Burn bright 3 [i](Once, as a sorcery, you may put three loyalty counters on this planeswalker. If you do, sacrifice it next end step.)[/i]
+[+2]: Add {R}{R}{R}. Exile the top three cards of your library. You may play them this turn.
+[-3]: Jeska deals 5 damage to target creature or planeswalker. If a creature dealt damage this way would die this turn, exile it instead.
+[-7]: Take an extra turn after this one. At the beginning of that turn's end step, you lose the game.
+pt: 5/5 => 
+special_text: Burn bright 3 [i]({0}: Put three loyalty counters on Jeska. Sacrifice her next end step. Activate only as a sorcery and only once.)[/i]
+[+2]: Add {R}{R}{R}. Exile the top three cards of your library. You may play them this turn.
+[-3]: Jeska deals 5 damage to target creature or planeswalker. If a creature dealt damage this way would die this turn, exile it instead.
+[-7]: Take an extra turn after this one. At the beginning of that turn's end step, you lose the game. => Burn bright 3 [i](Once, as a sorcery, you may put three loyalty counters on this planeswalker. If you do, sacrifice it next end step.)[/i]
+[+2]: Add {R}{R}{R}. Exile the top three cards of your library. You may play them this turn.
+[-3]: Jeska deals 5 damage to target creature or planeswalker. If a creature dealt damage this way would die this turn, exile it instead.
+[-7]: Take an extra turn after this one. At the beginning of that turn's end step, you lose the game.
+
+Karn, Horizon Architect
+rules_text: Burn bright 2 [i]({0}: Put two loyalty counters on Karn. Sacrifice him next end step. Activate only as a sorcery and only once.)[/i]
+[+1]: Create a Bauble token. [i](It's an artifact with “{T}, Sacrifice this token: Draw a card at the beginning of the next turn's upkeep.”)[/i]
+[0]: You may put an artifact card with mana value less than or equal to Karn's loyalty from your hand onto the battlefield.
+[-2]: Create a 0/0 colorless Construct artifact creature token with “This token gets +1/+1 for each artifact you control.” => Burn bright 2 [i](Once, as a sorcery, you may put two loyalty counters on this planeswalker. If you do, sacrifice it next end step.)[/i]
+[+1]: Create a Bauble token. [i](It's an artifact with “{T}, Sacrifice this token: Draw a card at the beginning of the next turn's upkeep.”)[/i]
+[0]: You may put an artifact card with mana value less than or equal to Karn's loyalty from your hand onto the battlefield.
+[-2]: Create a 0/0 colorless Construct artifact creature token with “This token gets +1/+1 for each artifact you control.”
+special_text: Burn bright 2 [i]({0}: Put two loyalty counters on Karn. Sacrifice him next end step. Activate only as a sorcery and only once.)[/i]
+[+1]: Create a Bauble token. [i](It's an artifact with “{T}, Sacrifice this token: Draw a card at the beginning of the next turn's upkeep.”)[/i]
+[0]: You may put an artifact card with mana value less than or equal to Karn's loyalty from your hand onto the battlefield.
+[-2]: Create a 0/0 colorless Construct artifact creature token with “This token gets +1/+1 for each artifact you control.” => Burn bright 2 [i](Once, as a sorcery, you may put two loyalty counters on this planeswalker. If you do, sacrifice it next end step.)[/i]
+[+1]: Create a Bauble token. [i](It's an artifact with “{T}, Sacrifice this token: Draw a card at the beginning of the next turn's upkeep.”)[/i]
+[0]: You may put an artifact card with mana value less than or equal to Karn's loyalty from your hand onto the battlefield.
+[-2]: Create a 0/0 colorless Construct artifact creature token with “This token gets +1/+1 for each artifact you control.”
+
+Freyalise, Sylvan Protector
+rules_text: Burn bright 2 [i]({0}: Put three loyalty counters on Jeska. Sacrifice her next end step. Activate only as a sorcery and only once.)[/i]
+[+1]: Create a 1/1 green Elf Druid creature token with “{T}: Add {G} or {R}.”
+[-2]: Put two +1/+1 counters on target creature you control. It gains vigilance until end of turn.
+[-5]: Spend any amount of red mana. Freyalise deals twice that much damage to each non-Elf creature and each other planeswalker. => Burn bright 2 [i](Once, as a sorcery, you may put two loyalty counters on this planeswalker. If you do, sacrifice it next end step.)[/i]
+[+1]: Create a 1/1 green Elf Druid creature token with “{T}: Add {G} or {R}.”
+[-2]: Put two +1/+1 counters on target creature you control. It gains vigilance until end of turn.
+[-5]: Spend any amount of red mana. Freyalise deals twice that much damage to each non-Elf creature and each other planeswalker.
+special_text: Burn bright 2 [i]({0}: Put three loyalty counters on Jeska. Sacrifice her next end step. Activate only as a sorcery and only once.)[/i]
+[+1]: Create a 1/1 green Elf Druid creature token with “{T}: Add {G} or {R}.”
+[-2]: Put two +1/+1 counters on target creature you control. It gains vigilance until end of turn.
+[-5]: Spend any amount of red mana. Freyalise deals twice that much damage to each non-Elf creature and each other planeswalker. => Burn bright 2 [i](Once, as a sorcery, you may put two loyalty counters on this planeswalker. If you do, sacrifice it next end step.)[/i]
+[+1]: Create a 1/1 green Elf Druid creature token with “{T}: Add {G} or {R}.”
+[-2]: Put two +1/+1 counters on target creature you control. It gains vigilance until end of turn.
+[-5]: Spend any amount of red mana. Freyalise deals twice that much damage to each non-Elf creature and each other planeswalker.
+
+Windgrace, Keeper of Urborg
+rules_text: Burn bright 2 [i]({0}: Put two loyalty counters on Windgrace. Sacrifice her next end step. Activate only as a sorcery and only once.)[/i]
+[+1]: Reveal the top four cards of your library. Put all land cards revealed this way into your hand and the rest into your graveyard.
+[-2]: You may discard a land card. When you do, Windgrace deals 5 damage to up to one target creature or planeswalker.
+[-5]: Return all land cards from your graveyard to the battlefield tapped. => Burn bright 2 [i](Once, as a sorcery, you may put two loyalty counters on this planeswalker. If you do, sacrifice it next end step.)[/i]
+[+1]: Reveal the top four cards of your library. Put all land cards revealed this way into your hand and the rest into your graveyard.
+[-2]: You may discard a land card. When you do, Windgrace deals 5 damage to up to one target creature or planeswalker.
+[-5]: Return all land cards from your graveyard to the battlefield tapped.
+special_text: Burn bright 2 [i]({0}: Put two loyalty counters on Windgrace. Sacrifice her next end step. Activate only as a sorcery and only once.)[/i]
+[+1]: Reveal the top four cards of your library. Put all land cards revealed this way into your hand and the rest into your graveyard.
+[-2]: You may discard a land card. When you do, Windgrace deals 5 damage to up to one target creature or planeswalker.
+[-5]: Return all land cards from your graveyard to the battlefield tapped. => Burn bright 2 [i](Once, as a sorcery, you may put two loyalty counters on this planeswalker. If you do, sacrifice it next end step.)[/i]
+[+1]: Reveal the top four cards of your library. Put all land cards revealed this way into your hand and the rest into your graveyard.
+[-2]: You may discard a land card. When you do, Windgrace deals 5 damage to up to one target creature or planeswalker.
+[-5]: Return all land cards from your graveyard to the battlefield tapped.
+
+Rustblaze Sliver
+rules_text: Sliver creatures you control have burn bright 2. [i]({0}: Put two +1/+1 counters on this creature. Sacrifice it next end step. Activate only as a sorcery and only once.)[/i] => Sliver creatures you control have burn bright 2. [i](Once, as a sorcery, you may put two +1/+1 counters on this creature. If you do, sacrifice it next end step.)[/i]
+
+Tideweaver Adept
+rules_text: Whenever you cast a spell from outside your hand, Tideweaver Adept deals 2 damage to each opponent. You gain 2 life.
+{5}: Displace another target nonland permanent. Activate only as a sorcery. [i](Exile it. While it's exiled, its owner may cast it for {2} rather than its mana cost.)[/i] => [i]Paradox[/i] — Whenever you cast a spell from anywhere other than your hand, each opponent loses 2 life. You gain 2 life.
+{5}: Displace another target nonland permanent. Activate only as a sorcery. [i](Exile it. While it's exiled, its owner may cast it for {2} rather than its mana cost.)[/i]
+
+Radha, Unbroken
+rules_text: Burn bright 2 [i]({0}: Put two +1/+1 counters on this creature. Sacrifice it next end step. Activate only as a sorcery and only once.)[/i]
+Whenever Radha attacks, add mana in any combination of {R} and/or {G} equal to her power. Until end of turn, you don't lose this mana as steps and phases end. => Burn bright 2 [i](Once, as a sorcery, you may put two +1/+1 counters on this creature. If you do, sacrifice it next end step.)[/i]
+Whenever Radha attacks, add mana in any combination of {R} and/or {G} equal to her power. Until end of turn, you don't lose this mana as steps and phases end.
+
+Zhalfirin Recall
+rules_text: Vanishing 3 [i](This enchantment enters with three time counters on it. At the beginning of your upkeep, remove a time counter from it. When the last is removed, sacrifice it.)[/i]
+When you remove the last time counter from Zhalfirin Recall, draw three cards. => Vanishing 3 [i](This enchantment enters with three time counters on it. At the beginning of your upkeep, remove a time counter from it. When the last is removed, sacrifice it.)[/i]
+When you remove the last time counter from Zhalfirin Recall, draw three cards.
+{2}: Remove a counter from Zhalfirin Recall.
+
+Phyrexian Sanctifier
+rules_text: Burn bright 1 [i]({0}: Put a +1/+1 counter on this creature. Sacrifice it next end step. Activate only as a sorcery and only once.)[/i]
+When Phyrexian Sanctifier dies, you draw a card and lose 1 life. => Burn bright 1 [i](Once, as a sorcery, you may put a +1/+1 counter on this creature. If you do, sacrifice it next end step.)[/i]
+When Phyrexian Sanctifier dies, you draw a card and lose 1 life.
+
+Teferi, Reality Mender
+rules_text: Burn bright 3 [i]({0}: Put a loyalty counter on Teferi. Sacrifice him next end step. Activate only as a sorcery and only once.)[/i]
+[+2]: Displace up to one target nonland permanent. [i](Exile it. While it's exiled, its owner may cast it for {2} rather than its mana cost.)[/i]
+[-3]: Tap up to three target lands. Put a stun counter on each of them.
+[-7]: Draw three cards. => Burn bright 3 [i](Once, as a sorcery, you may put three loyalty counters on this planeswalker. If you do, sacrifice it next end step.)[/i]
+[+2]: Displace up to one target nonland permanent. [i](Exile it. While it's exiled, its owner may cast it for {2} rather than its mana cost.)[/i]
+[-3]: Tap up to three target lands. Put a stun counter on each of them.
+[-7]: Draw three cards.
+special_text: Burn bright 3 [i]({0}: Put a loyalty counter on Teferi. Sacrifice him next end step. Activate only as a sorcery and only once.)[/i]
+[+2]: Displace up to one target nonland permanent. [i](Exile it. While it's exiled, its owner may cast it for {2} rather than its mana cost.)[/i]
+[-3]: Tap up to three target lands. Put a stun counter on each of them.
+[-7]: Draw three cards. => Burn bright 3 [i](Once, as a sorcery, you may put three loyalty counters on this planeswalker. If you do, sacrifice it next end step.)[/i]
+[+2]: Displace up to one target nonland permanent. [i](Exile it. While it's exiled, its owner may cast it for {2} rather than its mana cost.)[/i]
+[-3]: Tap up to three target lands. Put a stun counter on each of them.
+[-7]: Draw three cards.
+
+Lat-Nam Seer
+rules_text: When Lat-Nam Seer enters, choose one —
+• Create a tapped Bauble token. [i](It's an artifact with “{T}, Sacrifice this token: Draw a card at the beginning of the next turn's upkeep.”)[/i]
+• Displace another target nonland permanent. [i](Exile it. While it's exiled, its owner may cast it for {2} rather than its mana cost.)[/i] => Flash
+When Lat-Nam Seer enters, displace up to one other target nonland permanent. [i](Exile it. While it's exiled, its owner may cast it for {2} rather than its mana cost.)[/i]
+pt: 3/2 => 3/3
+
+Talruum Fervor
+rules_text: Creatures you control have haste and burn bright 1. [i]({0}: Put a +1/+1 counter on this creature. Sacrifice it next end step. Activate only as a sorcery and only once.)[/i]
+Once each turn, when a permanent you control burns bright, draw a card. => Creatures you control have haste and burn bright 1. [i](Once, as a sorcery, you may put a +1/+1 counter on this creature. If you do, sacrifice it next end step.)[/i]
+Once each turn, when a permanent you control burns bright, draw a card.
+
+Greht, the Odds Defier
+rules_text: As long as you control a creature named Corus, the Sandswimmer, Greht has flying and haste.
+When Greht, the Odds Defier enters, discard a card, then draw a card. => As long as you control a creature named Corus, the Sandswimmer, Greht has flying and haste.
+When Greht, the Odds Defier enters, discard a card, then draw a card. [i](Draw even if you can't discard.)[/i]
+
+Wayfinding Automaton
+artist:  => captdiablo
+
+Urza's Legacy
+type: Instant => Sorcery
+cost: {2}{U}{U} => {1}{U}
+rules_text: Choose one —
+• Create three tapped Bauble tokens. [i](They're artifacts with “{T}, Sacrifice this token: Draw a card at the beginning of the next turn's upkeep.”)[/i]
+• Draw a card for each artifact you control. => Draw a card.
+Create a tapped Bauble token. [i](It's an artifact with “{T}, Sacrifice this token: Draw a card at the beginning of the next turn's upkeep.”)[/i]
+
+For Benalia!
+cost: {W} => {1}{W}
+rules_text: Target creature gains lifelink and vigilance until end of turn.
+Draw a card. => Target creature gains lifelink and indestructible until end of turn.
+Draw a card.
+
+Serra Angel
+type: Legendary Creature — Angel => Creature — Angel
+
+
+VERSION 3 CHANGELOG
 ====================
 
 Vesuva, Isle of Reflections added.

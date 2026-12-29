@@ -5,17 +5,17 @@
 			<name>MND</name>
 			<longname>The Great Mending</longname>
 			<settype>Custom</settype>
-			<releasedate>2026-12-18</releasedate>
+			<releasedate>2026-12-29</releasedate>
 		</set>
 	</sets>
 	<cards>
 		<card>
 			<name>Jeska, End of an Era</name>
-			<text>Burn bright 3 ({0}: Put three loyalty counters on Jeska. Sacrifice her next end step. Activate only as a sorcery and only once.)
+			<text>Burn bright 3 (Once, as a sorcery, you may put three loyalty counters on this planeswalker. If you do, sacrifice it next end step.)
 [+2]: Add {R}{R}{R}. Exile the top three cards of your library. You may play them this turn.
 [-3]: Jeska deals 5 damage to target creature or planeswalker. If a creature dealt damage this way would die this turn, exile it instead.
 [-7]: Take an extra turn after this one. At the beginning of that turn&apos;s end step, you lose the game.</text>
-			<set rarity="mythic" picurl="https://nixolium.github.io/sets/MND-files/img/0.png" num="34">MND</set>
+			<set rarity="mythic" picurl="https://nixolium.github.io/sets/MND-files/img/0.png" num="35">MND</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -25,18 +25,17 @@
 				<cmc>6</cmc>
 				<colors>R</colors>
 				<coloridentity>R</coloridentity>
-				<pt>5/5</pt>
 				<loyalty>4</loyalty>
 			</prop>
 			<tablerow>1</tablerow>
 		</card>
 		<card>
 			<name>Karn, Horizon Architect</name>
-			<text>Burn bright 2 ({0}: Put two loyalty counters on Karn. Sacrifice him next end step. Activate only as a sorcery and only once.)
+			<text>Burn bright 2 (Once, as a sorcery, you may put two loyalty counters on this planeswalker. If you do, sacrifice it next end step.)
 [+1]: Create a Bauble token. (It&apos;s an artifact with &quot;{T}, Sacrifice this token: Draw a card at the beginning of the next turn&apos;s upkeep.&quot;)
 [0]: You may put an artifact card with mana value less than or equal to Karn&apos;s loyalty from your hand onto the battlefield.
 [-2]: Create a 0/0 colorless Construct artifact creature token with &quot;This token gets +1/+1 for each artifact you control.&quot;</text>
-			<set rarity="mythic" picurl="https://nixolium.github.io/sets/MND-files/img/1.png" num="1">MND</set>
+			<set rarity="mythic" picurl="https://nixolium.github.io/sets/MND-files/img/1.png" num="2">MND</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -51,7 +50,7 @@
 		</card>
 		<card>
 			<name>Freyalise, Sylvan Protector</name>
-			<text>Burn bright 2 ({0}: Put three loyalty counters on Jeska. Sacrifice her next end step. Activate only as a sorcery and only once.)
+			<text>Burn bright 2 (Once, as a sorcery, you may put two loyalty counters on this planeswalker. If you do, sacrifice it next end step.)
 [+1]: Create a 1/1 green Elf Druid creature token with &quot;{T}: Add {G} or {R}.&quot;
 [-2]: Put two +1/+1 counters on target creature you control. It gains vigilance until end of turn.
 [-5]: Spend any amount of red mana. Freyalise deals twice that much damage to each non-Elf creature and each other planeswalker.</text>
@@ -71,7 +70,7 @@
 		</card>
 		<card>
 			<name>Windgrace, Keeper of Urborg</name>
-			<text>Burn bright 2 ({0}: Put two loyalty counters on Windgrace. Sacrifice her next end step. Activate only as a sorcery and only once.)
+			<text>Burn bright 2 (Once, as a sorcery, you may put two loyalty counters on this planeswalker. If you do, sacrifice it next end step.)
 [+1]: Reveal the top four cards of your library. Put all land cards revealed this way into your hand and the rest into your graveyard.
 [-2]: You may discard a land card. When you do, Windgrace deals 5 damage to up to one target creature or planeswalker.
 [-5]: Return all land cards from your graveyard to the battlefield tapped.</text>
@@ -113,7 +112,7 @@
 			<text>[+2]: Target opponent chooses a nonland permanent they control. You gain control of it.
 [-X]: Target opponent exiles cards from their hand until they exile cards with total mana value X or greater (or their hand is empty.) X can&apos;t be 0.
 [-10]: Target opponent&apos;s life total becomes 0. You gain life equal to life lost this way. You may draw a card for each card in their hand.</text>
-			<set rarity="mythic" picurl="https://nixolium.github.io/sets/MND-files/img/5.png" num="59">MND</set>
+			<set rarity="mythic" picurl="https://nixolium.github.io/sets/MND-files/img/5.png" num="60">MND</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -170,7 +169,7 @@ Remove a divinity counter from Myojin of Night&apos;s Reach: Each opponent disca
 			<name>Mask of Night&apos;s Reach</name>
 			<text>When Mask of Night&apos;s Reach enters, gain control of target creature or planeswalker until end of turn. Untap that permanent. It gains haste until end of turn.
 {B}, {T}, Sacrifice a creature or planeswalker: Draw a card. Activate only as a sorcery.</text>
-			<set rarity="rare" picurl="https://nixolium.github.io/sets/MND-files/img/8.png" num="75">MND</set>
+			<set rarity="rare" picurl="https://nixolium.github.io/sets/MND-files/img/8.png" num="77">MND</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -187,7 +186,7 @@ Remove a divinity counter from Myojin of Night&apos;s Reach: Each opponent disca
 			<text>Kakuriyo Spirit Realm enters tapped.
 When Kakuriyo Spirit Realm enters, you gain 1 life.
 {T}: Add {U} or {B}.</text>
-			<set rarity="common" picurl="https://nixolium.github.io/sets/MND-files/img/9.png" num="85">MND</set>
+			<set rarity="common" picurl="https://nixolium.github.io/sets/MND-files/img/9.png" num="87">MND</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -202,7 +201,7 @@ When Kakuriyo Spirit Realm enters, you gain 1 life.
 		<card>
 			<name>Shiv, Furnace of Creation</name>
 			<text>Each land is a Mountain in addition to its other land types.</text>
-			<set rarity="mythic" picurl="https://nixolium.github.io/sets/MND-files/img/10.png" num="94">MND</set>
+			<set rarity="mythic" picurl="https://nixolium.github.io/sets/MND-files/img/10.png" num="95">MND</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -218,7 +217,7 @@ When Kakuriyo Spirit Realm enters, you gain 1 life.
 			<text>{T}: Add {C}.
 {1}, {T}: Add one mana of any color.
 Wanderlust 7 — {T}: Draw a card. Activate only if you control seven or more differently named lands.</text>
-			<set rarity="rare" picurl="https://nixolium.github.io/sets/MND-files/img/11.png" num="100">MND</set>
+			<set rarity="rare" picurl="https://nixolium.github.io/sets/MND-files/img/11.png" num="101">MND</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -234,7 +233,7 @@ Wanderlust 7 — {T}: Draw a card. Activate only if you control seven or more di
 			<text>Alterverse Phyrexia enters tapped.
 When Alterverse Phyrexia enters, you gain 1 life.
 {T}: Add {B} or {G}.</text>
-			<set rarity="common" picurl="https://nixolium.github.io/sets/MND-files/img/12.png" num="80">MND</set>
+			<set rarity="common" picurl="https://nixolium.github.io/sets/MND-files/img/12.png" num="81">MND</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -251,7 +250,7 @@ When Alterverse Phyrexia enters, you gain 1 life.
 			<text>Primordial Dead Zone enters tapped.
 When Primordial Dead Zone enters, you gain 1 life.
 {T}: Add {G} or {U}.</text>
-			<set rarity="common" picurl="https://nixolium.github.io/sets/MND-files/img/13.png" num="92">MND</set>
+			<set rarity="common" picurl="https://nixolium.github.io/sets/MND-files/img/13.png" num="93">MND</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -353,7 +352,7 @@ When Primordial Dead Zone enters, you gain 1 life.
 			<text>Changeling (This card is every creature type.)
 As Herald of the Aurora enters, choose a creature type.
 Whenever Herald of the Aurora enters or attacks, reveal the top four cards of your library. You may put a creature of the chosen type into your hand. Put the rest on the bottom of your library in a random order.</text>
-			<set rarity="rare" picurl="https://nixolium.github.io/sets/MND-files/img/19.png" num="4">MND</set>
+			<set rarity="rare" picurl="https://nixolium.github.io/sets/MND-files/img/19.png" num="5">MND</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -369,8 +368,8 @@ Whenever Herald of the Aurora enters or attacks, reveal the top four cards of yo
 		</card>
 		<card>
 			<name>Rustblaze Sliver</name>
-			<text>Sliver creatures you control have burn bright 2. ({0}: Put two +1/+1 counters on this creature. Sacrifice it next end step. Activate only as a sorcery and only once.)</text>
-			<set rarity="uncommon" picurl="https://nixolium.github.io/sets/MND-files/img/20.png" num="63">MND</set>
+			<text>Sliver creatures you control have burn bright 2. (Once, as a sorcery, you may put two +1/+1 counters on this creature. If you do, sacrifice it next end step.)</text>
+			<set rarity="uncommon" picurl="https://nixolium.github.io/sets/MND-files/img/20.png" num="64">MND</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -404,7 +403,7 @@ Whenever Herald of the Aurora enters or attacks, reveal the top four cards of yo
 		<card>
 			<name>Dunebreak Sliver</name>
 			<text>Sliver creatures you control have haste.</text>
-			<set rarity="common" picurl="https://nixolium.github.io/sets/MND-files/img/22.png" num="32">MND</set>
+			<set rarity="common" picurl="https://nixolium.github.io/sets/MND-files/img/22.png" num="33">MND</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -423,7 +422,7 @@ Whenever Herald of the Aurora enters or attacks, reveal the top four cards of yo
 			<text>Radiant&apos;s Empty Cathedral enters tapped.
 When Radiant&apos;s Empty Cathedral enters, you gain 1 life.
 {T}: Add {R} or {W}.</text>
-			<set rarity="common" picurl="https://nixolium.github.io/sets/MND-files/img/23.png" num="93">MND</set>
+			<set rarity="common" picurl="https://nixolium.github.io/sets/MND-files/img/23.png" num="94">MND</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -440,7 +439,7 @@ When Radiant&apos;s Empty Cathedral enters, you gain 1 life.
 			<text>Mirran Solar Crucible enters tapped.
 When Mirran Solar Crucible enters, you gain 1 life.
 {T}: Add {U} or {R}.</text>
-			<set rarity="common" picurl="https://nixolium.github.io/sets/MND-files/img/24.png" num="90">MND</set>
+			<set rarity="common" picurl="https://nixolium.github.io/sets/MND-files/img/24.png" num="91">MND</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -457,7 +456,7 @@ When Mirran Solar Crucible enters, you gain 1 life.
 			<text>Agyrem Soul Shrine enters tapped.
 When Agyrem Soul Shrine enters, you gain 1 life.
 {T}: Add {W} or {B}.</text>
-			<set rarity="common" picurl="https://nixolium.github.io/sets/MND-files/img/25.png" num="79">MND</set>
+			<set rarity="common" picurl="https://nixolium.github.io/sets/MND-files/img/25.png" num="80">MND</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -474,7 +473,7 @@ When Agyrem Soul Shrine enters, you gain 1 life.
 			<text>Skyshroud Sanctuary enters tapped.
 When Skyshroud Sanctuary enters, you gain 1 life.
 {T}: Add {R} or {G}.</text>
-			<set rarity="common" picurl="https://nixolium.github.io/sets/MND-files/img/26.png" num="96">MND</set>
+			<set rarity="common" picurl="https://nixolium.github.io/sets/MND-files/img/26.png" num="97">MND</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -491,7 +490,7 @@ When Skyshroud Sanctuary enters, you gain 1 life.
 			<text>Madaran Talon Gates enters tapped.
 When Madaran Talon Gates enters, you gain 1 life.
 {T}: Add {B} or {R}.</text>
-			<set rarity="common" picurl="https://nixolium.github.io/sets/MND-files/img/27.png" num="89">MND</set>
+			<set rarity="common" picurl="https://nixolium.github.io/sets/MND-files/img/27.png" num="90">MND</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -508,7 +507,7 @@ When Madaran Talon Gates enters, you gain 1 life.
 			<text>A Spot of Pleasantness enters tapped.
 When A Spot of Pleasantness enters, you gain 1 life.
 {T}: Add {W} or {U}.</text>
-			<set rarity="common" picurl="https://nixolium.github.io/sets/MND-files/img/28.png" num="97">MND</set>
+			<set rarity="common" picurl="https://nixolium.github.io/sets/MND-files/img/28.png" num="98">MND</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -560,7 +559,7 @@ Flashback {2}{U}{B} (You may cast this card from your graveyard for its flashbac
 			<name>Shiroyuki of Xerex</name>
 			<text>When Shiroyuki enters, you may reveal your library. If you do, choose a card with the highest mana value or tied for the highest mana value, put it into your hand, then shuffle.
 {4}{G}{U}, {T}: Put a permanent card from your hand onto the battlefield.</text>
-			<set rarity="rare" picurl="https://nixolium.github.io/sets/MND-files/img/31.png" num="64">MND</set>
+			<set rarity="rare" picurl="https://nixolium.github.io/sets/MND-files/img/31.png" num="65">MND</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -576,7 +575,7 @@ Flashback {2}{U}{B} (You may cast this card from your graveyard for its flashbac
 		</card>
 		<card>
 			<name>Tideweaver Adept</name>
-			<text>Whenever you cast a spell from outside your hand, Tideweaver Adept deals 2 damage to each opponent. You gain 2 life.
+			<text>Paradox — Whenever you cast a spell from anywhere other than your hand, each opponent loses 2 life. You gain 2 life.
 {5}: Displace another target nonland permanent. Activate only as a sorcery. (Exile it. While it&apos;s exiled, its owner may cast it for {2} rather than its mana cost.)</text>
 			<set rarity="uncommon" picurl="https://nixolium.github.io/sets/MND-files/img/32.png" num="67">MND</set>
 			<prop>
@@ -594,9 +593,9 @@ Flashback {2}{U}{B} (You may cast this card from your graveyard for its flashbac
 		</card>
 		<card>
 			<name>Radha, Unbroken</name>
-			<text>Burn bright 2 ({0}: Put two +1/+1 counters on this creature. Sacrifice it next end step. Activate only as a sorcery and only once.)
+			<text>Burn bright 2 (Once, as a sorcery, you may put two +1/+1 counters on this creature. If you do, sacrifice it next end step.)
 Whenever Radha attacks, add mana in any combination of {R} and/or {G} equal to her power. Until end of turn, you don&apos;t lose this mana as steps and phases end.</text>
-			<set rarity="rare" picurl="https://nixolium.github.io/sets/MND-files/img/33.png" num="61">MND</set>
+			<set rarity="rare" picurl="https://nixolium.github.io/sets/MND-files/img/33.png" num="62">MND</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -614,7 +613,7 @@ Whenever Radha attacks, add mana in any combination of {R} and/or {G} equal to h
 			<name>The Great Mending</name>
 			<text>(You may cast a legendary sorcery only if you control a legendary creature or planeswalker.)
 Put up to X land cards from your hand and/or graveyard onto the battlefield. Shuffle your graveyard and hand into your library, then draw X cards.</text>
-			<set rarity="mythic" picurl="https://nixolium.github.io/sets/MND-files/img/34.png" num="55">MND</set>
+			<set rarity="mythic" picurl="https://nixolium.github.io/sets/MND-files/img/34.png" num="56">MND</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -631,7 +630,7 @@ Put up to X land cards from your hand and/or graveyard onto the battlefield. Shu
 			<name>Hui, Last of the Edemi</name>
 			<text>As long as an opponent controls no nontoken creatures, Hui gets +1/+1 and has lifelink and indestructible.
 When Hui enters, exile up to one target creature an opponent controls. It&apos;s controller creates a 1/1 blue Elemental creature token with flying.</text>
-			<set rarity="rare" picurl="https://nixolium.github.io/sets/MND-files/img/35.png" num="5">MND</set>
+			<set rarity="rare" picurl="https://nixolium.github.io/sets/MND-files/img/35.png" num="6">MND</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -681,9 +680,9 @@ Sylvangoyf&apos;s power is equal to the number of card types among cards in all 
 			<tablerow>2</tablerow>
 		</card>
 		<card>
-			<name>Nethermire Damnation</name>
+			<name>Otaria Damnation</name>
 			<text>Vanishing 3 (This enchantment enters with three time counters on it. At the beginning of your upkeep, remove a time counter from it. When the last is removed, sacrifice it.)
-When you remove the last time counter from Nethermire Damnation, destroy all creatures.</text>
+When you remove the last time counter from Otaria Damnation, destroy all creatures. They can&apos;t be regenerated.</text>
 			<set rarity="rare" picurl="https://nixolium.github.io/sets/MND-files/img/38.png" num="28">MND</set>
 			<prop>
 				<layout>normal</layout>
@@ -718,7 +717,7 @@ When you remove the last time counter from Karplusian Burgeoning, search your li
 			<name>Madaran Wish</name>
 			<text>Vanishing 3 (This enchantment enters with three time counters on it. At the beginning of your upkeep, remove a time counter from it. When the last is removed, sacrifice it.)
 When you remove the last time counter from Madaran Wish, you may play a card you own from outside the game this turn.</text>
-			<set rarity="rare" picurl="https://nixolium.github.io/sets/MND-files/img/40.png" num="35">MND</set>
+			<set rarity="rare" picurl="https://nixolium.github.io/sets/MND-files/img/40.png" num="36">MND</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -734,7 +733,8 @@ When you remove the last time counter from Madaran Wish, you may play a card you
 		<card>
 			<name>Zhalfirin Recall</name>
 			<text>Vanishing 3 (This enchantment enters with three time counters on it. At the beginning of your upkeep, remove a time counter from it. When the last is removed, sacrifice it.)
-When you remove the last time counter from Zhalfirin Recall, draw three cards.</text>
+When you remove the last time counter from Zhalfirin Recall, draw three cards.
+{2}: Remove a counter from Zhalfirin Recall.</text>
 			<set rarity="rare" picurl="https://nixolium.github.io/sets/MND-files/img/41.png" num="19">MND</set>
 			<prop>
 				<layout>normal</layout>
@@ -752,7 +752,7 @@ When you remove the last time counter from Zhalfirin Recall, draw three cards.</
 			<name>Molten Wrath</name>
 			<text>Molten Wrath deals 5 damage to target creature or planeswalker.
 Basic landcycling {2} ({2}, Discard this card: Search your library for a basic land card, reveal it, put it into your hand, then shuffle.)</text>
-			<set rarity="common" picurl="https://nixolium.github.io/sets/MND-files/img/42.png" num="36">MND</set>
+			<set rarity="common" picurl="https://nixolium.github.io/sets/MND-files/img/42.png" num="37">MND</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -822,7 +822,7 @@ Basic landcycling {2} ({2}, Discard this card: Search your library for a basic l
 			<text>Everdark Goldmeadow enters tapped.
 When Everdark Goldmeadow enters, you gain 1 life.
 {T}: Add {G} or {W}.</text>
-			<set rarity="common" picurl="https://nixolium.github.io/sets/MND-files/img/46.png" num="84">MND</set>
+			<set rarity="common" picurl="https://nixolium.github.io/sets/MND-files/img/46.png" num="86">MND</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -836,7 +836,7 @@ When Everdark Goldmeadow enters, you gain 1 life.
 		</card>
 		<card>
 			<name>Phyrexian Sanctifier</name>
-			<text>Burn bright 1 ({0}: Put a +1/+1 counter on this creature. Sacrifice it next end step. Activate only as a sorcery and only once.)
+			<text>Burn bright 1 (Once, as a sorcery, you may put a +1/+1 counter on this creature. If you do, sacrifice it next end step.)
 When Phyrexian Sanctifier dies, you draw a card and lose 1 life.</text>
 			<set rarity="common" picurl="https://nixolium.github.io/sets/MND-files/img/47.png" num="29">MND</set>
 			<prop>
@@ -905,7 +905,7 @@ When Argothian Harbinger enters, create a Gaea&apos;s Cradle token. (It&apos;s a
 		</card>
 		<card>
 			<name>Teferi, Reality Mender</name>
-			<text>Burn bright 3 ({0}: Put a loyalty counter on Teferi. Sacrifice him next end step. Activate only as a sorcery and only once.)
+			<text>Burn bright 3 (Once, as a sorcery, you may put three loyalty counters on this planeswalker. If you do, sacrifice it next end step.)
 [+2]: Displace up to one target nonland permanent. (Exile it. While it&apos;s exiled, its owner may cast it for {2} rather than its mana cost.)
 [-3]: Tap up to three target lands. Put a stun counter on each of them.
 [-7]: Draw three cards.</text>
@@ -962,7 +962,7 @@ Exile Planar Phasing.</text>
 			<name>Jhoira, the Navigator</name>
 			<text>Whenever you cast an artifact spell, create a tapped Bauble token. (It&apos;s an artifact with &quot;{T}, Sacrifice this token: Draw a card at the beginning of the next turn&apos;s upkeep.&quot;)
 Sacrifice tens artifacts: Search your hand or library for an artifact card, put it onto the battlefield, then shuffle.</text>
-			<set rarity="rare" picurl="https://nixolium.github.io/sets/MND-files/img/54.png" num="56">MND</set>
+			<set rarity="rare" picurl="https://nixolium.github.io/sets/MND-files/img/54.png" num="57">MND</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -977,21 +977,20 @@ Sacrifice tens artifacts: Search your hand or library for an artifact card, put 
 			<tablerow>2</tablerow>
 		</card>
 		<card>
-			<name>Jodah, Arcane Benefactor</name>
-			<text>Flash
-When Jodah enters, the next 3 damage that a source of your choice would deal to you and/or permanents you control this turn is dealt to any target instead.
-{W}{U}{B}{R}{G}: Exile the top card of your library. Until end of turn, you may play it without paying its mana cost.</text>
-			<set rarity="rare" picurl="https://nixolium.github.io/sets/MND-files/img/55.png" num="6">MND</set>
+			<name>Jodah, Caster of Legend</name>
+			<text>Jodah, Caster of Legend is all colors.
+Flash
+When you spend three or more colors of mana to cast another spell or activate an ability of a permanent you control, draw a card. This ability triggers only once each turn.</text>
+			<set rarity="rare" picurl="https://nixolium.github.io/sets/MND-files/img/55.png" num="1">MND</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
 				<type>Legendary Creature — Human Wizard</type>
 				<maintype>Creature</maintype>
-				<manacost>3W</manacost>
-				<cmc>4</cmc>
-				<colors>W</colors>
+				<manacost>3</manacost>
+				<cmc>3</cmc>
 				<coloridentity>WUBRG</coloridentity>
-				<pt>3/3</pt>
+				<pt>2/3</pt>
 			</prop>
 			<tablerow>2</tablerow>
 		</card>
@@ -1013,24 +1012,9 @@ When Jodah enters, the next 3 damage that a source of your choice would deal to 
 			<tablerow>2</tablerow>
 		</card>
 		<card>
-			<name>White Lotus</name>
-			<text>White Lotus costs {1} less to cast for each planeswalker you control.
-{T}, Sacrifice White Lotus: Add three mana of any one color.</text>
-			<set rarity="mythic" picurl="https://nixolium.github.io/sets/MND-files/img/57.png" num="77">MND</set>
-			<prop>
-				<layout>normal</layout>
-				<side>front</side>
-				<type>Artifact</type>
-				<maintype>Artifact</maintype>
-				<manacost>3</manacost>
-				<cmc>3</cmc>
-			</prop>
-			<tablerow>1</tablerow>
-		</card>
-		<card>
 			<name>Ivory Tower</name>
 			<text>At the beginning of your upkeep, you gain X life, where X is the number of cards in your hand minus 4.</text>
-			<set rarity="uncommon" picurl="https://nixolium.github.io/sets/MND-files/img/58.png" num="74">MND</set>
+			<set rarity="uncommon" picurl="https://nixolium.github.io/sets/MND-files/img/57.png" num="75">MND</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -1045,7 +1029,7 @@ When Jodah enters, the next 3 damage that a source of your choice would deal to 
 			<name>Ancient Thallid</name>
 			<text>Once each turn, when you put one or more counters on a permanent, create a 1/1 green Saproling creature token.
 {3}: Give target nonland permanent you control another counter of each kind it already has.</text>
-			<set rarity="uncommon" picurl="https://nixolium.github.io/sets/MND-files/img/59.png" num="49">MND</set>
+			<set rarity="uncommon" picurl="https://nixolium.github.io/sets/MND-files/img/58.png" num="49">MND</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -1063,7 +1047,7 @@ When Jodah enters, the next 3 damage that a source of your choice would deal to 
 			<name>Adarkar Wastes</name>
 			<text>{T}: Add {C}.
 {T}: Add {W} or {U}. Adarkar Wastes deals 1 damage to you.</text>
-			<set rarity="uncommon" picurl="https://nixolium.github.io/sets/MND-files/img/60.png" num="78">MND</set>
+			<set rarity="uncommon" picurl="https://nixolium.github.io/sets/MND-files/img/59.png" num="79">MND</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -1079,7 +1063,7 @@ When Jodah enters, the next 3 damage that a source of your choice would deal to 
 			<name>Brushland</name>
 			<text>{T}: Add {C}.
 {T}: Add {G} or {W}. Brushland deals 1 damage to you.</text>
-			<set rarity="uncommon" picurl="https://nixolium.github.io/sets/MND-files/img/61.png" num="82">MND</set>
+			<set rarity="uncommon" picurl="https://nixolium.github.io/sets/MND-files/img/60.png" num="84">MND</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -1095,7 +1079,7 @@ When Jodah enters, the next 3 damage that a source of your choice would deal to 
 			<name>Sulfurous Springs</name>
 			<text>{T}: Add {C}.
 {T}: Add {B} or {R}. Sulfurous Springs deals 1 damage to you.</text>
-			<set rarity="uncommon" picurl="https://nixolium.github.io/sets/MND-files/img/62.png" num="98">MND</set>
+			<set rarity="uncommon" picurl="https://nixolium.github.io/sets/MND-files/img/61.png" num="99">MND</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -1111,7 +1095,7 @@ When Jodah enters, the next 3 damage that a source of your choice would deal to 
 			<name>Karplusan Forest</name>
 			<text>{T}: Add {C}.
 {T}: Add {R} or {G}. Karplusan Forest deals 1 damage to you.</text>
-			<set rarity="uncommon" picurl="https://nixolium.github.io/sets/MND-files/img/63.png" num="87">MND</set>
+			<set rarity="uncommon" picurl="https://nixolium.github.io/sets/MND-files/img/62.png" num="88">MND</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -1127,7 +1111,7 @@ When Jodah enters, the next 3 damage that a source of your choice would deal to 
 			<name>Underground River</name>
 			<text>{T}: Add {C}.
 {T}: Add {U} or {B}. Underground River deals 1 damage to you.</text>
-			<set rarity="uncommon" picurl="https://nixolium.github.io/sets/MND-files/img/64.png" num="99">MND</set>
+			<set rarity="uncommon" picurl="https://nixolium.github.io/sets/MND-files/img/63.png" num="100">MND</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -1143,7 +1127,7 @@ When Jodah enters, the next 3 damage that a source of your choice would deal to 
 			<name>Caves of Koilos</name>
 			<text>{T}: Add {C}.
 {T}: Add {W} or {B}. Caves of Koilos deals 1 damage to you.</text>
-			<set rarity="uncommon" picurl="https://nixolium.github.io/sets/MND-files/img/65.png" num="83">MND</set>
+			<set rarity="uncommon" picurl="https://nixolium.github.io/sets/MND-files/img/64.png" num="85">MND</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -1159,7 +1143,7 @@ When Jodah enters, the next 3 damage that a source of your choice would deal to 
 			<name>Yavimaya Coast</name>
 			<text>{T}: Add {C}.
 {T}: Add {G} or {U}. Yavimaya Coast deals 1 damage to you.</text>
-			<set rarity="uncommon" picurl="https://nixolium.github.io/sets/MND-files/img/66.png" num="101">MND</set>
+			<set rarity="uncommon" picurl="https://nixolium.github.io/sets/MND-files/img/65.png" num="102">MND</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -1175,7 +1159,7 @@ When Jodah enters, the next 3 damage that a source of your choice would deal to 
 			<name>Battlefield Forge</name>
 			<text>{T}: Add {C}.
 {T}: Add {R} or {W}. Battlefield Forge deals 1 damage to you.</text>
-			<set rarity="uncommon" picurl="https://nixolium.github.io/sets/MND-files/img/67.png" num="81">MND</set>
+			<set rarity="uncommon" picurl="https://nixolium.github.io/sets/MND-files/img/66.png" num="82">MND</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -1191,7 +1175,7 @@ When Jodah enters, the next 3 damage that a source of your choice would deal to 
 			<name>Llanowar Wastes</name>
 			<text>{T}: Add {C}.
 {T}: Add {B} or {G}. Llanowar Wastes deals 1 damage to you.</text>
-			<set rarity="uncommon" picurl="https://nixolium.github.io/sets/MND-files/img/68.png" num="88">MND</set>
+			<set rarity="uncommon" picurl="https://nixolium.github.io/sets/MND-files/img/67.png" num="89">MND</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -1207,7 +1191,7 @@ When Jodah enters, the next 3 damage that a source of your choice would deal to 
 			<name>Shivan Reef</name>
 			<text>{T}: Add {C}.
 {T}: Add {U} or {R}. Shivan Reef deals 1 damage to you.</text>
-			<set rarity="uncommon" picurl="https://nixolium.github.io/sets/MND-files/img/69.png" num="95">MND</set>
+			<set rarity="uncommon" picurl="https://nixolium.github.io/sets/MND-files/img/68.png" num="96">MND</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -1224,7 +1208,7 @@ When Jodah enters, the next 3 damage that a source of your choice would deal to 
 			<text>Marit Lage, the Slumbering isn&apos;t a creature unless you cast it from exile.
 Flying, indestructible
 When Marit Lage enters, destroy up to one target creature or planeswalker. Then exile it. As long as its exiled, you may cast it by paying {10} rather than its mana cost.</text>
-			<set rarity="mythic" picurl="https://nixolium.github.io/sets/MND-files/img/70.png" num="26">MND</set>
+			<set rarity="mythic" picurl="https://nixolium.github.io/sets/MND-files/img/69.png" num="26">MND</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -1242,7 +1226,7 @@ When Marit Lage enters, destroy up to one target creature or planeswalker. Then 
 			<name>Goblin Gemtaker</name>
 			<text>Whenever you sacrifice a permanent, target creature can&apos;t block this turn.
 When Goblin Gemtaker dies, create a tapped Treasure token. (It&apos;s an artifact with &quot;{T}, Sacrifice this token: Add one mana of any color.&quot;)</text>
-			<set rarity="uncommon" picurl="https://nixolium.github.io/sets/MND-files/img/71.png" num="54">MND</set>
+			<set rarity="uncommon" picurl="https://nixolium.github.io/sets/MND-files/img/70.png" num="55">MND</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -1260,7 +1244,7 @@ When Goblin Gemtaker dies, create a tapped Treasure token. (It&apos;s an artifac
 			<name>Tolarian Innovator</name>
 			<text>When Tolarian Innovator enters, create a tapped Bauble token. (It&apos;s an artifact with &quot;{T}, Sacrifice this token: Draw a card at the beginning of the next turn&apos;s upkeep.&quot;)
 Whenever an artifact you control enters, Tolarian Innovator deals 1 damage to each opponent.</text>
-			<set rarity="uncommon" picurl="https://nixolium.github.io/sets/MND-files/img/72.png" num="68">MND</set>
+			<set rarity="uncommon" picurl="https://nixolium.github.io/sets/MND-files/img/71.png" num="68">MND</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -1278,7 +1262,7 @@ Whenever an artifact you control enters, Tolarian Innovator deals 1 damage to ea
 			<name>Rootwater Elemental</name>
 			<text>Reach
 Wanderlust 5 — At the beginning of your end step, draw a card. Then discard a card unless you control five or more differently named lands.</text>
-			<set rarity="uncommon" picurl="https://nixolium.github.io/sets/MND-files/img/73.png" num="62">MND</set>
+			<set rarity="uncommon" picurl="https://nixolium.github.io/sets/MND-files/img/72.png" num="63">MND</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -1294,10 +1278,9 @@ Wanderlust 5 — At the beginning of your end step, draw a card. Then discard a 
 		</card>
 		<card>
 			<name>Lat-Nam Seer</name>
-			<text>When Lat-Nam Seer enters, choose one —
-• Create a tapped Bauble token. (It&apos;s an artifact with &quot;{T}, Sacrifice this token: Draw a card at the beginning of the next turn&apos;s upkeep.&quot;)
-• Displace another target nonland permanent. (Exile it. While it&apos;s exiled, its owner may cast it for {2} rather than its mana cost.)</text>
-			<set rarity="uncommon" picurl="https://nixolium.github.io/sets/MND-files/img/74.png" num="57">MND</set>
+			<text>Flash
+When Lat-Nam Seer enters, displace up to one other target nonland permanent. (Exile it. While it&apos;s exiled, its owner may cast it for {2} rather than its mana cost.)</text>
+			<set rarity="uncommon" picurl="https://nixolium.github.io/sets/MND-files/img/73.png" num="58">MND</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -1307,7 +1290,7 @@ Wanderlust 5 — At the beginning of your end step, draw a card. Then discard a 
 				<cmc>4</cmc>
 				<colors>WU</colors>
 				<coloridentity>WU</coloridentity>
-				<pt>3/2</pt>
+				<pt>3/3</pt>
 			</prop>
 			<tablerow>2</tablerow>
 		</card>
@@ -1315,7 +1298,7 @@ Wanderlust 5 — At the beginning of your end step, draw a card. Then discard a 
 			<name>Bonded Branchwalker</name>
 			<text>When Bonded Branchwalker enters, create a 1/1 colorless Shapeshifter creature token with changeling. (This card is every creature type.)
 {5}: Creatures you control get +1/+1 until end of turn.</text>
-			<set rarity="uncommon" picurl="https://nixolium.github.io/sets/MND-files/img/75.png" num="51">MND</set>
+			<set rarity="uncommon" picurl="https://nixolium.github.io/sets/MND-files/img/74.png" num="51">MND</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -1330,11 +1313,11 @@ Wanderlust 5 — At the beginning of your end step, draw a card. Then discard a 
 			<tablerow>2</tablerow>
 		</card>
 		<card>
-			<name>Shivan Hellkite</name>
-			<text>Shivan Hellkite costs {1} less to cast for each creature you control with power 4 or greater.
+			<name>Ferocious Hellkite</name>
+			<text>Ferocious Hellkite costs {1} less to cast for each creature you control with power 4 or greater.
 Flying
-{R}: Shivan Hellkite gets +1/+0 until end of turn.</text>
-			<set rarity="uncommon" picurl="https://nixolium.github.io/sets/MND-files/img/76.png" num="65">MND</set>
+{R}: Ferocious Hellkite gets +1/+0 until end of turn.</text>
+			<set rarity="uncommon" picurl="https://nixolium.github.io/sets/MND-files/img/75.png" num="53">MND</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -1350,9 +1333,9 @@ Flying
 		</card>
 		<card>
 			<name>Talruum Fervor</name>
-			<text>Creatures you control have haste and burn bright 1. ({0}: Put a +1/+1 counter on this creature. Sacrifice it next end step. Activate only as a sorcery and only once.)
+			<text>Creatures you control have haste and burn bright 1. (Once, as a sorcery, you may put a +1/+1 counter on this creature. If you do, sacrifice it next end step.)
 Once each turn, when a permanent you control burns bright, draw a card.</text>
-			<set rarity="uncommon" picurl="https://nixolium.github.io/sets/MND-files/img/77.png" num="66">MND</set>
+			<set rarity="uncommon" picurl="https://nixolium.github.io/sets/MND-files/img/76.png" num="66">MND</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -1368,8 +1351,8 @@ Once each turn, when a permanent you control burns bright, draw a card.</text>
 		<card>
 			<name>Greht, the Odds Defier</name>
 			<text>As long as you control a creature named Corus, the Sandswimmer, Greht has flying and haste.
-When Greht, the Odds Defier enters, discard a card, then draw a card.</text>
-			<set rarity="uncommon" picurl="https://nixolium.github.io/sets/MND-files/img/78.png" num="33">MND</set>
+When Greht, the Odds Defier enters, discard a card, then draw a card. (Draw even if you can&apos;t discard.)</text>
+			<set rarity="uncommon" picurl="https://nixolium.github.io/sets/MND-files/img/77.png" num="34">MND</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -1387,7 +1370,7 @@ When Greht, the Odds Defier enters, discard a card, then draw a card.</text>
 			<name>Corus, the Sandswimmer</name>
 			<text>As long as you control a creature named Greht, the Odds Defier, Corus has trample and hexproof.
 When Corus enters, put up to one target permanent card from your graveyard on top of your library.</text>
-			<set rarity="uncommon" picurl="https://nixolium.github.io/sets/MND-files/img/79.png" num="41">MND</set>
+			<set rarity="uncommon" picurl="https://nixolium.github.io/sets/MND-files/img/78.png" num="41">MND</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -1405,7 +1388,7 @@ When Corus enters, put up to one target permanent card from your graveyard on to
 			<name>Capashen Initiate</name>
 			<text>Vigilance
 When Capashen Initiate enters, you gain 2 life.</text>
-			<set rarity="common" picurl="https://nixolium.github.io/sets/MND-files/img/80.png" num="2">MND</set>
+			<set rarity="common" picurl="https://nixolium.github.io/sets/MND-files/img/79.png" num="3">MND</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -1424,7 +1407,7 @@ When Capashen Initiate enters, you gain 2 life.</text>
 			<text>Changeling (This card is every creature type.)
 As Benalia Ruiner enters, choose a creature type.
 Whenever another creature you control of the chosen creature type enters, it gains lifelink and haste until end of turn.</text>
-			<set rarity="uncommon" picurl="https://nixolium.github.io/sets/MND-files/img/81.png" num="50">MND</set>
+			<set rarity="uncommon" picurl="https://nixolium.github.io/sets/MND-files/img/80.png" num="50">MND</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -1442,7 +1425,7 @@ Whenever another creature you control of the chosen creature type enters, it gai
 			<name>Fall Elemental</name>
 			<text>Vanishing 2 (This creature enters with two time counters on it. At the beginning of your upkeep, remove a time counter from it. When the last is removed, sacrifice it.)
 Whenever you remove a time counter from Fall Elemental, you may pay 1 life. If you do, draw a card.</text>
-			<set rarity="uncommon" picurl="https://nixolium.github.io/sets/MND-files/img/82.png" num="52">MND</set>
+			<set rarity="uncommon" picurl="https://nixolium.github.io/sets/MND-files/img/81.png" num="52">MND</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -1460,7 +1443,7 @@ Whenever you remove a time counter from Fall Elemental, you may pay 1 life. If y
 			<name>Voltaic Vessel</name>
 			<text>When Voltaic Vessel enters, it deals 2 damage to any target.
 {2}{R}, {T}, Sacrifice Voltaic Vessel: Discard a card, then draw a card.</text>
-			<set rarity="common" picurl="https://nixolium.github.io/sets/MND-files/img/83.png" num="39">MND</set>
+			<set rarity="common" picurl="https://nixolium.github.io/sets/MND-files/img/82.png" num="39">MND</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -1478,7 +1461,7 @@ Whenever you remove a time counter from Fall Elemental, you may pay 1 life. If y
 			<text>Displace target nonland permanent. (Exile it. While it&apos;s exiled, its owner may cast it for {2} rather than its mana cost.)
 Draw a card.
 Flashback {5}{W}{U} (You may cast this card from your graveyard for its flashback cost. Then exile it.)</text>
-			<set rarity="uncommon" picurl="https://nixolium.github.io/sets/MND-files/img/84.png" num="60">MND</set>
+			<set rarity="uncommon" picurl="https://nixolium.github.io/sets/MND-files/img/83.png" num="61">MND</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -1495,7 +1478,7 @@ Flashback {5}{W}{U} (You may cast this card from your graveyard for its flashbac
 			<name>Fleshturn</name>
 			<text>Create two 1/1 colorless Shapeshifter creature tokens with changeling. (This card is every creature type.)
 Flashback {2}{G}{W} (You may cast this card from your graveyard for its flashback cost. Then exile it.)</text>
-			<set rarity="uncommon" picurl="https://nixolium.github.io/sets/MND-files/img/85.png" num="53">MND</set>
+			<set rarity="uncommon" picurl="https://nixolium.github.io/sets/MND-files/img/84.png" num="54">MND</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -1512,7 +1495,7 @@ Flashback {2}{G}{W} (You may cast this card from your graveyard for its flashbac
 			<name>Wayfinding Automaton</name>
 			<text>When Wayfinding Automaton enters, draw a card.
 Basic landcycling {1} ({1}, Discard this card: Search your library for a basic land card, reveal it, put it into your hand, then shuffle.)</text>
-			<set rarity="common" picurl="https://nixolium.github.io/sets/MND-files/img/86.png" num="76">MND</set>
+			<set rarity="common" picurl="https://nixolium.github.io/sets/MND-files/img/85.png" num="78">MND</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -1525,10 +1508,11 @@ Basic landcycling {1} ({1}, Discard this card: Search your library for a basic l
 			<tablerow>2</tablerow>
 		</card>
 		<card>
-			<name>Skyshroud Elf</name>
-			<text>Burn bright 2 ({0}: Put two +1/+1 counters on this creature. Sacrifice it next end step. Activate only as a sorcery and only once.)
-{T}: Add {G}.</text>
-			<set rarity="common" picurl="https://nixolium.github.io/sets/MND-files/img/87.png" num="47">MND</set>
+			<name>Skyshroud Scout</name>
+			<text>Burn bright 2 (Once, as a sorcery, you may put two +1/+1 counters on this creature. If you do, sacrifice it next end step.)
+{T}: Add {G}.
+{1}, {T}: Add {W} or {R}.</text>
+			<set rarity="common" picurl="https://nixolium.github.io/sets/MND-files/img/86.png" num="47">MND</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -1537,7 +1521,7 @@ Basic landcycling {1} ({1}, Discard this card: Search your library for a basic l
 				<manacost>1G</manacost>
 				<cmc>2</cmc>
 				<colors>G</colors>
-				<coloridentity>G</coloridentity>
+				<coloridentity>WRG</coloridentity>
 				<pt>2/1</pt>
 			</prop>
 			<tablerow>2</tablerow>
@@ -1546,7 +1530,7 @@ Basic landcycling {1} ({1}, Discard this card: Search your library for a basic l
 			<name>Hellmire Demon</name>
 			<text>Flying
 When Hellmire Demon enters, you may sacrifice another creature. If you do, Hellmire Demon deals 3 damage to each opponent. You gain 3 life.</text>
-			<set rarity="common" picurl="https://nixolium.github.io/sets/MND-files/img/88.png" num="23">MND</set>
+			<set rarity="common" picurl="https://nixolium.github.io/sets/MND-files/img/87.png" num="23">MND</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -1563,7 +1547,7 @@ When Hellmire Demon enters, you may sacrifice another creature. If you do, Hellm
 		<card>
 			<name>Seek the Dreamer</name>
 			<text>Whenever you play a land, draw a card. Then discard a card unless it has a different name from each other land you control.</text>
-			<set rarity="uncommon" picurl="https://nixolium.github.io/sets/MND-files/img/89.png" num="16">MND</set>
+			<set rarity="uncommon" picurl="https://nixolium.github.io/sets/MND-files/img/88.png" num="16">MND</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -1579,7 +1563,7 @@ When Hellmire Demon enters, you may sacrifice another creature. If you do, Hellm
 		<card>
 			<name>Reduce to Naught</name>
 			<text>Target player sacrifices a creature. Then you gain 3 life if that player doesn&apos;t control any creatures.</text>
-			<set rarity="common" picurl="https://nixolium.github.io/sets/MND-files/img/90.png" num="30">MND</set>
+			<set rarity="common" picurl="https://nixolium.github.io/sets/MND-files/img/89.png" num="30">MND</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -1596,7 +1580,7 @@ When Hellmire Demon enters, you may sacrifice another creature. If you do, Hellm
 			<name>Llanowar Blossoms</name>
 			<text>Wanderlust X — Look at the top X cards of your library, where X is the number of differently named lands you control. Put one of them into your hand and the rest on the bottom in a random order.
 You may put a land card from your hand onto the battlefield tapped.</text>
-			<set rarity="uncommon" picurl="https://nixolium.github.io/sets/MND-files/img/91.png" num="58">MND</set>
+			<set rarity="uncommon" picurl="https://nixolium.github.io/sets/MND-files/img/90.png" num="59">MND</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -1611,17 +1595,16 @@ You may put a land card from your hand onto the battlefield tapped.</text>
 		</card>
 		<card>
 			<name>Urza&apos;s Legacy</name>
-			<text>Choose one —
-• Create three tapped Bauble tokens. (They&apos;re artifacts with &quot;{T}, Sacrifice this token: Draw a card at the beginning of the next turn&apos;s upkeep.&quot;)
-• Draw a card for each artifact you control.</text>
-			<set rarity="uncommon" picurl="https://nixolium.github.io/sets/MND-files/img/92.png" num="18">MND</set>
+			<text>Draw a card.
+Create a tapped Bauble token. (It&apos;s an artifact with &quot;{T}, Sacrifice this token: Draw a card at the beginning of the next turn&apos;s upkeep.&quot;)</text>
+			<set rarity="common" picurl="https://nixolium.github.io/sets/MND-files/img/91.png" num="18">MND</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
-				<type>Instant</type>
-				<maintype>Instant</maintype>
-				<manacost>2UU</manacost>
-				<cmc>4</cmc>
+				<type>Sorcery</type>
+				<maintype>Sorcery</maintype>
+				<manacost>1U</manacost>
+				<cmc>2</cmc>
 				<colors>U</colors>
 				<coloridentity>U</coloridentity>
 			</prop>
@@ -1629,16 +1612,16 @@ You may put a land card from your hand onto the battlefield tapped.</text>
 		</card>
 		<card>
 			<name>For Benalia!</name>
-			<text>Target creature gains lifelink and vigilance until end of turn.
+			<text>Target creature gains lifelink and indestructible until end of turn.
 Draw a card.</text>
-			<set rarity="common" picurl="https://nixolium.github.io/sets/MND-files/img/93.png" num="3">MND</set>
+			<set rarity="common" picurl="https://nixolium.github.io/sets/MND-files/img/92.png" num="4">MND</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
 				<type>Instant</type>
 				<maintype>Instant</maintype>
-				<manacost>W</manacost>
-				<cmc>1</cmc>
+				<manacost>1W</manacost>
+				<cmc>2</cmc>
 				<colors>W</colors>
 				<coloridentity>W</coloridentity>
 			</prop>
@@ -1648,7 +1631,7 @@ Draw a card.</text>
 			<name>Crypt Protector</name>
 			<text>Crypt Protector enters with X +1/+1 counters on it.
 If Crypt Protector would take damage, instead remove that many +1/+1 counters from it. When you do, create that many tapped Bauble tokens. (They&apos;re artifacts with &quot;{T}, Sacrifice this token: Draw a card at the beginning of the next turn&apos;s upkeep.&quot;)</text>
-			<set rarity="rare" picurl="https://nixolium.github.io/sets/MND-files/img/94.png" num="31">MND</set>
+			<set rarity="rare" picurl="https://nixolium.github.io/sets/MND-files/img/93.png" num="32">MND</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -1665,11 +1648,11 @@ If Crypt Protector would take damage, instead remove that many +1/+1 counters fr
 		<card>
 			<name>Serra Angel</name>
 			<text>Flying, vigilance</text>
-			<set rarity="common" picurl="https://nixolium.github.io/sets/MND-files/img/95.png" num="9">MND</set>
+			<set rarity="common" picurl="https://nixolium.github.io/sets/MND-files/img/94.png" num="9">MND</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
-				<type>Legendary Creature — Angel</type>
+				<type>Creature — Angel</type>
 				<maintype>Creature</maintype>
 				<manacost>3WW</manacost>
 				<cmc>5</cmc>
@@ -1682,7 +1665,7 @@ If Crypt Protector would take damage, instead remove that many +1/+1 counters fr
 		<card>
 			<name>Curious Wayfarer</name>
 			<text>When Curious Wayfarer dies, create a 1/1 Shapeshifter creature token with changeling. (This card is every creature type.)</text>
-			<set rarity="common" picurl="https://nixolium.github.io/sets/MND-files/img/96.png" num="21">MND</set>
+			<set rarity="common" picurl="https://nixolium.github.io/sets/MND-files/img/95.png" num="21">MND</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -1700,7 +1683,7 @@ If Crypt Protector would take damage, instead remove that many +1/+1 counters fr
 			<name>Zur the Mad</name>
 			<text>Spells you cast from anywhere other than your hand cost {2} less to cast.
 Whenever Zur attacks, you may displace an enchantment card from your hand. If you don&apos;t, draw a card. (Exile it. While it&apos;s exiled, its owner may cast it for {2} rather than its mana cost.)</text>
-			<set rarity="rare" picurl="https://nixolium.github.io/sets/MND-files/img/97.png" num="73">MND</set>
+			<set rarity="rare" picurl="https://nixolium.github.io/sets/MND-files/img/96.png" num="73">MND</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -1715,15 +1698,15 @@ Whenever Zur attacks, you may displace an enchantment card from your hand. If yo
 			<tablerow>2</tablerow>
 		</card>
 		<card>
-			<name>Karn&apos;s Factory</name>
-			<text>When Karn&apos;s Factory enters, you gain 2 life.
-{T}: Add {C}.
-{7}, {T}, Sacrifice Karn&apos;s Factory: Create a 0/0 colorless Construct artifact creature token with &quot;This token gets +1/+1 for each artifact you control.&quot; Activate only as a sorcery.</text>
-			<set rarity="uncommon" picurl="https://nixolium.github.io/sets/MND-files/img/98.png" num="86">MND</set>
+			<name>Brothers&apos; Workshop</name>
+			<text>{T}: Add {C}.
+{T}: Add {C}{C}{C}. Activate only if you control an Assembly-Worker artifact creature token.
+{7}, {T}: Create a 2/2 colorless Assembly- Worker artifact creature token.</text>
+			<set rarity="uncommon" picurl="https://nixolium.github.io/sets/MND-files/img/97.png" num="83">MND</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
-				<type>Land</type>
+				<type>Land — Urza&apos;s Mishra&apos;s</type>
 				<maintype>Land</maintype>
 				<manacost></manacost>
 				<cmc>0</cmc>
@@ -1731,28 +1714,12 @@ Whenever Zur attacks, you may displace an enchantment card from your hand. If yo
 			<tablerow>0</tablerow>
 		</card>
 		<card>
-			<name>Otaria Collapse</name>
-			<text>Wanderlust X — Otaria Collapse deals X damage to each creature and planeswalker, where X is the number of differently named lands you control.</text>
-			<set rarity="rare" picurl="https://nixolium.github.io/sets/MND-files/img/99.png" num="37">MND</set>
-			<prop>
-				<layout>normal</layout>
-				<side>front</side>
-				<type>Sorcery</type>
-				<maintype>Sorcery</maintype>
-				<manacost>2RR</manacost>
-				<cmc>4</cmc>
-				<colors>R</colors>
-				<coloridentity>R</coloridentity>
-			</prop>
-			<tablerow>3</tablerow>
-		</card>
-		<card>
 			<name>Otaria Doomsky</name>
 			<text>{T}: Choose a basic land type. Otaria Doomsky gains that land type.
 {7}{W}{U}{B}{R}{G}: Exile Otaria Doomsky, then return it to the battlefield transformed.
 ---
 (Back): Karona Infinite</text>
-			<set rarity="mythic" picurl="https://nixolium.github.io/sets/MND-files/img/100_front.png" num="91a">MND</set>
+			<set rarity="mythic" picurl="https://nixolium.github.io/sets/MND-files/img/98_front.png" num="92a">MND</set>
 			<prop>
 				<layout>transform</layout>
 				<side>front</side>
@@ -1771,7 +1738,7 @@ Whenever Zur attacks, you may displace an enchantment card from your hand. If yo
 When Karona enters, gain control of up to three target permanents.
 ---
 (Front): Otaria Doomsky</text>
-			<set rarity="mythic" picurl="https://nixolium.github.io/sets/MND-files/img/100_back.png" num="91b">MND</set>
+			<set rarity="mythic" picurl="https://nixolium.github.io/sets/MND-files/img/98_back.png" num="92b">MND</set>
 			<prop>
 				<layout>transform</layout>
 				<side>back</side>
@@ -1785,6 +1752,54 @@ When Karona enters, gain control of up to three target permanents.
 			</prop>
 			<tablerow>2</tablerow>
 			<related attach="transform">Otaria Doomsky</related>
+		</card>
+		<card>
+			<name>Jodah&apos;s Mirror</name>
+			<text>When Jodah&apos;s Mirror enters, you gain 4 life.
+{3}, {T}, Exile a card from your hand: Draw a card for each card type among cards exiled with Jodah&apos;s Mirror.</text>
+			<set rarity="rare" picurl="https://nixolium.github.io/sets/MND-files/img/100.png" num="76">MND</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Artifact</type>
+				<maintype>Artifact</maintype>
+				<manacost>2</manacost>
+				<cmc>2</cmc>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>Shadow of the Weaver King</name>
+			<text>Shadow (This creature can block or be blocked by only creatures with shadow.)
+At the beginning of your end step, each opponent discards a card. For each player that can&apos;t, draw a card and create a 2/2 black Zombie creature token.</text>
+			<set rarity="rare" picurl="https://nixolium.github.io/sets/MND-files/img/101.png" num="31">MND</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Horror Wizard</type>
+				<maintype>Creature</maintype>
+				<manacost>3BB</manacost>
+				<cmc>5</cmc>
+				<colors>B</colors>
+				<coloridentity>B</coloridentity>
+				<pt>3/6</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>The Horizon Gate</name>
+			<text>The Horizon Gate doesn&apos;t untap during additional untap steps.
+{T}: If it&apos;s your main phase, there is an additional beginning phase after this phase, followed by an additional main phase. (The beginning phase includes the untap, upkeep, and draw steps.)</text>
+			<set rarity="mythic" picurl="https://nixolium.github.io/sets/MND-files/img/102.png" num="74">MND</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Artifact</type>
+				<maintype>Artifact</maintype>
+				<manacost>9</manacost>
+				<cmc>9</cmc>
+			</prop>
+			<tablerow>1</tablerow>
 		</card>
 	</cards>
 </cockatrice_carddatabase>
