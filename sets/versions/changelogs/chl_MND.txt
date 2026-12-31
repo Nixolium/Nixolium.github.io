@@ -1,4 +1,307 @@
-﻿VERSION 4 CHANGELOG
+﻿VERSION 5 CHANGELOG
+====================
+
+Karplusian Claim added.
+The Slumbering Marit Lage added.
+Goblin Shinytaker added.
+Lat-Nam Remnant added.
+Voltaic Bauble added.
+Deathly Silence added.
+Dread Princess added.
+Mystic Astrolabe added.
+Five Moxen added.
+Tolarian Astronomer added.
+Koilos Planar Portal added.
+Gilded Lotus Guardian added.
+Mindslaying added.
+Linessa, the Tempest added.
+Korlash, the Corrupted added.
+Bladewing, the Usurper added.
+Baru, the Wurmcaller added.
+Oriss, the Santifier added.
+Jamuura Elder added.
+Human-Shaped Squire added.
+MV3 flier added.
+MV3 ETB combat buff added.
+MV4 sacrifice/exile lifelink added.
+Banishing Light added.
+MV4 flash combat removal added.
+Displacing Relic added.
+Radiant's Guidance added.
+Luminary Captain added.
+Otaria Gate Guardian added.
+MV2 scry blocker added.
+MV2 artifact flier added.
+MV3 vanishing flier added.
+Teferi's Apprentice added.
+MV2 ability-wipe Aura added.
+MV5 paradox flier added.
+MV6 landcycling finisher added.
+MV2 soft counterspell added.
+MV1 bounce added.
+MV3 flashback card selection added.
+MV2 stun cantrip added.
+MV3 displace added.
+MV1 deathtouch blocker added.
+MV2 sacrifice outlet added.
+MV3 vanishing death counter added.
+MV5 drain finisher added.
+MV2 small -2/-2 removal added.
+MV4 unconditional kill added.
+Despise added.
+MV6 flying graveyard setup added.
+Talruum Looter added.
+MV2 rummage/sacrifice added.
+MV2 can't block ETB added.
+MV3 haste attacker added.
+MV3 Bauble ETB added.
+Reposed Marauder added.
+MV5 burn bright threat added.
+MV6 trample finisher added.
+Chaos Furnace added.
+Pyromancer's Fury added.
+For Glory added.
+Striking Sparks added.
+MV1 death counter added.
+MV2 reach blocker added.
+MV3 Wanderlust attacker added.
+MV3 trample changeling added.
+MV4 vanishing 5-power reach added.
+MV5 trample finisher added.
+MV3 go wide ETB added.
+Llanowar Pursuit added.
+MV1 pump trick added.
+MV2 bite added.
+MV2 modal fight/disenchant added.
+Rogue Envoy added.
+Jaamura Stormcaller added.
+MV2 sacrifice menace added.
+MV3 burn bright trample added.
+MV3 go wide changeling token added.
+MV2 artifact-cast payoff added.
+MV3 death counter/deathtouch added.
+MV2 Sliver attack payoff added.
+Rootwater Cartographer added.
+Modular Solar Core added.
+MV2 death Bauble added.
+MV2 colorless removal added.
+MV3 scry blocker added.
+Hero's Prophet added.
+Benalish Duellist added.
+MV2 Sliver go wide added.
+MV3 token vigilance added.
+MV3 sacrifice/exile flier added.
+MV4 blink ETB added.
+MV2 attack exile added.
+MV3 small permanent exile added.
+MV3 team pump/protection added.
+MV3 Knight lord added.
+MV1 paradox surveil engine added.
+MV2 artifact loot engine added.
+MV2 flash blink added.
+MV3 paradox added.
+MV4 artifact flier/Bauble added.
+Ice Age Tyrant added.
+MV2 flashback counterspell added.
+MV3 flashback loot added.
+MV3 artifact tempo engine added.
+MV4 small sweeper added.
+MV2 death drain added.
+MV2 artifact sacrifice outlet added.
+MV3 vanishing counters drain added.
+MV3 flashback card draw added.
+MV4 Raise Dead ETB added.
+Sarpadian Lich added.
+MV3 small exile removal added.
+MV2 hand disruption added.
+MV3 sacrifice/exile draw engine added.
+MV1 sacrifice counter engine added.
+Young Sparkhand added.
+Entangled Goblin added.
+Shivan Pyromancer added.
+MV3 burn + Bauble added.
+Tamingazin Warbringer added.
+Riftstorm Elemental added.
+Otarian Berserker added.
+Voidflare added.
+MV1 Wanderlust growth added.
+MV2 counters pump engine added.
+MV2 land tutor ETB added.
+MV3 vanishing token engine added.
+MV3 go wide changeling added.
+MV4 power-4 payoff added.
+MV5 fight creature added.
+MV3 disenchant/counter added.
+MV2 counter combat trick added.
+MV3 named lands ramp added.
+Hellmire Disfigured added.
+Mishran War Machine added.
+Pathfinder en-Dal added.
+MV1 artifact sacrifice outlet added.
+MV2 Bauble engine added.
+MV2 power-4 Equipment added.
+MV3 fixing/Bauble added.
+MV3 vanishing changeling added.
+MV4 artifact sacrifice payoff added.
+MV5 artifact-cost finisher added.
+Mirri, Two-Fold Fate added.
+Ixidor, the Grieving added.
+Crovax, Evincar Candidate added.
+Braids, Sanity's Precipice added.
+Jaya, Trouble-Tinker added.
+Serenyi of Serei Sol added.
+Mishra, Untouched by War added.
+
+Karplusian Burgeoning removed.
+Marit Lage, the Slumbering removed.
+Goblin Gemtaker removed.
+Lat-Nam Seer removed.
+Voltaic Vessel removed.
+Reduce to Naught removed.
+
+Windgrace, Keeper of Urborg
+cost: {2}{R}{G} => {2}{B}{G}
+rules_text: Burn bright 2 [i](Once, as a sorcery, you may put two loyalty counters on this planeswalker. If you do, sacrifice it next end step.)[/i]
+[+1]: Reveal the top four cards of your library. Put all land cards revealed this way into your hand and the rest into your graveyard.
+[-2]: You may discard a land card. When you do, Windgrace deals 5 damage to up to one target creature or planeswalker.
+[-5]: Return all land cards from your graveyard to the battlefield tapped. => Burn bright 2 [i](Once, as a sorcery, you may put two loyalty counters on this planeswalker. If you do, sacrifice it next end step.)[/i]
+[+1]: Reveal the top four cards of your library. Put all land cards revealed this way into your hand and the rest into your graveyard.
+[-2]: You may discard a land card. When you do, destroy up to one target nonland permanent.
+[-5]: Return all land cards from your graveyard to the battlefield tapped.
+special_text: Burn bright 2 [i](Once, as a sorcery, you may put two loyalty counters on this planeswalker. If you do, sacrifice it next end step.)[/i]
+[+1]: Reveal the top four cards of your library. Put all land cards revealed this way into your hand and the rest into your graveyard.
+[-2]: You may discard a land card. When you do, Windgrace deals 5 damage to up to one target creature or planeswalker.
+[-5]: Return all land cards from your graveyard to the battlefield tapped. => Burn bright 2 [i](Once, as a sorcery, you may put two loyalty counters on this planeswalker. If you do, sacrifice it next end step.)[/i]
+[+1]: Reveal the top four cards of your library. Put all land cards revealed this way into your hand and the rest into your graveyard.
+[-2]: You may discard a land card. When you do, destroy up to one target nonland permanent.
+[-5]: Return all land cards from your graveyard to the battlefield tapped.
+
+Venser, Planeswalker
+rules_text: Venser, Planeswalker costs {1} less to cast for each legendary creature or planeswalker card in your graveyard.
+[+2]: Scry 2, then draw a card.
+[0]: Exile target artifact, enchantment, or creature. You may return it to the battlefield under its owner's control. If you don't, it deals 3 damage to Venser.
+[-7]: Target player takes two extra turns after this one. => Venser, Planeswalker costs {1} less to cast for each legendary creature or planeswalker card in your graveyard.
+[+2]: Draw two cards, then discard a card.
+[-3]: Exile target artifact, enchantment, or creature. You may return it to the battlefield under its owner's control.
+[-7]: Target player takes two extra turns after this one.
+special_text: Venser, Planeswalker costs {1} less to cast for each legendary creature or planeswalker card in your graveyard.
+[+2]: Scry 2, then draw a card.
+[0]: Exile target artifact, enchantment, or creature. You may return it to the battlefield under its owner's control. If you don't, it deals 3 damage to Venser.
+[-7]: Target player takes two extra turns after this one. => Venser, Planeswalker costs {1} less to cast for each legendary creature or planeswalker card in your graveyard.
+[+2]: Draw two cards, then discard a card.
+[-3]: Exile target artifact, enchantment, or creature. You may return it to the battlefield under its owner's control.
+[-7]: Target player takes two extra turns after this one.
+
+Inkwell Sliver
+flavor_text: [i]“Faster than the wind. Stronger than steel. We stood no chance.”
+—Orel Tarmula, Benalia refugee[/i] => [i]“They moved faster than the wind. Their blows shattered steel. Stone walls crumbled like salt. Surrender was never a choice. We stood no chance.”
+—Orel Tarmula, Benalia refugee[/i]
+
+Herald of the Aurora
+rules_text: Changeling [i](This card is every creature type.)[/i]
+As Herald of the Aurora enters, choose a creature type.
+Whenever Herald of the Aurora enters or attacks, reveal the top four cards of your library. You may put a creature of the chosen type into your hand. Put the rest on the bottom of your library in a random order. => Changeling [i](This card is every creature type.)[/i]
+As Herald of the Aurora enters, choose a creature type.
+Whenever Herald of the Aurora attacks, reveal the top four cards of your library. You may put a creature of the chosen type into your hand. Put the rest on the bottom of your library in a random order.
+
+Radha, Unbroken
+pt: 2/3 => 2/2
+
+Academy Thief
+cost: {1}{U} => {3}{U}
+pt: 2/1 => 4/3
+
+Otaria Damnation
+rules_text: Vanishing 3 [i](This enchantment enters with three time counters on it. At the beginning of your upkeep, remove a time counter from it. When the last is removed, sacrifice it.)[/i]
+When you remove the last time counter from Otaria Damnation, destroy all creatures. They can't be regenerated. => Vanishing 3 [i](This enchantment enters with three time counters on it. At the beginning of your upkeep, remove a time counter from it. When the last is removed, sacrifice it.)[/i]
+When you remove the last time counter from Otaria Damnation, destroy all creatures. They can't be regenerated.
+{2}: Remove a counter from Otaria Damnation.
+
+Madaran Wish
+rules_text: Vanishing 3 [i](This enchantment enters with three time counters on it. At the beginning of your upkeep, remove a time counter from it. When the last is removed, sacrifice it.)[/i]
+When you remove the last time counter from Madaran Wish, you may play a card you own from outside the game this turn. => Vanishing 3 [i](This enchantment enters with three time counters on it. At the beginning of your upkeep, remove a time counter from it. When the last is removed, sacrifice it.)[/i]
+When you remove the last time counter from Madaran Wish, you may play a card you own from outside the game this turn.
+{2}: Remove a counter from Madaran Wish.
+
+Serran Prayer
+rules_text: Vanishing 3 [i](This enchantment enters with three time counters on it. At the beginning of your upkeep, remove a time counter from it. When the last is removed, sacrifice it.)[/i]
+When you remove the last time counter from Serran Prayer, create a 4/4 white Angel creature token with flying. => Vanishing 3 [i](This enchantment enters with three time counters on it. At the beginning of your upkeep, remove a time counter from it. When the last is removed, sacrifice it.)[/i]
+When you remove the last time counter from Serran Prayer, create a 4/4 white Angel creature token with flying.
+{2}: Remove a counter from Serran Prayer.
+
+Teferi, Reality Mender
+rules_text: Burn bright 3 [i](Once, as a sorcery, you may put three loyalty counters on this planeswalker. If you do, sacrifice it next end step.)[/i]
+[+2]: Displace up to one target nonland permanent. [i](Exile it. While it's exiled, its owner may cast it for {2} rather than its mana cost.)[/i]
+[-3]: Tap up to three target lands. Put a stun counter on each of them.
+[-7]: Draw three cards. => Burn bright 3 [i](Once, as a sorcery, you may put three loyalty counters on this planeswalker. If you do, sacrifice it next end step.)[/i]
+[+2]: Displace up to one other target nonland permanent. [i](Exile it. While it's exiled, its owner may cast it for {2} rather than its mana cost.)[/i]
+[-3]: Tap up to three target lands. Put a stun counter on each of them.
+[-7]: Draw three cards.
+special_text: Burn bright 3 [i](Once, as a sorcery, you may put three loyalty counters on this planeswalker. If you do, sacrifice it next end step.)[/i]
+[+2]: Displace up to one target nonland permanent. [i](Exile it. While it's exiled, its owner may cast it for {2} rather than its mana cost.)[/i]
+[-3]: Tap up to three target lands. Put a stun counter on each of them.
+[-7]: Draw three cards. => Burn bright 3 [i](Once, as a sorcery, you may put three loyalty counters on this planeswalker. If you do, sacrifice it next end step.)[/i]
+[+2]: Displace up to one other target nonland permanent. [i](Exile it. While it's exiled, its owner may cast it for {2} rather than its mana cost.)[/i]
+[-3]: Tap up to three target lands. Put a stun counter on each of them.
+[-7]: Draw three cards.
+
+Phyrexian Replicator
+rules_text: Vigilance
+Whenever Phyrexian Replicator is dealt damage, create that many tokens that are each a copy of it. => Vigilance
+Whenever Phyrexian Replicator is dealt damage from a source an opponent controls, create that many tokens that are each a copy of it.
+
+Jodah, Caster of Legend
+rules_text: Jodah, Caster of Legend is all colors.
+Flash
+When you spend three or more colors of mana to cast another spell or activate an ability of a permanent you control, draw a card. This ability triggers only once each turn. => Jodah, Caster of Legend is all colors.
+Flash
+Whenever you spend three or more colors of mana to cast another spell or activate an ability of a permanent you control, draw a card. This ability triggers only once each turn.
+
+Bonded Branchwalker
+cost: {1}{G}{W} => {G}{W}
+rules_text: When Bonded Branchwalker enters, create a 1/1 colorless Shapeshifter creature token with changeling. [i](This card is every creature type.)[/i]
+{5}: Creatures you control get +1/+1 until end of turn. => When Bonded Branchwalker enters, if you control four or more creatures, create a 2/2 colorless Shapeshifter creature token with changeling. [i](This card is every creature type.)[/i]
+{5}: Creatures you control get +1/+1 until end of turn.
+
+Capashen Initiate
+artist: sam kanios => Sam Kanios
+
+Fall Elemental
+rules_text: Vanishing 2 [i](This creature enters with two time counters on it. At the beginning of your upkeep, remove a time counter from it. When the last is removed, sacrifice it.)[/i]
+Whenever you remove a time counter from Fall Elemental, you may pay 1 life. If you do, draw a card. => Vanishing 2 [i](This creature enters with two time counters on it. At the beginning of your upkeep, remove a time counter from it. When the last is removed, sacrifice it.)[/i]
+Whenever you remove a counter from Fall Elemental, you may pay 1 life. If you do, draw a card.
+
+Fleshturn
+cost: {1}{G}{W} => {2}{G}{W}
+rules_text: Create two 1/1 colorless Shapeshifter creature tokens with changeling. [i](This card is every creature type.)[/i]
+Flashback {2}{G}{W} [i](You may cast this card from your graveyard for its flashback cost. Then exile it.)[/i] => Create two 2/2 colorless Shapeshifter creature tokens with changeling. [i](This card is every creature type.)[/i]
+Flashback {5}{G}{W} [i](You may cast this card from your graveyard for its flashback cost. Then exile it.)[/i]
+
+Skyshroud Scout
+rules_text: Burn bright 2 [i](Once, as a sorcery, you may put two +1/+1 counters on this creature. If you do, sacrifice it next end step.)[/i]
+{T}: Add {G}.
+{1}, {T}: Add {W} or {R}. => Burn bright 2 [i](Once, as a sorcery, you may put two +1/+1 counters on this creature. If you do, sacrifice it next end step.)[/i]
+{T}: Add one mana of any color.
+
+For Benalia!
+artist: sam kanios => Sam Kanios
+
+Crypt Protector
+rules_text: Crypt Protector enters with X +1/+1 counters on it.
+If Crypt Protector would take damage, instead remove that many +1/+1 counters from it. When you do, create that many tapped Bauble tokens. [i](They're artifacts with “{T}, Sacrifice this token: Draw a card at the beginning of the next turn's upkeep.”)[/i] => Vanishing 0 [i](This creature enters with zero time counters on it. At the beginning of your upkeep, remove a time counter from it. When the last is removed, sacrifice it.)[/i]
+
+Serra Angel
+flavor_text: [i][/i] => [i]Virtuous and perfect.[/i]
+
+Otaria Doomsky
+
+Curious Wayfarer
+cost: {1}{B} => {2}{WB}
+rules_text: When Curious Wayfarer dies, create a 1/1 Shapeshifter creature token with changeling. [i](This card is every creature type.)[/i] => When Curious Wayfarer enters, create a 2/2 Shapeshifter creature token with changeling. [i](This card is every creature type.)[/i]
+pt: 2/1 => 1/1
+
+
+VERSION 4 CHANGELOG
 ====================
 
 Otaria Damnation added.
